@@ -4,7 +4,7 @@
 དཔེ་ཀློག་མཉེན་ཆས་ནི་དམིགས་བསལ་རྒྱ་ཆེའི་དོ་སྣང་ཅན་ཚོའི་དགོས་མཁོར་དམིགས་ཏེ་ལག་ཐོག་ཁ་པར་བརྒྱུད་ནས་ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་ཀྱི་དྲ་ཐོག་དཔེ་མཛོད་སྔོག་འདོན་བྱེད་པའི་གལ་ཆེའི་མཐུན་རྐྱེན་ཞིག་ཡིན། དྲ་ལམ་གྱི་ཤུགས་ཚད་ལ་རྟེན་ནས་སྒོ་
 འབྱེད་ཐུབ་མིན་གྱི་དཀའ་ངལ་ཡོད་སྲིད། ད་སྔ་མཉེན་ཆས་འདི་བོད་ཡིག་ཁོ་ནའི་ནང་མ་གཏོགས་མེད་མོད། མི་འགྱང་བར་ཐོན་རྗེས་མ་ཨིན་ཡིག་དང་རྒྱ་ཡིག་བཅས་ཀྱི་ནང་སྤེལ་འཆར་ཡོད།
 
-![image alt text](https://github.com/buda-base/digitization-guidelines/tree/master/site/img/image_0.png)
+![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/image_0.png)
 
 འབྲེལ་མཐུད་པ་དང་བཤེར་འབེབས་པའི་ཁ་པར་ཀུ་ཤུ་རྟགས་ཅན་ཡིན་ན་(苹果商店) ཨན་ཊོ་ཁ་པར་རིགས་ (谷歌商店) བཅས་ཀྱི་ནང་ tbrc lib ཞེས་བྲིས་ནས་ཕབ་ལེན་བྱེད་ཐུབ། 
 
@@ -22,14 +22,14 @@
 
 དན་གྲངས་གོང་མ་རྣམས་དྲ་བ་ཡོད་མེད་ལ་མ་ལྟོས་པར་སྟབས་བདེའི་ངང་འཚོལ་ཐུབ་པ་ཡིན།
 
-![image alt text](https://github.com/buda-base/digitization-guidelines/tree/master/site/img/image_1.png)
+![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/image_1.png)
 
 ## དྲ་རྒྱར་མཐུད་ནས་བཤེར་པར་འཚོལ་བ།
 
 ཐེངས་གཅིག་བཤེར་འབེབས་པས་དྲ་རྒྱ་བརྒྱུད་ནས་ཁྱེད་ལ་མཁོ་བའི་དཔེ་ཆ་དེ་ཁ་པར་ནང་སྒོ་ཕྱེས་དུས་དཔེ་ཆའི་དབུ་ཤོག་དེ་འཆར་ཡོང་། ཤོག་ངོས་གཡས་གཡོན་གཉིས་ཀྱི་གང་རུང་ལ་མནན་ན་ཤོག་ངོས་སྔ་གཞུག་རུང་གི་ཤོག་ངོས་འཕྲོ་མ་ལ་བལྟ་ཀློག་བྱེད་ཐུབ་པར་
 མ་ཟད་རྒྱབ་ཤའི་ངོས་ནས་མཛད་བྱང་ལའང་ཞིབ་འཇུག་བྱེད་ཐུབ་པ་ཡིན། འདིས་ཁྱེད་ལ་བརྩམས་ཆོས་འཚོལ་ཞིབ་མགྱོགས་མྱུར་དང་སྟབས་བདེ་བའི་ཁྱད་པར་ཡོད།
 
-![image alt text](https://github.com/buda-base/digitization-guidelines/tree/master/site/img/image_2.png)
+![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/image_2.png)
 
 ## སྤེལ་ལ་ཉེ་བའི་ཐོན་རྗེས་མའི་མཉེན་ཆས།
 
