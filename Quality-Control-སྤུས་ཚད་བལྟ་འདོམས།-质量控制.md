@@ -223,7 +223,7 @@ We recommend, at a minimum, 10 images or 10% of each batch of digital images, wh
 * 每个图片的页数
 * 每个图片只有一页
 
-## 相关的文档
+##相关的文档
 * 文档被打开并显示
 * 文档不在PDF或TIF复合文件中
 * 正确的格式
