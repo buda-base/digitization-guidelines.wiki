@@ -1,7 +1,7 @@
 ངོ་སྤྲོད། 
 ## contents
 
-[English](https://github.com/buda-base/digitization-guidelines/wiki#ii-bdrc)[中文]https://github.com/buda-base/digitization-guidelines/wiki#%E4%BB%8B%E7%BB%8D)
+[English](https://github.com/buda-base/digitization-guidelines/wiki#ii-bdrc)[中文](https://github.com/buda-base/digitization-guidelines/wiki#%E4%BB%8B%E7%BB%8D)
 
 
 **བུདྡྷ། ཀུན་འདུས་ནང་བསྟན་དྲ་ཐོག་དཔེ་མཛོད།**
