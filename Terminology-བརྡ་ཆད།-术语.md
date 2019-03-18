@@ -522,4 +522,4 @@ An array data structure that compactly stores bits.
 
 >>>>>>> 03abe298d72da055f64fd6b113a55b4b4d8b9025
 
-[Back to Top]()
+[Back to Top](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%9C%AF%E8%AF%AD----%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BD%86%E0%BD%91----terminology)
