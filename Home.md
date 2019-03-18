@@ -1,6 +1,7 @@
+ངོ་སྤྲོད། 
 ## contents
 
-[gyayig﻿](https://github.com/buda-base/digitization-guidelines/wiki#gyayig)
+[English](https://github.com/buda-base/digitization-guidelines/wiki#gyayig)[中文](https://github.com/buda-base/digitization-guidelines/wiki#gyayig)
 
 
 **བུདྡྷ། ཀུན་འདུས་ནང་བསྟན་དྲ་ཐོག་དཔེ་མཛོད།**
