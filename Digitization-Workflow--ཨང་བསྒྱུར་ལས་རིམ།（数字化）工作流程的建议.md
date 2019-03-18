@@ -118,7 +118,7 @@ The same workflow can also be described according to the industry standard digiz
     *   These derivatives include thumbnail JPEG, TIFF, and GIF.
     *   Only the processed copy (with minor adjustments, and combined when necessary) is published.
 
-[Back to Top](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D#digitization-workflow) English
+[Back to Top](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D%EF%BC%88%E6%95%B0%E5%AD%97%E5%8C%96%EF%BC%89%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E7%9A%84%E5%BB%BA%E8%AE%AE#digitization-workflow) English
 
 # ཨང་བསྒྱུར་ལས་རིམ།
 
