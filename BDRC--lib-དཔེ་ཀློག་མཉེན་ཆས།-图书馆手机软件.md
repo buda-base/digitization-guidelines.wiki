@@ -36,6 +36,7 @@ When online, staff can browse page images of texts. The book will open on the co
 
 Meanwhile, the third release will include collaborative features such as request a text to be scanned, suggest edits to records, suggest a text to include in the library, and a desktop application that will provide direct access to the BDRC Library on the desktop. These collaborative features will allow readers to interact more with the **BDRC library** workflow and library accessions than was ever possible before. 
 
+[Back to Top](https://github.com/buda-base/digitization-guidelines/wiki/BDRC--lib-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%89%8B%E6%9C%BA%E8%BD%AF%E4%BB%B6#bdrc-library-mobile-app) English
 
 ## དཔེ་ཀློག་མཉེན་ཆས།
 
