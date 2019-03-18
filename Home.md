@@ -4,7 +4,8 @@
 
 
 ## ཨང་བསྒྱུར།
- 
+_[En](https://github.com/buda-base/digitization-guidelines/wiki#digitization), [中文]()_
+
 [ཨང་བསྒྱུར་](https://buda-base.github.io/digitization-guidelines/glossary/#digitization)ཟེར་བ་ནི་རྩིས་འཕྲུལ་གྱིས་དངོས་རིགས་གང་ཞིག དཔེར་ན། ཡིག་རིགས་དང་འདྲ་རིས། སྒྲ་དང་རོལ་མོ། བརྙན་དང་ཉར་ཚགས་རིགས། བརྡ་འཕྲིན་ཕར་གཏོང་ཚུར་ལེན་སོགས་ཀྱིས་མཚོན་བའི་བྱ་བའི་འགུལ་སྐྱོད་ཡོངས་རྫོགས་ཨང་གྲངས་ཁོ་ནའི་ངོ་བོར་བསྒྱུར་ཏེ་མཁོ་སྤྲོད་དང་བརྒྱུད་གཏོང་། ཉར་ཚགས་བཅས་བྱེད་བཞིན་བའི་རྣམ་པའམ་ལམ་ལུགས་ཤིག་རེད།། ཨང་གྲངས་དེ་ཡང་གཅིག་དང་ཀླད་ཀོར་གཉིས་ཀྱི་ངོ་བོ་ཁོ་ནར་སྒྱུར་བཞིན་ཡོད། ཨིན་ཡིག་ནང་དེ་ལ་Byte དང་Bit ཟེར། འདི་ནི་དེའི་ནང་གི་འགུལ་སྐྱོད་ཀྱི་ཚད་ཤིང་ལྟ་བུ་ཡིན། དེའི་མང་ཉུང་ལ་རྟེན་ནས་དངོས་རིགས་ཀྱི་རྣམ་པ་དང་ཆེ་ཆུང་། དག་གཙང་དང་སྤུས་ཚད་། བརྒྱུད་གཏོང་གི་མྱུར་ཚད་སོགས་ཀྱི་ཚོད་འཛིན་བྱེད་བཞིན་ཡོད། 
 
 དེའི་ཕྱིར་གློག་ཀླད་ནང་ནང་འཇུག་བྱས་པའི་དངོས་རིགས་ཡོངས་ལ་[ཨང་ཅན་དངོས་པོ་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#digital-object)(Digital object)ཟེར། ང་ཚོས་དགོས་པ་དང་རྒྱུ་མཚན་དུ་མ་ཞིག་ལ་དམིགས་ཏེ་དུས་རབས་ཀྱི་ལག་རྩལ་དང་བསྟུན་ཏེ་བོད་བརྒྱུད་ནང་བསྟན་གྱི་གནའ་དེང་གི་གཙུག་ལག་དཔེ་ཆ་རྣམས་དང་དེ་བཞིན་སྐད་རིགས་སྣ་ཚོགས་ནང་བཞུགས་པའི་ནང་བསྟན་གསུང་རབ་རྣམས་འཚོལ་བསྡུ་དང་[ཨང་བསྒྱུར་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#digitization)བྱས་ཏེ་ཉར་ཚགས་
@@ -233,4 +234,4 @@
 ## english
 
 ## digitization
-[བོད།](https://github.com/buda-base/digitization-guidelines/wiki#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2), [中文]()
+_[བོད།](https://github.com/buda-base/digitization-guidelines/wiki#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2), [中文]()_
