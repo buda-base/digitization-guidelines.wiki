@@ -117,6 +117,7 @@ The images of a work are presented in two formats: 1) the archival images and 2)
 	* 📁 **03**
 
 # 数字化标准
+
 [English](https://github.com/buda-base/digitization-guidelines/wiki/Standards-%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96%E6%A0%87#digitization-standards)
 目前，BUDA项目正在采购符合以下要求的佛教数字文本：
 
