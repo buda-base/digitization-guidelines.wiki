@@ -1,5 +1,5 @@
 ### **(1a) Acquiring - Selecting **
-
+[བོད་ཡིག]()[中文]()
 ### Texts
 
 ### Analog Text
