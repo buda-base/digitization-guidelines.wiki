@@ -117,8 +117,8 @@ The images of a work are presented in two formats: 1) the archival images and 2)
 	* 📁 **03**
 
 # 数字化标准
-
 [English](https://github.com/buda-base/digitization-guidelines/wiki/Standards-%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96%E6%A0%87#digitization-standards)
+
 目前，BUDA项目正在采购符合以下要求的佛教数字文本：
 
 作品的图像以两种格式呈现：存档图像和网络图像。网页图像是从档案图像延伸出来的，两组图像都保存在“工作文件夹”中。这两组图像文件夹中的图像名称，裁剪和方向应该一致;而整个文件的大小、格式、颜色深浅、DPI和压缩方式可能不同。示例文件请点选这里:[单卷](haha.jpg), [多卷](haha.jpg)。
