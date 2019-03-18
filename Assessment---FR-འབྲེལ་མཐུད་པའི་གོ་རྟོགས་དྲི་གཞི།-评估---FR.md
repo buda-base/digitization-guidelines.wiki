@@ -250,6 +250,7 @@
 * The DPE asks the FR to show him how to adjust the data quality in the scanning software using QQ remote assistance. 
 * The DPE searches for the meaning of a technical term in Baidu.
 
+Back to Top English
 
 # འབྲེལ་མཐུད་པའི་གོ་རྟོགས་དྲི་གཞི།
 
