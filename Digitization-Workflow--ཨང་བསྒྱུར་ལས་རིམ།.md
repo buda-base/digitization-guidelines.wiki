@@ -1,5 +1,5 @@
 
-བོད་ཡིག  中文
+[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%A3%E0%BD%A6%E0%BD%A2%E0%BD%B2%E0%BD%98) 中文
 
 # Digitization Workflow
 
