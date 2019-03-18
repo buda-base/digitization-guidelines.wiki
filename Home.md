@@ -1,7 +1,7 @@
 
 **བུདྡྷ། ཀུན་འདུས་ནང་བསྟན་དྲ་ཐོག་དཔེ་མཛོད།**
 
-[![../img/100.PNG](../img/100.PNG)](https://vimeo.com/198716884)
+[![https://github.com/buda-base/digitization-guidelines/tree/master/docs/img/100.PNG](../img/100.PNG)](https://vimeo.com/198716884)
 
 **(BUDA)(Buddhist Universal Digital Archive)**
 
