@@ -1,5 +1,5 @@
-ངོ་སྤྲོད། 
-## contents
+
+## ངོ་སྤྲོད། 
 
 [English](https://github.com/buda-base/digitization-guidelines/wiki#ii-bdrc)[中文](https://github.com/buda-base/digitization-guidelines/wiki#%E4%BB%8B%E7%BB%8D)
 
@@ -44,6 +44,22 @@ BDRC ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་
  
 **བཞི་བ།** གོང་གསལ་གྱི་ལས་འཆར་ཁག་དང་དྲ་ཐོག་དཔེ་མཛོད། རིག་གནས་བརྗེ་རེས་ཀྱི་སྡིངས་ཆ་བཅས་ལ་བརྟེན་ནས་ནང་བསྟན་རིག་གནས་སྤྱི་ལ་ཐུགས་འཁུར་གནང་མཁན་མཁས་པ་ཁག་དང་ཞུབ་འཇུག་པ། དྲ་རྒྱ་དང་གློག་ཀླད་ཆེད་ལས་པ། ཉམས་ལེན་པ་དང་སྦྱོང་བརྩོན་པ། དེ་འབྲེལ་གྱི་བལྟ་གློག་པ་བཅས་ཀྱིས་གྲུབ་པའི་ནང་བསྟན་མཐུན་ཚོགས་ཤིག་འཛུགས་བསྐྲུན་བྱེད་པར་རམ་འདེགས་བྱེད་རྒྱུ་བཅས་ནི་ངེད་ཚོགས་པའི་ལས་གཞི་གཙོ་བོ་བཞི་ཡིན།
 
+## About Us
+
+# **BUDA**
+
+**BUDA**—the **B**uddhist **U**niversal **D**igital **A**rchive—is a central bibliographic database for Buddhist texts in a myriad of languages, including Pali, Sanskrit, Chinese, Tibetan, and more. Based on linked open data and a digital archive of scanned source texts and searchable eTexts, this database is being created through the collaborative efforts of the: 
+
+1. **Buddhist Resources and Research Center** (at Zhejiang University)
+
+2. **BDRC** (Buddhist Digital Resource Center)
+
+3. **Harvard University Digital Repository**
+
+## **I. Buddhist Resources & Research Center**
+
+The **Buddhist Resources and Research Center** (佛教資源與研究中心) has been established at  **[Zhejiang University](http://www.zju.edu.cn/english/)** in China to build the **Buddhist Universal Digital Archive (BUDA)**. In particular, the university lends its expertise to the **[Sanskrit and Chinese Buddhist Library Network](https://www.tbrc.org/#!footer/news/20170417)**; Zhejiang also has a strong technology focus in the fields of digital libraries. 
+
 ## **II. BDRC**
 
 **[BDRC](https://www.tbrc.org/)** (the Buddhist Digital Resource Center) is the expanded mission of the **Tibetan Buddhist Resource Center**. Founded in 1999 by E. Gene Smith, **BDRC** has preserved and cataloged some 12 million pages of Buddhist literature; its online digital library is especially well-known to the international community of scholars in Tibetan Buddhism. 
@@ -66,7 +82,6 @@ Here you'll find an introduction to:
 * [and other awesome **resources**!](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#resources/)
 
 The website is presented in 3 languages (**Chinese**, **Tibetan**, and **English**) to allow staff to easily consult equivalent documents. This is especially useful in the case of Tibetan, where technical terms either aren't unified or don't exist. In such cases, staff are able to quickly refer to the English or Chinese.
-
 ## 介绍
 
 你好！
@@ -83,3 +98,4 @@ The website is presented in 3 languages (**Chinese**, **Tibetan**, and **English
 
 你好！
 
+[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Home/_edit#contents)
