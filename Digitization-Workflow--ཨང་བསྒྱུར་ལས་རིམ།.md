@@ -1,5 +1,5 @@
 
-[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%A3%E0%BD%A6%E0%BD%A2%E0%BD%B2%E0%BD%98) 中文
+[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%A3%E0%BD%A6%E0%BD%A2%E0%BD%B2%E0%BD%98) [中文](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D#%E7%9A%84%E6%89%AB%E6%8F%8F%E6%95%B0%E5%AD%97%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E7%9A%84%E5%BB%BA%E8%AE%AE)
 
 # Digitization Workflow
 
@@ -414,4 +414,4 @@ BUDA的西藏资料的扫描（数字化）工作是通过4类员工:
 *   这些网络图片格式包括JPEG、TIFF和GIF。
 *   只有处理过的副本(必要时进行微调和组合)才能发布。
 
-回到顶部 中文
+[回到顶部](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D#%E7%9A%84%E6%89%AB%E6%8F%8F%E6%95%B0%E5%AD%97%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E7%9A%84%E5%BB%BA%E8%AE%AE) 中文
