@@ -436,4 +436,4 @@ The final step for digital objects in a digital collection is **maintaining** th
 
 ## 数字化
 
-[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/%2Cmnhgfvkujy%2Cb/_edit#file-formats)    [བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/%2Cmnhgfvkujy%2Cb/_edit#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2)
+[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Digitization--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D#file-formats)    [བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/%2Cmnhgfvkujy%2Cb/_edit#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2)
