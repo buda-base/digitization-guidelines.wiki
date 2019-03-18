@@ -1,5 +1,5 @@
 ## **File Formats**
-[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/%2Cmnhgfvkujy%2Cb/_edit#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2)  [中文](https://github.com/buda-base/digitization-guidelines/wiki/%2Cmnhgfvkujy%2Cb/_edit#%E6%95%B0%E5%AD%97%E5%8C%96)
+[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D/_edit#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2)  [中文](https://github.com/buda-base/digitization-guidelines/wiki/Digitization--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D/_edit#%E6%95%B0%E5%AD%97%E5%8C%96)
 
 Files on the computer come in many different **formats**. File formats are different ways of encoding bits to be read by software. Some file formats are "proprietary"—for use by specific, paid-for software. Others are “free,” and thus more widely accessible and more widely used. To keep data accessible and useful, it is best *not* to use proprietary file formats.
 
