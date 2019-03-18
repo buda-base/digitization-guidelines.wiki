@@ -233,4 +233,4 @@
 ## english
 
 ## digitization
-[བོད།](), [中文]()
+[བོད།](https://github.com/buda-base/digitization-guidelines/wiki#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2), [中文]()
