@@ -226,6 +226,6 @@
 དྲག་ན་ང་ཚོའི་བརྩམས་ཆོས་དེ་བེད་མེད་ཆགས་པ་རེད། ཨང་བསྒྱུར་ཡིག་ཆའི་གསལ་ཆ་ཞན་དྲག་པ་དང་རྣམ་སྒྲིག་ནོར་འཁྲུལ་ཅན་གྱི་རིགས་ཀློག་མི་ཐུབ་པར་མ་ཟད་[ཡིག་འཛིན་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#ocr-ocr)OCR ཡང་བྱེད་མི་ཐུབ་པ་ཡིན། 
 ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་ཀྱི་དཔེ་མཛོད་ཞབས་ཞུ་དང་ཚོགས་པའི་ཁེ་ཕན་ཆེད་ཨང་བསྒྱུར་ཡིག་ཆ་ཚད་ལྡན་ཞིག་ཡོང་ཐབས་སྐོར་ལ་ཡག་ཙམ་མཁྱེན་འདོད་ན་སྡེ་ཚན་རྗེས་མར་མུ་མཐུད་ནས་གཟིགས་རོགས་ཞུ།
 
-[back to TOC](https://github.com/buda-base/digitization-guidelines/wiki##contents)
+[back to TOC](https://github.com/buda-base/digitization-guidelines/wiki#contents)
 
 ## gyayig
