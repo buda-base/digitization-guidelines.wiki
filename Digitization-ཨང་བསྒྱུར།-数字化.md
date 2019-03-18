@@ -1,5 +1,5 @@
 ## **File Formats**
-[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2)  [中文](https://github.com/buda-base/digitization-guidelines/wiki/Digitization--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D#%E6%95%B0%E5%AD%97%E5%8C%96)
+[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2)  [中文](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#%E6%95%B0%E5%AD%97%E5%8C%96)
 
 Files on the computer come in many different **formats**. File formats are different ways of encoding bits to be read by software. Some file formats are "proprietary"—for use by specific, paid-for software. Others are “free,” and thus more widely accessible and more widely used. To keep data accessible and useful, it is best *not* to use proprietary file formats.
 
@@ -211,7 +211,7 @@ Digital objects, after having been organized, then branch into two streams—**c
 The final step for digital objects in a digital collection is **maintaining** them, while providing customer service—user-end tech support—for people who access and use the collection. Maintaining a digital collection requires keeping the data safe, well-organized, and, occasionally, re-locating, re-organizing, or converting the digital objects into new formats (when an old format becomes outdated). Tech support includes website maintenance and design, along with direct contact with users to identify support issues or potential improvements. 
 
 ## ཨང་བསྒྱུར།
-[English](https://github.com/buda-base/digitization-guidelines/wiki/Digitization--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D#file-formats) [中文](https://github.com/buda-base/digitization-guidelines/wiki/Digitization--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D#%E6%95%B0%E5%AD%97%E5%8C%96)
+[English](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#file-formats) [中文](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#%E6%95%B0%E5%AD%97%E5%8C%96)
 
 [ཨང་བསྒྱུར་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#digitization)ཟེར་བ་ནི་རྩིས་འཕྲུལ་གྱིས་དངོས་རིགས་གང་ཞིག དཔེར་ན། ཡིག་རིགས་དང་འདྲ་རིས། སྒྲ་དང་རོལ་མོ། བརྙན་དང་ཉར་ཚགས་རིགས། བརྡ་འཕྲིན་ཕར་གཏོང་ཚུར་ལེན་སོགས་ཀྱིས་མཚོན་བའི་བྱ་བའི་འགུལ་སྐྱོད་ཡོངས་རྫོགས་ཨང་གྲངས་ཁོ་ནའི་ངོ་བོར་བསྒྱུར་ཏེ་མཁོ་སྤྲོད་དང་བརྒྱུད་གཏོང་། ཉར་ཚགས་བཅས་བྱེད་བཞིན་བའི་རྣམ་པའམ་ལམ་ལུགས་ཤིག་རེད།། ཨང་གྲངས་དེ་ཡང་གཅིག་དང་ཀླད་ཀོར་གཉིས་ཀྱི་ངོ་བོ་ཁོ་ནར་སྒྱུར་བཞིན་ཡོད། ཨིན་ཡིག་ནང་དེ་ལ་Byte དང་Bit ཟེར། འདི་ནི་དེའི་ནང་གི་འགུལ་སྐྱོད་ཀྱི་ཚད་ཤིང་ལྟ་བུ་ཡིན། དེའི་མང་ཉུང་ལ་རྟེན་ནས་དངོས་རིགས་ཀྱི་རྣམ་པ་དང་ཆེ་ཆུང་། དག་གཙང་དང་སྤུས་ཚད་། བརྒྱུད་གཏོང་གི་མྱུར་ཚད་སོགས་ཀྱི་ཚོད་འཛིན་བྱེད་བཞིན་ཡོད། 
 
@@ -437,6 +437,5 @@ The final step for digital objects in a digital collection is **maintaining** th
 
 ## 数字化
 
-[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Digitization--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D#file-formats)    [བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2)
+[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#file-formats)    [བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2)
 
-[test](https://github.com/buda-base/digitization-guidelines/wiki/Digitization--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D#common-file-formats-for-digital-images)
