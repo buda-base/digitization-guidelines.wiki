@@ -229,3 +229,8 @@
 [back to TOC](https://github.com/buda-base/digitization-guidelines/wiki#contents)
 
 ## gyayig
+
+## english
+
+## digitization
+[བོད།](), [中文]()
