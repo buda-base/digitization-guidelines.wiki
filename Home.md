@@ -32,7 +32,7 @@
 
 | ཡིག་ཆའི་རྣམ་སྒྲིག | དན་གྲངས་གོང་མ་གཞན། |
 | --- | --- |
-| ![image alt text](../img/image_888.png) | ![image alt text](../img/image_999.png) |
+| ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_888.png) | ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_999.png) |
 
 [ཨང་བསྒྱུར་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#digitization)བྱས་པའི་དངོས་རིགས་ཡོངས་ཀྱི་[རྣམ་སྒྲིག་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#file-extension)གཅིག་མཚུངས་མ་ཡིན་ཏེ། [བཤེར་པར](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#scanned-imagedigital-image)་རིགས་ཨང་བསྒྱུར་བྱེད་སྐབས་དེའི་རིགས་འདྲ་མིན་སྣ་ཚོགས་ཤིག་ཡོད་ལ། རྣམ་སྒྲིག་སོ་སོ་ལའང་དེའི་བཟང་ཆ་དང་ཞན་ཆ་གཉིས་རེ་ཡོད། གང་ཞིག་འདེམ་དགོས་མིན་ཡིག་ཆའི་རིགས་ཇི་ཞིག་དགོས་མིན་ལ་ལྟོས་ཏེ་འདེམ་དགོས། [རྣམ་སྒྲིག](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#file-extension)་འགའ་རེས་[ཨང་བསྒྱུར་ཡིག་ཆ](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#glossary/#digital-file)འི་སྤུས་ཀ་ཧ་ཅང་གིས་བཟང་རུ་གཏོང་ལ། ཡང་འགའ་རེ་འདྲ་པར་རིགས་ལ་བཟང་རུང་འཆར་པང་ངོས་སུ་དེའི་འཆར་ཚད་ཧ་ཅང་ཆུང་ཆུང་དགོས་པ་དང་ཡང་ན་དྲ་སྤེལ་བྱ་དགོས་པས་སྤུས་ཀ་དེ་ཙམ་མེད།
 
@@ -133,7 +133,7 @@
 
 འགའ་ཤས་ཀྱིས་འདི་ལྟར་བསམ་སྲིད་དེ་བཤེར་པར་གྱི་ཆེ་ཆུང་ནི་བཤེར་བྱའི་དཔེ་ཆའི་མ་ཕྱི་དངོས་ཀྱི་ཆེ་ཆུང་གང་ཡིན་ལ་རྟེན་ནས་འབྱུང་བའི་འབྲེལ་བ་ཡོད་པར་འདོད་སྲིད། དེ་ནི་མ་ཡིན་ཏེ་[བཤེར་པར](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#scanned-imagedigital-image)་ནི་མ་ཕྱི་དཔེ་ཆའི་འདྲ་བཤུས་དང་དེའི་རོབ་ཚད་ཅིག་བླངས་པ་ཙམ་ལས། བཤེར་པར་མ་ཕྱིའི་ཆེ་ཆུང་ཅི་ཙམ་ཡོད་མེད་དང་འབེྲལ་བ་མེད། བཤེར་པར་གྱི་ཆེ་ཆུང་ནི་ཁྱེད་ཀྱིས་དེའི་གནས་ཚུལ་ཅི་ཙམ་བསྡུ་སྒྲིག་བྱས་མིན་ལ་ལྟོས་ནས་གྲུབ་པ་ཁོ་ན་ཞིག་ཡིན། འདིར་དཔེ་ཆ་ཞིག་གི་དཔེར་བརྗོད་ལམ་ནས་བཤད་ན། འདི་ནི་ཤོག་གུའི་ཐོག་པར་བའི་དཔེ་ཆ་ཞིག་རེད། དེའི་ཆེ་ཆུང་ལ་ཨིན་ཅི་31/4x12  ཨིན་ཅི་ཡོད། 
 
-![image alt text](../img/image_36.png)
+![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_36.png)
 
 རྩིས་འཕྲུལ་ནང་ནང་འཇུག་དངོས་རིགས་རྣམས་[ཨང་བསྒྱུར་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#digitization)སམ་ཨང་གྲངས་ཀྱི་ངོ་བོར་(Bytes)ཉར་ཚགས་བྱེད་པ་ཙམ་ལས་འདི་ལྟ་བུའི་ཤོག་གུ་རིང་ཐུང་དང་ཆེ་ཆུང་ཨིན་ཅི་3 1/4" x 12 ཅན་ཞིག་དང་དེའི་ངོས་ཀྱི་སྣག་ཚ་བཅས་ཉར་སའི་ས་ཆ་མེད་པས་རྩིས་འཕྲུལ་གྱིས་དངོས་རིགས་ཡོད་དོ་ཅོག་
 ཨང་བསྒྱུར་བྱས་ཏེ་ཉར་ཚགས་བྱེད་པ་གོང་ཞུས་ལྟར་དང་། ཨང་བསྒྱུར་འདིའི་ཐད་ལའང་དེའི་ལུགས་ཀྱི་བརྒྱུད་རིམ་ངེས་ཅན་ཞིག་ཡོད་དེ། རྩིས་འཕྲུལ་གྱིས་[པིག་ཟེལ་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#pixel)(pixel) ལ་རྟེན་ནས་དངོས་རིགས་ཀྱི་ངོ་བོ་སོ་སོར་ངོས་འཛིན་བྱེད་ཀྱིན་ཡོད། པིག་ཟེལ་ནི་ཧ་ཅང་ཕྲ་བའི་ཚོན་ལྡན་གྲུ་བཞི་མ་གཅིག་ཡིན། སྐྱ་པར་རིགས་ལ་མཚོན་ན་རྩིས་འཕྲུལ་གྱིས་ངོས་འཛིན་བྱེད་པར་པིག་ཟེལ་གཅིག་byte-1 (bits 8) ཅན་གྱི་ནང་ཉར་ཚགས་བྱེད་པ་དང་། པིག་ཟེལ་རེ་རེར་མཚོན་ནའང་ནག་པོ་དང་དཀར་པོ་གཉིས་ཁོ་ནའི་ནང་འཆར་སྟོན་བྱེད། ཚོན་ལྡན་པར་རིགས་ལ་མཚོན་ན་རྩིས་འཕྲུལ་གྱིས་ངོས་འཛིན་བྱེད་པར་bytes 3-(bits 24) དགོས། 
@@ -151,23 +151,23 @@
 
 | སྐྱ་པར་གྱི་ཀ་མཚོན་བྱེད། | འདིའི་གཡས་ཀྱི་ཀླད་ཀོར་རྣམས་G4 ནང་གི་ཀ་མཚོན་བྱེད|
 | --- | --- |
-| ![/img/p1.png](../img/p1.png) | ![/img/p.png](../img/p.png) |
+| ![/img/p1.png](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/p1.png) | ![/img/p.png](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/p.png) |
 
 བསྐྱར་བཤད་ཞིག་ལ། དན་གྲངས་byte 1པེས་ཐི་8 (bit8) ཅན་རིགས་ལ་ཨང་རྟགས་ 1s དང་0s མཉམ་སྡེབ་ཀྱི་ཨང་256 ཡོང་སྲིད་པ་རེད།  དེའི་ཕྱིར་ཚོན་ལྡན་སྐྱ་པར་རིགས་ནི་ཚོན་སྐྱའི་གྲིབ་གཟུགས་རིགས་མ་འདྲ་བ་256 ཀྱིས་གྲུབ་ཡོད་ལ། ཚོན་སྐྱའི་གྲིབ་གཟུགས་རེ་རེ་ལའང་དཀར་རྐྱང་དང་ནག་རྐྱང་གི་byte གྱི་ཨང་བརྡ་རེ་སྤྲད་ཡོད། ཚོན་ལྡན་རིགས་ལ་མཚོན་ན། རྩ་བའི་ཚོན་མདོག་ལྗང་ཁུ་དང་སེར་པོ། དམར་པོ་རེ་རེལའང་པིག་ཟེལ་byte གསུམ་ཅན་རེ་ཡོད། གཤམ་གྱི་དཔེར་བརྗོད་ལ་གཟིགས།
 
 | 256 ཚོན་ལྡན་གྱི་དཔེ་རིས། | 256 ཚོན་ལྡན་སྐྱ་པར་གྱི་དཔེ་རིས། |
 | --- | --- |
-| ![image alt text](https://github.com/buda-base/digitization-guidelines/tree/master/docs/img/image_3.png) | ![image alt text](https://github.com/buda-base/digitization-guidelines/tree/master/docs/img/image_111.jpg) |
+| ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_3.png) | ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_111.jpg) |
 
 ཕྱོགས་གཞན་ཞིག་ནས་ཚོན་ལྡན་གྱི་དན་གྲངས་གོང་ཆེ་བ་དང་པེས་ཐི་ཡང་ཆེས་མང་བ། ས་ཆ་བཅས་ཚོན་ལྡན་སྐྱ་པར་གྱི་དན་གྲངས་ལས་མང་བ་དང་རྒྱ་ཆེ་བ་བསྡུ་འགྲོ་བ་ཡིན། སྐྱ་པར་ནི་དན་གྲངས་རིགས་ཀྱི་རིན་གོང་ཆུང་ཤོས་དང་ཨང་བསྒྱུར་བྱེད་སླ་བ། སྟབས་བདེ་ཤོས། ས་རྒྱ་ཡང་ཆུང་ཤོས་ཟ་མཁན་ཡིན། ནན་བཤད་ཞིག་ནི། བཤེར་པར་རིགས་གསུམ་པོ་གང་ལ་མཚོན་ནའང་། ཡིག་ཆའི་ཆེ་ཆུང་ནི་བཤེར་པར་མ་ཕྱིའི་དཔེ་ཆའི་ཆེ་ཆུང་ལ་མ་ལྟོས་པར་པིག་ཟེལ་གྱི་གནས་ཚུལ་ཞིབ་ཕྲ་དང་ཆ་སྙོམས་ཀྱིས་ག་ཚོད་བཀོལ་མིན་ལ་ལྟོས་པ་ཁོ་ན་ཡིན།
 
-![image alt text](../img/image_4.png)
+![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_4.png)
 
 དཔེར་ན། ང་ཚོས་བཤེར་འབེབས་སྤུས་ཚད་ppi 300 ལ་བསྒྲིག་དུས་ཨིན་ཅི་གྲུ་བཞི་མ་རེ་རེ་ལ་གཙོ་བོ་རྩིས་འཕྲུལ་གྱིས་ཡིག་ཆ་དེའི་མཐོ་ཚད་པིག་ཟེལ་300་དང་ཞེང་ཚད་པིག་ཟེལ་300 ཁྱོན་བསྡོམས་པའི་པིག་ཟེལ་90,00 འཇུས་འགྲོ་བ་དེ་རེད། གལ་ཏེ་བཤེར་འབེབས་སྤུས་ཚད་ཞན་པོ་ppi 150 ལ་བསྒྲིག་ན་རྩིས་འཕྲུལ་གྱིས་ཁྱོན་བསྡོམས་ཨིན་ཅི་རེ་རེའི་ནང་པིག་ཟེལ་ཆེས་ཉུང་མཐར་22,500 འཇུས་པས་སྔ་མ་ལས་ལྡབ་གཅིག་གིས་ཆུང་བ་ཡོད། དེའི་ཕྱིར་ཡིག་ཆ་ཧ་ཅང་གིས་ཆུང་རུ་འགྲོ་བར་མ་ཟད། སྤུས་ཁ་ཡང་དེ་བཞིན་ཧ་ཅང་གིས་ཞན་པོར་ཆགས་འགྲོ་བ་ཡིན། གལ་ཏེ་ppi 600 ལ་བསྒྲིག་ན་དེའི་ཆེ་ཆུང་སྔ་མ་དེ་ལས་ལྡབ་འགྱུར་གྱིས་ཆེ་རུ་འགྲོ་བས་ཨིན་ཅི་རེ་རེའི་པིག་ཟེལ་ཁྱོན་བསྡོམས་360,000 ཙམ་འཕར་འགྲོ་བ་ཡིན། གལ་ཏེ་ཨིན་ཅི་རེ་རེའི་པིག་ཟེལ་ཆེ་རུ་སོང་ན་ཡིག་ཆ་དེ་ཧ་ལམ་མ་ཕྱིའི་དཔེ་ཆའི་ཆེ་ཆུང་དང་མཉམ་འགྲོ་བ་ཡིན། 
 
 | 150 ཨིན་ཅི་རེ་རེའི་ནང་གི་པིག་ཟེལ། | 300ཨིན་ཅི་རེ་རེའི་ནང་གི་པིག་ཟེལ། | 600  ཨིན་ཅི་རེ་རེའི་ནང་གི་པིག་ཟེལ། |
 | --- | --- | --- |
-| ![image alt text](../img/image_5.png) | ![image alt text](../img/image_6.png) | ![image alt text](../img/image_7.png) |
+| ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_5.png) | ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_6.png) | ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_7.png) |
 
 ཞིབ་བརྗོད། འཆར་ཚད་1x1, པར་གཅིག་ལ་པིག་ཟེལ་གཅིག 2x2 འདིར་པར་གཅིག་ལ་པིག་ཟེལ་བཞི། 4x4 པར་གཅིག་ལ་པིག་ཟེལ་བཅུ་དྲུག་ཡོད། དེའི་ཕྱིར་ppi 150  དང་ ppi 300 བར་ལྡབ་གཅིག་གི་ཁྱད་པར་འབྱུང་གིན་ཡོད། 
 དོན་དམ་པར་ ppi 300 ནས་ppi 400 ལ་སྤོ་བ་ནི་གནད་དོན་ཆེན་པོ་ཞིག་རེད། མ་ཕྱིའི་དཔེ་ཆ་ལ་མཚོན་ན་གནད་དོན་འདི་ཇི་ཞིག་ཡིན་ཟེར་ན། ppi 300 ནས་ppi 400ལ་སྤོ་བ་ནི་ཁྱོན་བསྡོམས་པའི་པིག་ཟེལ་ས་ཡ་3.5 ནས་པིག་ཟེལ་ས་ཡ་6.2 ལ་སྤོས་པ་ཞིག་རེད། པར་གྱི་གསལ་ཆ་ཧ་ལམ་ལྡབ་འགྱུར་ཆགས་འགྲོ་བ་ཡིན། 
@@ -210,13 +210,13 @@
 
 | ཨིན་ཅི་རེ་རེའི་ནང་པིག་ཟེལ150 | ཨིན་ཅི་རེ་རེའི་ནང་པིག་ཟེལ།300 | ཨིན་ཅི་རེ་རེའི་ནང་པིག་ཟེལ། 600 |
 | --- | --- | --- | 
-| ![image alt text](../img/image_8.png) | ![image alt text](../img/image_9.png) | ![image alt text](../img/image_10.png) |
+| ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_8.png) | ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_9.png) | ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_10.png) |
 
 གལ་ཏེ་ཁྱེད་ཀྱིས་གནས་ཚུལ་ཞིབ་ཕྲ་ཤེས་འདོད་ན་ཁྱད་ཆོས་(property)ཟེར་བ་དེའི་སྟེང་བསྣུན་ན་ཡིག་ཆ་དེའི་གནས་ཚུལ་ཞིབ་ཕྲ་ལ་གཟིགས་ཐུབ་པ་ཡིན། དཔེར་ན་པར་གྱི་མཐོ་དམའ་དང་ཞེང་ཁ།[མཐོ་ཚད](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#height)་དང་[ཞེང་ཚད་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#glossary/#height)ལ་[པིག་ཟེལ](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#pixel)་ག་ཚོད་ཡོད་པ་བཅས་འདུས་ཡོད། འདི་ནི་ཚད་གཞི་གཏན་འབེབས་བྱས་པའི་བརྩམས་ཆོས་གཅིག་གི་གནས་ཚུལ་རྟོག་ཞིབ་བྱེད་པར་ཧ་ཅང་མཁོ་གལ་ཆེ་བ་ཞིག་ཀྱང་ཡིན། པིག་ཟེལ་གྱི་གསལ་ཚད་ནི་ཡིག་ཆའི་ཆེ་ཆུང་དང་འབྲེལ་བ་ཡོད་ལ་པིག་ཟེལ་ག་ཚོད་ཆེ་ན་དེ་ཚོད་ཀྱིས་ས་ཆ་ཡང་རྒྱ་ཆེ་ཙམ་ཟ་འགྲོ་བ་ཡིན། 
 
 ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་ལ་སྤྲོད་རྒྱུའི་[བཤེར་པར](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#scanned-imagedigital-image)་ཞིག་ཡིན་ན་ཉར་ཚགས་དང་[ཡིག་འཛིན་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#ocr-ocr)གྱི་སྤུས་ཚད་ལོན་པ་དང་བཀོལ་བདེའི་ཕྱིར་བཤེར་པར་དེའི་ ppi དང་dpi 600 ངེས་པར་ཡིན་དགོས། པིག་ཟེལ་གྱི་མང་ཉུང་ནི་བཤེར་བཞིན་བའི་ཤོག་ངོས་དང་ཡིག་ཆ་དེའི་རྣམ་སྒྲིག་གི་ཆེ་ཆུང་ག་ཚོད་ཡོད་མེད་ལ་རྟེན་ནས་འབྱུང་། (སྐྱ་པར་རིགས་ལ་tiff. ཚོན་ལྡན་རིགས་ལ་jpg) འདིའི་གནས་ཚུལ་ཆ་ཚང་པར་གྱི་ཁྱད་ཆོས་(property)ནས་རྟོག་ཞིབ་བྱེད་དགོས་པ་ཡིན། དངོས་རིགས་འདིའི་གནས་ཚུལ་དཔེར་ན་ཆེ་ཆུང་སོགས་རྟོག་ཞིབ་བྱེད་པར་དང་པོ་ཡིག་ཆའི་སྟེང་ནས་གཡས་གནོན་བྱས་ཏེ་ཁྱད་ཆོས་property ཟེར་བ་དེའི་སྟེང་བསྣུན་ན་ཡིག་ཆའི་གནས་ཚུལ་རྣམས་ལ་ཞིབ་གཟིགས་བྱེད་ཐུབ། 
 
-![image alt text](../img/image_11.png)
+![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_11.png)
 
 གལ་ཏེ་ང་ཚོས་གཏན་འབེབས་ཚད་གཞིའོ་ཟིན་བྲིས་ལྟར་ལག་ལེན་བྱེད་མ་ཐུབ་ཚེ་རྗེས་སུ་dpi ཞན་དྲག་པ་ཡང་ན་རྣམ་སྒྲིག་འགྱུར་བ་ཅན་གྱི་ཨང་བསྒྱུར་ཡིག་ཆའི་རིགས་བྱུང་ཚེ་སྤྱོད་སྒོ་མེད་པར་ཆགས་ངེས། གལ་སྲིད་མི་ཞིག་གིས་སློབ་དེབ་ཀྱི་ཆེད་དཔེ་དེབ་འཚོལ་ཞིབ་བྱེད་སྐབས་དེའི་སྤྱོད་སྒོའི་སྤུས་ཀ་ཞན་
 དྲག་ན་ང་ཚོའི་བརྩམས་ཆོས་དེ་བེད་མེད་ཆགས་པ་རེད། ཨང་བསྒྱུར་ཡིག་ཆའི་གསལ་ཆ་ཞན་དྲག་པ་དང་རྣམ་སྒྲིག་ནོར་འཁྲུལ་ཅན་གྱི་རིགས་ཀློག་མི་ཐུབ་པར་མ་ཟད་[ཡིག་འཛིན་](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/glossary/#ocr-ocr)OCR ཡང་བྱེད་མི་ཐུབ་པ་ཡིན། 
