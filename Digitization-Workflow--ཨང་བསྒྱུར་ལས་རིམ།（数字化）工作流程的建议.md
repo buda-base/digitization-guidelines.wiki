@@ -1,5 +1,5 @@
 
-[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%A3%E0%BD%A6%E0%BD%A2%E0%BD%B2%E0%BD%98) [中文](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D#%E7%9A%84%E6%89%AB%E6%8F%8F%E6%95%B0%E5%AD%97%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E7%9A%84%E5%BB%BA%E8%AE%AE)
+[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D%EF%BC%88%E6%95%B0%E5%AD%97%E5%8C%96%EF%BC%89%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E7%9A%84%E5%BB%BA%E8%AE%AE#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%A3%E0%BD%A6%E0%BD%A2%E0%BD%B2%E0%BD%98) [中文](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D#%E7%9A%84%E6%89%AB%E6%8F%8F%E6%95%B0%E5%AD%97%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E7%9A%84%E5%BB%BA%E8%AE%AE)
 
 # Digitization Workflow
 
@@ -293,7 +293,7 @@ The same workflow can also be described according to the industry standard digiz
 
 བརྩམས་ཆོས་གཅིག་གི་བཤེར་པར་རིགས་མ་འདྲ་བ་དུ་མ་ཞིག་བཟོས་པ་དེ་དཔེ་མཚོན་ཚང་མར་བཀོལ་བདེ་བ་དང་+++++++བཅུ་པ་དང་བཅུ་གཅིག་གཉིས་ཆ་ཚང་ཚར་མེད་རྒྱུ་མཚན་་་་་་་་བསྐྱར་སྣོན་སྒུག་བཞིན་ཡོད།
 
-[དབུ་ལ་འགྲོ](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%A3%E0%BD%A6%E0%BD%A2%E0%BD%B2%E0%BD%98) བོད་ཡིག
+[དབུ་ལ་འགྲོ](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D%EF%BC%88%E6%95%B0%E5%AD%97%E5%8C%96%EF%BC%89%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E7%9A%84%E5%BB%BA%E8%AE%AE#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%A3%E0%BD%A6%E0%BD%A2%E0%BD%B2%E0%BD%98) བོད་ཡིག
 
 # Digitization Workflow:
 
