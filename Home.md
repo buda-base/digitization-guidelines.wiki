@@ -43,4 +43,42 @@ BDRC ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་
  
 **བཞི་བ།** གོང་གསལ་གྱི་ལས་འཆར་ཁག་དང་དྲ་ཐོག་དཔེ་མཛོད། རིག་གནས་བརྗེ་རེས་ཀྱི་སྡིངས་ཆ་བཅས་ལ་བརྟེན་ནས་ནང་བསྟན་རིག་གནས་སྤྱི་ལ་ཐུགས་འཁུར་གནང་མཁན་མཁས་པ་ཁག་དང་ཞུབ་འཇུག་པ། དྲ་རྒྱ་དང་གློག་ཀླད་ཆེད་ལས་པ། ཉམས་ལེན་པ་དང་སྦྱོང་བརྩོན་པ། དེ་འབྲེལ་གྱི་བལྟ་གློག་པ་བཅས་ཀྱིས་གྲུབ་པའི་ནང་བསྟན་མཐུན་ཚོགས་ཤིག་འཛུགས་བསྐྲུན་བྱེད་པར་རམ་འདེགས་བྱེད་རྒྱུ་བཅས་ནི་ངེད་ཚོགས་པའི་ལས་གཞི་གཙོ་བོ་བཞི་ཡིན།
 
-E0%BD%B4%E0%BD%A2), [中文]()_
+## **II. BDRC**
+
+**[BDRC](https://www.tbrc.org/)** (the Buddhist Digital Resource Center) is the expanded mission of the **Tibetan Buddhist Resource Center**. Founded in 1999 by E. Gene Smith, **BDRC** has preserved and cataloged some 12 million pages of Buddhist literature; its online digital library is especially well-known to the international community of scholars in Tibetan Buddhism. 
+
+## **III. Harvard University Digital Repository Service**
+
+The **[Harvard Library and Harvard Digital Repository Services](http://library.harvard.edu/preservation/digital-preservation)** already provides long-term support to the preservation of **BDRC**’s entire digital collection; soon, this will include the **BUDA** network, too. This will ensure the project’s accessibility for current and future generations despite the ever-shifting technological environment. 
+
+Welcome to the **Digitization Tutorials and Guidelines** for **BDRC** and the **BUDA** project. 
+
+Here you'll find an introduction to: 
+
+* [digital libraries & **digitization**](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#digitization/digitization-en/) 
+* [image quality **standards** for the project](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#standards/standards-en/) 
+* [a suggested **workflow** for staff in the field](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#workflow/workflow-en/) 
+* [instructions on **selection** of material for the BDRC collection](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#selection/selection-en/)  
+* guidelines for [**quality control**](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#qc/qc-en/) & [data **assessment**](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#assessment/assessment-en/)
+* [an introduction to the BDRC **mobile app**](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#bdrcapp/bdrcapp-en/)
+* various software and hardware tutorials (including: [the Fujitsu fi-7160](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#fi7160/fi7160-en/); [ScanSnap SV600](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#sv600/sv600-en/); [XnView MP](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#xnviewmp/xnviewmp-en/); & [ScanTailor](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#scantailor/scantailor-en/))
+* [and other awesome **resources**!](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/#resources/)
+
+The website is presented in 3 languages (**Chinese**, **Tibetan**, and **English**) to allow staff to easily consult equivalent documents. This is especially useful in the case of Tibetan, where technical terms either aren't unified or don't exist. In such cases, staff are able to quickly refer to the English or Chinese.
+
+## 介绍
+
+你好！
+
+**佛教通用数字档案馆**
+
+你好！
+
+**国际文献保护基金会**
+
+你好！
+
+**佛教资源与研究中心**
+
+你好！
+
