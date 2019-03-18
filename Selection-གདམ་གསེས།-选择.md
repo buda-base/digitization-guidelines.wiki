@@ -1,5 +1,5 @@
 ### **(1a) Acquiring - Selecting **
-[བོད་ཡིག]()[中文]()
+[བོད་ཡིག]()[中文](https://github.com/buda-base/digitization-guidelines/wiki/Selection-%E0%BD%82%E0%BD%91%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%BA%E0%BD%A6%E0%BC%8D-%E9%80%89%E6%8B%A9#%E9%80%89%E6%8B%A9)
 ### Texts
 
 ### Analog Text
@@ -125,7 +125,7 @@ Metadata is based on Dublin Core. Other ISBD. 15 core identifiers, Dublin Core. 
 [http://dublincore.org/documents/dcmi-terms/](http://dublincore.org/documents/dcmi-terms/) 
 
 
-**གདམ་གསེས།**
+##**གདམ་གསེས།**
 
 གདམ་གསེས་ནི་ཚོགས་པའི་སློབ་སྟོན་ལྷན་ཚོགས་ཀྱིས་འཚོལ་བྱའི་རིགས། སྐད་རིགས། ཆོས་རྒྱུད། བརྗོད་བྱ། རྩོམ་པ་པོ། ས་གནས། འབྲེལ་འདྲེས་བྱེད་སའི་མི་སྣ་བཅས་འཚོལ་ཞིབ་གཏན་འབེབས་བྱས་རྗེས། ཆེད་དུ་མི་སྣ་བཏང་ནས་ས་གནས་བྱེ་བྲག་པ་དེ་གའི་དཔེ་མཛོད་དང་ཡང་ན་དགོན་པ་གང་རུང་གིའི་
 དཔེ་ཆ་ཁག་གི་དཔེ་ཐོ་འམ་དཀར་ཆག་བསྒྲིག་སྟེ་དཔེ་ཆ་རེ་རེའི་རྒྱབ་ཤའི་པར་དང་ མཉམ་སྦྱོར་གྱིས་ཚོགས་པའི་ཨང་ཅན་དཔེ་མཛོད་དོ་དམ་པ་ལ་སྤྲོད་དགོས།
