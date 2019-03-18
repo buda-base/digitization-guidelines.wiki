@@ -98,4 +98,5 @@ The website is presented in 3 languages (**Chinese**, **Tibetan**, and **English
 
 你好！
 
-[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Home/_edit#contents)
+[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Home/_edit#contents) [English](https://github.com/buda-base/digitization-guidelines/wiki#ii-bdrc)[中文](https://github.com/buda-base/digitization-guidelines/wiki#%E4%BB%8B%E7%BB%8D)
+
