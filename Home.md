@@ -1,17 +1,13 @@
 Introduction
 Welcome to the Digitization Tutorials and Guidelines for BDRC and the BUDA project!
-
 Here you'll find an introduction to digital libraries and digitization, the image quality standards for the project, suggested workflow for staff in the field, instructions on selection of material for the BDRC collection, guidelines for quality control of data, various software and hardware tutorials, suggested assessment tests for newly trained staff, and other awesome resources!
 
 The website is presented in 3 languages to allow staff to easily consult equivalent documents. This is especially useful in the case of Tibetan, where technical terms either aren't unified or don't exist, enabling staff to quickly refer to the English or Chinese.
 
 
-
 དྲ་ཚིགས་ངོ་སྤྲོད་མདོར་བསྡུས།
 སྐུ་ཉིད་ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་དང་བུདྡྷ་དཔེ་མཛོད་གཉིས་ཀྱི་ལས་གཞིའི་ཨང་བསྒྱུར་ལག་ལེན་མཛུབ་སྟོན་དང་རྩ་འཛིན་ལམ་སྟོན་བཅས་བལྟ་ཀློག་བྱེད་པར་དགའ་བསུ་ཞུ། ངེས་དགོས་པ་ཞིག དྲ་རྒྱ་འདིའི་ནང་གི་དམིགས་བསལ་བརྡ་ཆད་ཁག་དེའི་འགྲེལ་བཤད་དང་ཐད་ཀར་སྦྲེལ་བཞག་ཡོད་སྟབས། སྔོ་རྟགས་ནང་ཡོད་པའི་ཐ་སྙད་རེ་རེའི་སྟེང་ནོན་དང་དེའི་ནང་དོན་གཟིགས་ཐུབ་པ་ཡིན།
-
 འདི་ནས་ཁྱེད་ཀྱིས་ང་ཚོའི་ལས་འཆར་མཚམས་སྦྱོར་མདོར་བསྡུ་ཞིག་ལ་གཟིགས་ཐུབ། ཨང་ཅན་དཔེ་མཛོད་དང་ཨང་བསྒྱུར། བཤེར་པར་གྱི་སྤུས་ཀའི་ཚད་གཞི། ལས་བྱེད་ཚོའི་ཆེད་དུ་ལས་གཞི་དང་འབྲེལ་བའི་ལས་ཀའི་གོ་རིམ། ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་ཀྱི་དངོས་རིགས་འདེམ་གསེས་ཀྱི་ངོ་སྤྲོད། བཤེར་པར་གྱི་སྤུས་ཀ་སྟངས་འཛིན་ཐད་ཀྱི་རྩ་འཛིན་ལམ་སྟོན། མཉེན་ཆས་འགའ་དང་སྲ་ཆས་འགའི་ལག་ལེན་གྱི་འཛུབ་སྟོན། གསར་ཞུགས་ལས་བྱེད་ཚོར་ཚོད་ལྟའི་གོ་རྟོགས་འདྲི་ཞིབ་དང་དེ་འབྲེལ་གྱི་གནད་དོན་གལ་ཆེན་ཁག་བཅས་སོ།།
-
 དྲ་རྒྱ་འདི་ནི་ལས་བྱེད་ཚོར་འབྲེལ་ཡོད་དཔེ་ཆ་རྣམས་ངོས་འཛིན་བདེ་བ་དང་འཚོལ་ཞིབ་བདེ་བའི་ཕྱིར་བོད་ཡིག་དང་རྒྱ་ཡིག་ཨིན་ཡིག་བཅས་སྐད་རིགས་གསུམ་གྱི་བདག་ཉིད་ཅན་ཞིག་ཡིན། དམིགས་བསལ་གྱིས་བོད་ཡིག་ནང་དྲ་རྒྱའི་ཆེད་ལས་ཐ་སྙད་ཏག་ཏག་མ་ཐོན་པ་དང་མེད་པ་ཁག་ཐད་ཀར་རྒྱ་ཡིག་དང་ཨིན་ཡིག་གང་རུང་ནས་འཚོལ་ཐུབ་པའི་ཁྱད་ཆོས་ཕུན་སུམ་ཚོགས་པ་ཞིག་བསྐྲུན་ཡོད་པ་བཅས་ལགས་སོ།།
 
 介绍
