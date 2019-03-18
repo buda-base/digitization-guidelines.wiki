@@ -1,6 +1,7 @@
 
 # Quality Control
-[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BD%80%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93)   [中文]()
+[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BD%80%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93)   [中文](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6)
+
 The inspection of image files is done in the same way for QC1, QC2, and QA (Quality Assurance). It involves two processes:
 123
 1. The first is a technical inspection of the file assuring correct imaging parameters were used when imaging, and that the file is valid. The BDRC auditing tool should be used for this purpose.
@@ -75,6 +76,7 @@ We recommend, at a minimum, 10 images or 10% of each batch of digital images, wh
         * Contrast
 
 ## སྤུས་ཀ་སྟངས་འཛིན།
+[中文](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6)   [Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#quality-control)
 
 བཤེར་པར་ཡོངས་ལ་གཅིག་མཚུངས་ཀྱིས་སྤུས་ཚད་རྟོག་ཞིབ་རིམ་པ་གཉིས་དེ་བྱེད་དགོས། སྤུས་ཚད་རྟོག་ཞིབ་རིམ་པ་དང་པོ་དང་གཉིས་པ། (QC1 QC2) སྤྱི་ཁྱབ་རྟོག་ཞིབ་བཅས་བརྒྱུད་རིམ་གཉིས་ཙམ་ཡོད།
 
@@ -198,6 +200,7 @@ We recommend, at a minimum, 10 images or 10% of each batch of digital images, wh
 * མི་འདྲ་བའི་ཁྱད་པར།
 
 ### 质量控制
+[English](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#quality-control)   [བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BD%80%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93)
 
 图像文件的检查以与QC1，QC2和QA（质量保证）相同的方式完成。它涉及两个过程：
 1. 首先是一个文档的技术检查，这确保成像时成像参数是正确的,这样文档才是是有效的。BDRC审计工具应该被用于这一目的。
@@ -272,3 +275,4 @@ We recommend, at a minimum, 10 images or 10% of each batch of digital images, wh
 * 颜色
 * 亮度
 * 对比
+[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#quality-control)   [བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BD%80%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93)
