@@ -76,7 +76,7 @@ We recommend, at a minimum, 10 images or 10% of each batch of digital images, wh
         * Contrast
 
 ## སྤུས་ཀ་སྟངས་འཛིན།
-[中文](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6)   [Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#quality-control)
+[中文](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6)   [English](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#quality-control)
 
 བཤེར་པར་ཡོངས་ལ་གཅིག་མཚུངས་ཀྱིས་སྤུས་ཚད་རྟོག་ཞིབ་རིམ་པ་གཉིས་དེ་བྱེད་དགོས། སྤུས་ཚད་རྟོག་ཞིབ་རིམ་པ་དང་པོ་དང་གཉིས་པ། (QC1 QC2) སྤྱི་ཁྱབ་རྟོག་ཞིབ་བཅས་བརྒྱུད་རིམ་གཉིས་ཙམ་ཡོད།
 
