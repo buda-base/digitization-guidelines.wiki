@@ -202,7 +202,7 @@ We recommend, at a minimum, 10 images or 10% of each batch of digital images, wh
 
 [དབུ་ལ་འགྲོ།](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%80%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BD%80%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93) བོད་ཡིག
 
-＃ 质量控制
+# 质量控制
 
 图像文件的检查以与QC1，QC2和QA（质量保证）相同的方式完成。它涉及两个过程：
 1. 首先是一个文档的技术检查，这确保成像时成像参数是正确的,这样文档才是是有效的。BDRC审计工具应该被用于这一目的。
