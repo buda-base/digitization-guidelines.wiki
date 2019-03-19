@@ -1,13 +1,13 @@
 ## དཀར་ཆག
 [ཀ༽གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག](https://github.com/buda-base/digitization-guidelines/wiki/XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#%E0%BD%82%E0%BE%B2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%91%E0%BD%82%E0%BD%BC%E0%BD%A6%E0%BD%94%E0%BD%81%E0%BD%82)
 
-[ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#%E0%BD%89%E0%BD%A2%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6)
+[ཁ༽ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#%E0%BD%89%E0%BD%A2%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6)
 
-[དྲ་སྤེལ་པར་སྣོད་སྒྲིག་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%9A%E0%BD%B4%E0%BD%A3)
+[ག༽དྲ་སྤེལ་པར་སྣོད་སྒྲིག་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%9A%E0%BD%B4%E0%BD%A3)
 
-[རྙི་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#xnview-%E0%BD%A6%E0%BE%99%E0%BD%B2%E0%BD%86%E0%BD%A6%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%A2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6)
+[ང༽རྙི་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#xnview-%E0%BD%A6%E0%BE%99%E0%BD%B2%E0%BD%86%E0%BD%A6%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%A2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6)
 
-## གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག
+## ཀ༽ གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག
 ༡ [སྙི་ཆས་ཕབ་ལེན།](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/xnviewmp/preparation/#_2)
 
 ༢ [པར་སྣོད་དང་མཁོ་སྒྲུབ་ཨང་།](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/xnviewmp/preparation/#_3)
@@ -174,7 +174,7 @@
 ![/img/fs/17.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/17.gif)
 
 
-## ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།
+## ཁ༽ ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།
 
 ༡ [JPEG བསྐྱར་བསྒྱུར་མང་པོ་བྱེད་མི་རུང་།](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/xnviewmp/archive/#jpeg)
 
@@ -285,7 +285,7 @@
 
 ![/img/fs/17.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/17.gif)
 
-## དྲ་སྤེལ་པར་སྣོད་སྒྲིག་ཚུལ།
+## ག༽ དྲ་སྤེལ་པར་སྣོད་སྒྲིག་ཚུལ།
 
 ༡ [དྲ་སྤེལ་པར་སྣོད་གྲ་སྒྲིག](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/xnviewmp/image/#_2)
 (复制-粘贴-重新命名image)
@@ -434,7 +434,7 @@ j2k-JPEG-2000 དང་ dpi-600 ཡིན་པའི་བཤེར་པར་
 
 ![/img/fs/54.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/54.gif)
 
-## XNView སྙི་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།
+## ང་༽ XNView སྙི་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།
 <span style="color:green">(设置-综合-路径-打开配置文件位置-(删除-xnview.ini)-重新启动)</span>
 
 སྐབས་རེར་སྙི་ཆས་འདིའི་སྒྲིག་སྒམ་སྟེགས་བུ་མེད་པར་ཆགས་འགྲོ་བས་ངེས་པར་བསྐྱར་སྒྲིག་བྱེད་དགོས། སྐབས་དེར་སྟབས་བདེ་ཤོས་ཀྱི་ཐབས་ལམ་འདི་ལྟར་ཡིན། དེའི་འཆར་སྟོན་གྱི་རྣམ་པ་བཅས་འདི་ལྟར་སྒྲིག་འགོད་བྱེད་དགོས།
