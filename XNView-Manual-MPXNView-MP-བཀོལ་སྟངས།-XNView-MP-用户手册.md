@@ -4,7 +4,7 @@
 [དྲ་སྤེལ་པར་སྣོད་སྒྲིག་ཚུལ།] 
 [རྙི་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།] 
 
-##གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག
+## གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག
 ༡ [སྙི་ཆས་ཕབ་ལེན།](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/xnviewmp/preparation/#_2)
 
 ༢ [པར་སྣོད་དང་མཁོ་སྒྲུབ་ཨང་།](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/xnviewmp/preparation/#_3)
