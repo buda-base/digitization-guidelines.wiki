@@ -1,5 +1,6 @@
 
 ## 1) Fujitsu Fi-7160
+[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%86%E0%BD%A6-fi-7160)    [中文](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#fi-7160-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C)
 
 As aforementioned, BDRC works together alongside Harvard University for storing and archiving digital works. 
 
@@ -199,6 +200,7 @@ It’s best to open the images in a piece of software called [XnView](http://www
 
 
 ## བཤེར་ཆས་ Fi-7160
+[English](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#1-fujitsu-fi-7160)    [中文](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#fi-7160-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C)
 
 ཉར་ཚགས་(འདིའི་ཉར་ཚགས་ནི་རྩ་ཆེའི་ནང་བསྟན་དཔེ་ཆ་རྣམས་ཀྱི་མ་ཕྱི་རྣམས་བསྐལ་བ་ཇི་སྲིད་གནས་པ་དེ་སྲིད་དུ་གནས་ཆེད་ཨ་རིའི་ཧཱ་ཝར་གཙུག་ལག་སློབ་ཆེན་གྱི་ཉར་ཚོགས་དཔེ་མཛོད་དང་ནང་དཔེ་ཚོགས་ལྟེ་གནས་ཀྱི་ཉར་ཚགས་དཔེ་མཛོད་གཉིས་ཀྱི་ཉར་ཚགས་བྱེད་བཞིན་བའི་དོན་ཡིན།)ནི་གོང་གསལ་བཞིན་པར་ཆེ་བ་དེ་ཆ་གཅིག་ཨ་རིའི་ཧཱ་ཝར་གཙུག་ལག་སློབ་ཆེན་གྱིས་ཉར་རྒྱུ་དང་ཆ་གཅིག་ངེད་ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་ཀྱིས་ཉར་ཚགས་བྱེད་རྒྱུ་བཅས་ཡིན།  
 
@@ -334,3 +336,4 @@ It’s best to open the images in a piece of software called [XnView](http://www
 དཔེ་རིས་འདི་ནི་བཤེར་འབེབས་བྱས་པའི་པར་རྣམས་ཁྱེད་ཀྱི་པར་སྣོད་ནང་སླེབས་ཡོད་པའི་རྣམ་པ་རེད།  པར་ཁ་འབྱེད་ས་དེ་ Xnview ནང་འབྱེད་དགོས་པ་ཡིན།  སྙི་ཆས་འདིའི་འགྲེལ་བཤད་སྡེ་ཚན་གཞན་པའི་ནང་བྱེད་ཡོང་།
 
 ## Fi-7160 用户手册 
+[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%86%E0%BD%A6-fi-7160)    [Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#1-fujitsu-fi-7160)
