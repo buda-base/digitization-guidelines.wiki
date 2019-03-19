@@ -1,10 +1,11 @@
 [བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/BDRC--lib-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%89%8B%E6%9C%BA%E8%BD%AF%E4%BB%B6#%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BD%86%E0%BD%A6) [中文](https://github.com/buda-base/digitization-guidelines/wiki/BDRC--lib-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%89%8B%E6%9C%BA%E8%BD%AF%E4%BB%B6#%E5%9B%BD%E9%99%85%E6%96%87%E7%8C%AE%E4%BF%9D%E6%8A%A4%E5%9F%BA%E9%87%91%E4%BC%9A-%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%89%8B%E6%9C%BA%E8%BD%AF%E4%BB%B6)
 
+
 ## BDRC Library Mobile App
 
 The **BDRC Lib** app provides direct access to BDRC’s library on mobile devices for BDRC’s global users, particularly in places where access to the Internet is less reliable. It is currently available in the Tibetan language, and will be made available in both English and Chinese in forthcoming releases: 
 
-![2](../img/app3.jpg) 
+![2](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/app3.jpg) 
 
 The FRs and DPEs who use iPhones can download the app from the [**App Store**](https://itunes.apple.com/us/app/bdrc-lib/id1254032189?mt=8). Those who are on Android can download it from [**Google Play**](https://play.google.com/store/apps/details?id=org.tbrc.bdrclibapp) or click the button below and download it directly:
 
@@ -21,29 +22,30 @@ The App is designed to work both on and offline; it enables users to search the 
 
 The search function works whether or not the device is connected to the Internet:
 
-![2](../img/app4.jpeg) 
+![2](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/app4.jpeg) 
 
 
 ## Online Access to Scanned Texts
 
 When online, staff can browse page images of texts. The book will open on the cover page, and the colophon at the end of the book can be accessed easily by swiping from left to right. This makes the identification of a work much easier:
 
-![3](../img/app4.png)
+![3](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/app4.png)
 
 ## Future Releases
 
 **BDRC** is planning two additional releases soon, so please stay tuned for updates. The second release will include a library update feature to allow users to easily access the latest data from the BDRC Library database. Soon thereafter, the second release will include localizations in English and Chinese, as well as the ability to download PDF versions of the texts. 
 
-Meanwhile, the third release will include collaborative features such as request a text to be scanned, suggest edits to records, suggest a text to include in the library, and a desktop application that will provide direct access to the BDRC Library on the desktop. These collaborative features will allow readers to interact more with the **BDRC library** workflow and library accessions than was ever possible before. 
+Meanwhile, the third release will include collaborative features such as request a text to be scanned, suggest edits to records, suggest a text to include in the library, and a desktop application that will provide direct access to the BDRC Library on the desktop. These collaborative features will allow readers to interact more with the **BDRC library** workflow and library accessions than was ever possible before.  
 
 [Back to Top](https://github.com/buda-base/digitization-guidelines/wiki/BDRC--lib-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%89%8B%E6%9C%BA%E8%BD%AF%E4%BB%B6#bdrc-library-mobile-app) English
+
 
 ## དཔེ་ཀློག་མཉེན་ཆས།
 
 དཔེ་ཀློག་མཉེན་ཆས་ནི་དམིགས་བསལ་རྒྱ་ཆེའི་དོ་སྣང་ཅན་ཚོའི་དགོས་མཁོར་དམིགས་ཏེ་ལག་ཐོག་ཁ་པར་བརྒྱུད་ནས་ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་ཀྱི་དྲ་ཐོག་དཔེ་མཛོད་སྔོག་འདོན་བྱེད་པའི་གལ་ཆེའི་མཐུན་རྐྱེན་ཞིག་ཡིན། དྲ་ལམ་གྱི་ཤུགས་ཚད་ལ་རྟེན་ནས་སྒོ་
 འབྱེད་ཐུབ་མིན་གྱི་དཀའ་ངལ་ཡོད་སྲིད། ད་སྔ་མཉེན་ཆས་འདི་བོད་ཡིག་ཁོ་ནའི་ནང་མ་གཏོགས་མེད་མོད། མི་འགྱང་བར་ཐོན་རྗེས་མ་ཨིན་ཡིག་དང་རྒྱ་ཡིག་བཅས་ཀྱི་ནང་སྤེལ་འཆར་ཡོད།
 
-![image alt text](../img/image_0.png)
+![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_0.png)
 
 འབྲེལ་མཐུད་པ་དང་བཤེར་འབེབས་པའི་ཁ་པར་ཀུ་ཤུ་རྟགས་ཅན་ཡིན་ན་(苹果商店) ཨན་ཊོ་ཁ་པར་རིགས་ (谷歌商店) བཅས་ཀྱི་ནང་ tbrc lib ཞེས་བྲིས་ནས་ཕབ་ལེན་བྱེད་ཐུབ། 
 
@@ -61,14 +63,14 @@ Meanwhile, the third release will include collaborative features such as request
 
 དན་གྲངས་གོང་མ་རྣམས་དྲ་བ་ཡོད་མེད་ལ་མ་ལྟོས་པར་སྟབས་བདེའི་ངང་འཚོལ་ཐུབ་པ་ཡིན།
 
-![image alt text](../img/image_1.png)
+![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_1.png)
 
 ## དྲ་རྒྱར་མཐུད་ནས་བཤེར་པར་འཚོལ་བ།
 
 ཐེངས་གཅིག་བཤེར་འབེབས་པས་དྲ་རྒྱ་བརྒྱུད་ནས་ཁྱེད་ལ་མཁོ་བའི་དཔེ་ཆ་དེ་ཁ་པར་ནང་སྒོ་ཕྱེས་དུས་དཔེ་ཆའི་དབུ་ཤོག་དེ་འཆར་ཡོང་། ཤོག་ངོས་གཡས་གཡོན་གཉིས་ཀྱི་གང་རུང་ལ་མནན་ན་ཤོག་ངོས་སྔ་གཞུག་རུང་གི་ཤོག་ངོས་འཕྲོ་མ་ལ་བལྟ་ཀློག་བྱེད་ཐུབ་པར་
 མ་ཟད་རྒྱབ་ཤའི་ངོས་ནས་མཛད་བྱང་ལའང་ཞིབ་འཇུག་བྱེད་ཐུབ་པ་ཡིན། འདིས་ཁྱེད་ལ་བརྩམས་ཆོས་འཚོལ་ཞིབ་མགྱོགས་མྱུར་དང་སྟབས་བདེ་བའི་ཁྱད་པར་ཡོད།
 
-![image alt text](../img/image_2.png)
+![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_2.png)
 
 ## སྤེལ་ལ་ཉེ་བའི་ཐོན་རྗེས་མའི་མཉེན་ཆས།
 
@@ -78,13 +80,15 @@ Meanwhile, the third release will include collaborative features such as request
 ཐོན་གསུམ་བའི་ནང་མཉམ་ལས་ཀྱི་སྡེ་ཚན་འགའ་འཛོམས་ཡོད་དེ། དཔེར་ན། དཔེ་ཆ་བཤེར་འབེབས་ཀྱི་སྙན་ཞུ། ཉར་ཚགས་སྐོར་གྱི་བསམ་འཆར། དཔེ་མཛོད་ནང་གི་དཔེ་ཆའི་ཐད་ཀྱི་བསམ་འཆར། གློག་ཀླད་ནང་བཀོལ་རྒྱུའི་མཉེན་ཆས། མཉེན་ཆས་འདིས་ཁྱེད་
 ཀྱི་གློག་ཀླད་འཆར་པང་ངོས་ནས་ཐད་ཀར་ངེད་ཚོགས་པའི་དཔེ་མཛོད་སྔོག་འདོན་བྱེད་ཐུབ་པར་མ་ཟད་། ངེད་ཚོགས་པའི་དཔེ་མཛོད་ཀྱི་ལས་གཞི་དང་ཕན་ཚུན་མཉམ་ལས་རམ་འདེགས་བྱེད་ཐུབ་པའི་ཆ་རྐྱེན་སོགས་འཛོམས།
 
+
 [དབུ་ལ་འགྲོ།](https://github.com/buda-base/digitization-guidelines/wiki/BDRC--lib-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%89%8B%E6%9C%BA%E8%BD%AF%E4%BB%B6#%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BD%86%E0%BD%A6) བོད་ཡིག
+
 
 ## 国际文献保护基金会 图书馆手机软件
 
 为了利益国际文献保护基金会的全球用户，**国际文献保护基金会图书馆** 手机软件让用户可以直接从移动装置进入国际文献保护基金会图书馆资料库，尤其是在互联网较不稳定时。这个软件目前有藏语版，中英文版将在下一次发行时推出。
 
-![2](../img/app3.jpg) 
+![2](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/app3.jpg) 
 
 使用iPhone的FRS和DPEs可以从[应用商店](https://itunes.apple.com/us/app/bdrc-lib/id1254032189?mt=8)获取此软件，使用安卓系统的可以从下面的链接获取软件，或从[谷歌Play商店](https://play.google.com/store/apps/details?icd=org.tbrc.bdrclibapp)取得。
 
@@ -94,12 +98,12 @@ Meanwhile, the third release will include collaborative features such as request
 ## 离线取得元数据
 此软件是开发来在离线环境中搜索国际文献保护基金会图书馆中超过35万册的西藏图书。DPEs和FRS可以透过搜索以下的元数据来查找某本图书 1）图书的标题，2）该图书中包含的所有书名，3）作者的所有名字，4）出版信息。无论移动装置是否连接到互联网都能搜索元数据。
 
-![2](../img/app4.jpeg) 
+![2](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/app4.jpeg) 
 
 ## 在线取得扫描文本
 一旦联上互联网·，图书人员就可以浏览页面图像的扫描档。首先打开的是书的封面，书末的版本信息则可以用手指从左刷到右而轻松取得。这使得确认图书的工作更加容易。
 
-![3](../img/app4.png)
+![3](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/app4.png)
 
 ## 未来的版本
 国际文献保护基金会计划近期就会再发行两个新的版本，所以请继续关注此软件的更新讯息。第二个版本将包括图书馆图书的更新功能，以便用户能方便地搜索国际文献保护基金会图书馆数据库的最新资料。第二个版本将包括中英文版本，以及下载文本PDF档的功能。第三个版本将包括诸如请求扫描某个文本的协作功能，建议修改，建议在图书馆中收藏某本书，和一个可直接搜索国际文献保护基金会图书馆的桌上型计算机软件。协作功能将允许读者与国际文献保护基金会图书馆的业务流程和新增图书有更多的互动。
