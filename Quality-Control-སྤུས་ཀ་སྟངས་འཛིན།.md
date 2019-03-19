@@ -75,7 +75,7 @@ We recommend, at a minimum, 10 images or 10% of each batch of digital images, wh
         * Brightness
         * Contrast
 
-[Back to Top]() English
+[Back to Top](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%80%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8D#quality-control) English
 
 ## སྤུས་ཀ་སྟངས་འཛིན།
 
