@@ -35,7 +35,7 @@
  
  <a href="http://download.xnview.com/XnViewMP-mac.dmg"><button type="button" class="btn btn-success"><i class="fa fa-cloud-download"></i> ཀུ་ཤུ་རྟགས་ཅན། 64bit </button></a>
 <br>
-## ༢ པར་སྣོད་དང་མཁོ་སྒྲུབ་ཨང་།
+### ༢ པར་སྣོད་དང་མཁོ་སྒྲུབ་ཨང་།
 
 ཁྱེེད་ཀྱི་གློག་ཀླད་ཀྱི་Drive ཆེ་ཤོས་ནང་བཤེར་པར་ལྡུག་སའི་པར་སྣོད་ཅིག་བཟོས་ཏེ་བཤེར་པར་རྣམས་དེའི་ནང་ཕབ་བཤུས་བྱེད་དགོས། པར་སྣོད་དེའི་ཁ་ཡིག་ལ་དཔེ་ཆ་དེའི་མཁོ་སྒྲུབ་ཨང་སྤྲོད་དགོས། མཁོ་སྒྲུབ་ཨང་ནི་བཤེར་འབེབས་པས་དཔེ་ཆ་རྣམས་བཤེར་འབེབས་བྱས་ཚར་རྗེས་བརྩམས་ཆོས་སོ་སོར་གནས་སྐབས་རིང་ངོས་འཛིན་བདེ་ཕྱིར་དམིགས་བསལ་གྱི་ཨང་གྲངས་རེ་སྤྲད་པ་དེ་ལ་ཟེར། དེ་ནི་ཡིག་འབྲུ་དང་ཨང་གྲངས་
 གཉིས་ཀྱིས་གྲུབ་པའི་ཡིག་འབྲུ་བདུན་གྱི་རྣམ་པ་ཅན་ཞིག་ཡིན། དཔེར་ན། ABC1234 ལྟ་བུ་ཡིན། A ནི་(Accession) མཚོན་བྱེད་དང་B ནི་འབྲེལ་མཐུད་པ་མཚོན་བྱེད། C ནི་བཤེར་འབེབས་པ་མཚོན་བྱེད་ཡིན། ཨང་གྲངས་རྣམས་དཔེ་ཆ་མཚོན་བྱེད་ཡིན་ཨང་བཞི་ལས་མ་བརྒལ་བར་གང་འདོད་དུ་བཏགས་ཆོག
@@ -47,7 +47,7 @@
 
 ![/img/fs/3.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/3.gif)
 
-## ༣ བཤེར་པར་ངོ་བཤུས་བྱེད་ཚུལ།
+### ༣ བཤེར་པར་ངོ་བཤུས་བྱེད་ཚུལ།
 
 ཁྱེད་ཀྱི་གློག་ཀླད་ནང་ད་སྔ་བཟོས་པའི་པར་སྣོད་ནང་མཐེབ་སྡེར་དང་ཡང་ན་སྲ་སྡེར་གང་རུང་ནས་ཁྱེད་ཀྱི་བཤེར་པར་རྣམས་ཕབ་ལྡུག་བྱེད་དགོས། འོག་གི་དཔེ་རིས་དེས་ཁྱེད་ཀྱིས་ད་བར་བཟོས་པའི་མཁོ་སྒྲུབ་ཨང་ཅན་གྱི་པར་སྣོད་དང་དེའི་ནང་གསེས་ཡིག་ཚགས་པར་སྣོད་དེ་ལའང་ནང་
 གསེས་པོད་གཉིས་ཅན་གྱི་པར་སྣོད། དན་གྲངས་གོང་མ། བཤེར་པར་བཅས་མཉམ་འཛོམས་བྱུང་ཡོད་པའི་རྣམ་པ་རེད།
@@ -79,14 +79,14 @@
 ༥ [མིང་གཅིག་གྱུར་དང་བསྐྱར་འདོགས།](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/xnviewmp/archive/#_5)
 (选择所有页面-批量重命名-名称模板-（####）开始1-OK）
 
-## ༡ JPEG བསྐྱར་བསྒྱུར་མང་པོ་བྱེད་མི་རུང་།
+### ༡ JPEG བསྐྱར་བསྒྱུར་མང་པོ་བྱེད་མི་རུང་།
 
 འདིར་ནན་བཤད་ཅིག་ནི་ JPEG པར་རིགས་ཡང་བསྒྱུར་བསྐྱར་བསྒྱུར་ཐེངས་མང་བྱེད་མི་རུང་བ་ཡིན། རྒྱུ་མཚན་ནི་བསྒྱུར་ཐེངས་རེ་རེར་པར་སོ་སོའི་གནས་ཚུལ་གང་མང་ཞིག་རླག་འགྲོ་བ་ཡིན། སྐབས་འདིའི་གནས་ཚུལ་གྱི་དོན་ནི་པར་སོ་སོའི་རི་མོ་གསལ་བྱེད་ཀྱི་གྲུབ་ཆ་ལ་ཟེར། གལ་ཏེ་དེའི་གྲུབ་ཆ་བརླགས་པ་
 ཡིན་ན་པར་དང་ཡིག་རིགས་གསལ་པོ་མེད་པར་རབ་རིབ་ཏུ་ཆགས་འགྲོ་བ་ཡིན། ཐེངས་དང་པོ་དཀར་རྐྱང་དང་ཐེངས་བཞི་པ་ར་རིར་ཆགས་ཡོད་པ་རེད། གཤམ་གྱི་དཔེ་མཚོན་དག་ལ་གཟིགས་དང་སྔ་མ་དང་གཞུག་མའི་ཁྱད་པར་གསལ།
 
 ![/img/fs/wq.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/wq.gif)
 
-## ༢ ཤོག་འཐའི་གྲིབ་ནག་གཏུབ་ཚུལ།
+### ༢ ཤོག་འཐའི་གྲིབ་ནག་གཏུབ་ཚུལ།
 
 <span style="color:green">(XNView 设置)(批量转换-动作-添加动作-图传-裁剪-边缘开始-（123）-转挨）</span>
 
@@ -123,7 +123,7 @@
 
 ![/img/fs/41.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/41.gif)
 
-## ༣ ཤོག་གྲངས་ཞིབ་བཤེར།
+### ༣ ཤོག་གྲངས་ཞིབ་བཤེར།
 
 <span style="color:green">(XNView 设置)（批量重命名-名称模板-（####）开始1-OK）</span>
 
@@ -147,7 +147,7 @@
 
 ![/img/fs/16.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/16.gif)
 
-## ༤ ཤོག་ཚབ་སྲུབ་འཇུག་བྱེད་ཚུལ།
+### ༤ ཤོག་ཚབ་སྲུབ་འཇུག་བྱེད་ཚུལ།
 
 <span style="color:green">(XNView 设置)复制一个空页面-(0001(A)-重新命名-ok)</span>
 
@@ -164,7 +164,7 @@
 
 ![/img/fs/36.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/36.gif)
 
-## ༥ མིང་གཅིག་གྱུར་དང་བསྐྱར་འདོགས།
+### ༥ མིང་གཅིག་གྱུར་དང་བསྐྱར་འདོགས།
 
 <span style="color:green">(XNView 设置)选择所有页面-批量重命名-名称模板-（####）开始1-OK）</span>
 
@@ -200,7 +200,7 @@
 ༨ [ ཚོན་པར་གྱི་བརྒྱ་ཆ་འཕྲི་ཐབས།](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/xnviewmp/image/#_5)
 (选择所有-批量转换-动作-添加动作-图像-调整大小-像素-百分比-高度-宽度%50-转挨）
 
-༡ དྲ་སྤེལ་པར་སྣོད་བཟོ་ཚུལ།
+### ༡ དྲ་སྤེལ་པར་སྣོད་བཟོ་ཚུལ།
 
 <span style="color:green">(XNView 设置)复制-粘贴-重新命名image)</span>
 
@@ -211,7 +211,7 @@
 ![/img/fs/18.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/18.gif)
 
 ![/img/fs/19.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/19.gif)
-༢ j2k བཤེར་པར་ཆུང་རུ་གཏོང་ཚུལ།
+### ༢ j2k བཤེར་པར་ཆུང་རུ་གཏོང་ཚུལ།
 
 <span style="color:green">(XNView 设置)批量转换-动作-添加动作-图像-调整大小-像素-百分比-高度-宽度%50-转挨）</span>
 
@@ -232,7 +232,7 @@ j2k-JPEG-2000 དང་ dpi-600 ཡིན་པའི་བཤེར་པར་
 
 ![/img/fs/45.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/45.gif)
 
-༣ dpi གཅིག་གྱུར་བཟོ་ཚུལ།
+### ༣ dpi གཅིག་གྱུར་བཟོ་ཚུལ།
 
 <span style="color:green">(XNView 设置)选择所有-批量转换-动作-添加动作-图像-没定dpi-x-y 300&200-转挨）</span>
 
@@ -252,7 +252,7 @@ j2k-JPEG-2000 དང་ dpi-600 ཡིན་པའི་བཤེར་པར་
 
 ![/img/fs/37.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/37.gif)
 
-༤ པར་ངོས་ཀྱི་མཐོ་ཞེང་གཅིག་གྱུར། 
+### ༤ པར་ངོས་ཀྱི་མཐོ་ཞེང་གཅིག་གྱུར། 
 
 <span style="color:green">(XNView 设置)选择所有-批量转换-动作-添加动作-图像-调整大小-高度-宽度2000&1600-转挨）</span>
 
@@ -275,7 +275,7 @@ j2k-JPEG-2000 དང་ dpi-600 ཡིན་པའི་བཤེར་པར་
 
 ![/img/fs/31.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/31.gif)
 
-༥ TIFF-G4 སྐྱ་པར་བཟོ་ཚུལ།
+### ༥ TIFF-G4 སྐྱ་པར་བཟོ་ཚུལ།
 
 <span style="color:green">(XNView 设置)选择所有-批量转换-动作-添加动作-图像-改变颜色深度-二进制-抖动-没有-输出-格式(tiff-revision-6)-设置-ccitt g4-彩色图像压缩-没有-OK-转挨-OK）</span>
 
@@ -287,7 +287,7 @@ j2k-JPEG-2000 དང་ dpi-600 ཡིན་པའི་བཤེར་པར་
 
 ![/img/fs/29.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/29.gif)
 
-༦ ཚོན་ལྡན་རིགས་JPG ལ་བསྒྱུར་ཚུལ།
+### ༦ ཚོན་ལྡན་རིགས་JPG ལ་བསྒྱུར་ཚུལ།
 
 <span style="color:green">（选择所有-批量转换-输出-格式-JPG-JPEG-设置-质量-80-ok-转挨）</span>
 
@@ -299,7 +299,7 @@ j2k-JPEG-2000 དང་ dpi-600 ཡིན་པའི་བཤེར་པར་
 
 ![/img/fs/43.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/43.gif)
 
-༧ རྒྱབ་ཤའི་ཆེ་ཆུང་སྣོན་སྒྲིག
+### ༧ རྒྱབ་ཤའི་ཆེ་ཆུང་སྣོན་སྒྲིག
 
 <span style="color:green">(XNView 设置)选择所有-批量转换-动作-添加动作-图像-画布大小-高度-宽度2000&1600-位置-选上下左右-转挨）</span>
 
@@ -309,7 +309,7 @@ j2k-JPEG-2000 དང་ dpi-600 ཡིན་པའི་བཤེར་པར་
 
 ![/img/fs/32.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/32.gif)
 
-༨ ཚོན་པར་གྱི་བརྒྱ་ཆ་འཕྲི་ཐབས།
+### ༨ ཚོན་པར་གྱི་བརྒྱ་ཆ་འཕྲི་ཐབས།
 
 <span style="color:green">(XNView 设置)选择所有-批量转换-动作-添加动作-图像-调整大小-像素-百分比-高度-宽度%50-转挨）</span>
 
