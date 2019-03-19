@@ -1,4 +1,4 @@
-བོད་ཡིག 中文
+[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/BDRC--lib-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%89%8B%E6%9C%BA%E8%BD%AF%E4%BB%B6#%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BD%86%E0%BD%A6) [中文]()
 
 ## BDRC Library Mobile App
 
@@ -78,7 +78,7 @@ Meanwhile, the third release will include collaborative features such as request
 ཐོན་གསུམ་བའི་ནང་མཉམ་ལས་ཀྱི་སྡེ་ཚན་འགའ་འཛོམས་ཡོད་དེ། དཔེར་ན། དཔེ་ཆ་བཤེར་འབེབས་ཀྱི་སྙན་ཞུ། ཉར་ཚགས་སྐོར་གྱི་བསམ་འཆར། དཔེ་མཛོད་ནང་གི་དཔེ་ཆའི་ཐད་ཀྱི་བསམ་འཆར། གློག་ཀླད་ནང་བཀོལ་རྒྱུའི་མཉེན་ཆས། མཉེན་ཆས་འདིས་ཁྱེད་
 ཀྱི་གློག་ཀླད་འཆར་པང་ངོས་ནས་ཐད་ཀར་ངེད་ཚོགས་པའི་དཔེ་མཛོད་སྔོག་འདོན་བྱེད་ཐུབ་པར་མ་ཟད་། ངེད་ཚོགས་པའི་དཔེ་མཛོད་ཀྱི་ལས་གཞི་དང་ཕན་ཚུན་མཉམ་ལས་རམ་འདེགས་བྱེད་ཐུབ་པའི་ཆ་རྐྱེན་སོགས་འཛོམས།
 
-
+[དབུ་ལ་འགྲོ།](https://github.com/buda-base/digitization-guidelines/wiki/BDRC--lib-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%89%8B%E6%9C%BA%E8%BD%AF%E4%BB%B6#%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%80%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BD%86%E0%BD%A6) བོད་ཡིག
 
 ## 国际文献保护基金会 图书馆手机软件
 
