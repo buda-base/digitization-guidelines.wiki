@@ -18,7 +18,7 @@
 
 <br>
 
-# ༡ སྙི་ཆས་ཕབ་ལེན།
+### ༡ སྙི་ཆས་ཕབ་ལེན།
 
 <a href="http://www.xnview.com/en/xnviewmp/"><img src="../https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/xn/logo1.jpg" align="right" /></a>
 
