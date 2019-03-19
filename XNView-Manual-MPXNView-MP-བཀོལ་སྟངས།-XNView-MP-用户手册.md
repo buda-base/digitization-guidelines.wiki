@@ -171,7 +171,7 @@
 ![/img/fs/17.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/17.gif)
 
 
-##ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།
+## ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།
 
 ༡ [JPEG བསྐྱར་བསྒྱུར་མང་པོ་བྱེད་མི་རུང་།](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/xnviewmp/archive/#jpeg)
 
@@ -431,7 +431,7 @@ j2k-JPEG-2000 དང་ dpi-600 ཡིན་པའི་བཤེར་པར་
 
 ![/img/fs/54.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/54.gif)
 
-##༡ XNView སྙི་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།
+## XNView སྙི་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།
 <span style="color:green">(设置-综合-路径-打开配置文件位置-(删除-xnview.ini)-重新启动)</span>
 
 སྐབས་རེར་སྙི་ཆས་འདིའི་སྒྲིག་སྒམ་སྟེགས་བུ་མེད་པར་ཆགས་འགྲོ་བས་ངེས་པར་བསྐྱར་སྒྲིག་བྱེད་དགོས། སྐབས་དེར་སྟབས་བདེ་ཤོས་ཀྱི་ཐབས་ལམ་འདི་ལྟར་ཡིན། དེའི་འཆར་སྟོན་གྱི་རྣམ་པ་བཅས་འདི་ལྟར་སྒྲིག་འགོད་བྱེད་དགོས།
