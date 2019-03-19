@@ -1,6 +1,6 @@
 
 ## 1) Fujitsu Fi-7160
-[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-6130z-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-6130z-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-6130z#%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%86%E0%BD%A6-fi-6130z)   [中文]https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-6130z-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-6130z-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-6130z#fi-6130z-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C)
+[བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-6130z-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-6130z-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-6130z#%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%86%E0%BD%A6-fi-6130z)   [中文](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-6130z-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-6130z-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-6130z#fi-6130z-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C)
 
 As aforementioned, BDRC works together alongside Harvard University for storing and archiving digital works. 
 
