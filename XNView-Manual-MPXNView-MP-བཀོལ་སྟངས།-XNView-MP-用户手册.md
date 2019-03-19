@@ -1,6 +1,6 @@
-##དཀར་ཆག
-##གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག
-##གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག
+## དཀར་ཆག
+## གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག
+## གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག
 
 ༡ [སྙི་ཆས་ཕབ་ལེན།](https://buddhistdigitalresourcecenter.github.io/digitization-guidelines/xnviewmp/preparation/#_2)
 
