@@ -1,5 +1,5 @@
 ## དཀར་ཆག
-[ཀ༽གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག](https://github.com/buda-base/digitization-guidelines/wiki/XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#%E0%BD%82%E0%BE%B2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%91%E0%BD%82%E0%BD%BC%E0%BD%A6%E0%BD%94%E0%BD%81%E0%BD%82)
+[ཀ༽གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག](https://github.com/buda-base/digitization-guidelines/wiki/XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#%E0%BD%80-%E0%BD%82%E0%BE%B2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%91%E0%BD%82%E0%BD%BC%E0%BD%A6%E0%BD%94%E0%BD%81%E0%BD%82)
 
 [ཁ༽ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#%E0%BD%89%E0%BD%A2%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6)
 
