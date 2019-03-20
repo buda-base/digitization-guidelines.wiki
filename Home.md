@@ -87,6 +87,7 @@ Content | དཀར་ཆག |
 |[ང༽རྙི་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/08.-XNView-Manual-MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D-XNView-MP-%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C#%E0%BD%84-xnview-%E0%BD%A6%E0%BE%99%E0%BD%B2%E0%BD%86%E0%BD%A6%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%A2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6)|
 
 [09. ScanTailor མཉེན་ཆས་ངོ་སྤྲོད།](https://github.com/buda-base/digitization-guidelines/wiki/09.-ScanTailor-%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D)
+
 |           |
 |-----------|
 |[༡. བཤེར་པར་ནང་འདྲེན་བྱེད་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/09.-ScanTailor-%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D#%E0%BC%A1-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%93%E0%BD%84%E0%BD%A0%E0%BD%91%E0%BE%B2%E0%BD%BA%E0%BD%93%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%9A%E0%BD%B4%E0%BD%A3)
