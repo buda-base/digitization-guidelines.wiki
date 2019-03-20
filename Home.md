@@ -1,4 +1,4 @@
-## 00. Introduction ངོ་སྤྲོད། 介绍
+## [00. Introduction ངོ་སྤྲོད། 介绍](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D)
 
 [Content](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D) | [དཀར་ཆག](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D) | 
 --------|------|
