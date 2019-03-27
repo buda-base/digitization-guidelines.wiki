@@ -1,9 +1,6 @@
 
-(\[)\[(.+?)\].+?\)(.+?\])	-	\1\2\3
-(\[[^\]]+?)\[(.+?)\]\(.+?(\]\(.+?\))	-	\1\2\3
 
-\[(.+?)\]\(.+?((erminology)|(lossary)).+?\)	-	\1
-
+\[([^\]]+?)\]\([^\)]+?((erminology)|(lossary))[^\)]+?\)	-	\1
 
 མཁོ་སྒྲུབ་ཨང	-	[མཁོ་སྒྲུབ་ཨང](https://github.com/buda-base/digitization-guidelines/wiki/12.-Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%95%B0%E5%AD%97%E5%8C%96-%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2-digitization)
 འབྲེལ་མཐུད་པ	-	[འབྲེལ་མཐུད་པ](https://github.com/buda-base/digitization-guidelines/wiki/12.-Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#fr-%E0%BD%A0%E0%BD%96%E0%BE%B2%E0%BD%BA%E0%BD%A3%E0%BD%98%E0%BD%90%E0%BD%B4%E0%BD%91%E0%BD%94-fr)
@@ -122,5 +119,11 @@ dpi	-	[dpi](https://github.com/buda-base/digitization-guidelines/wiki/12.-Termin
 མིག་བཤེར་དཔྱད་བསྡུར	-	[བཤེར་པར་མིག་བཤེར་དཔྱད་བསྡུར](https://github.com/buda-base/digitization-guidelines/wiki/12.-Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%A7%86%E8%A7%89%E8%AF%84%E4%BC%B0-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%98%E0%BD%B2%E0%BD%82%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2-visual-evaluation)
 ཨང་ཅན་ཡིག་ཆ	-	[ཨང་ཅན་ཡིག་ཆ](https://github.com/buda-base/digitization-guidelines/wiki/12.-Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%95%B0%E5%AD%97%E6%96%87%E4%BB%B6-%E0%BD%A8%E0%BD%84%E0%BD%85%E0%BD%93%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BD%86-digital-file)
 
-(\[)\[(.+?)\].+?\)(.+?\])	-	\1\2\3
+
+(\[)\[([^\]]+?)\].+?\)(.*?\])	-	\1\2\3
+(\[)\[([^\]]+?)\].+?\)(.*?\])	-	\1\2\3
+
 (\[[^\]]+?)\[(.+?)\]\(.+?(\]\(.+?\))	-	\1\2\3
+(\[[^\]]+?)\[(.+?)\]\(.+?(\]\(.+?\))	-	\1\2\3
+
+
