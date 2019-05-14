@@ -1,5 +1,4 @@
 ## [00. Introduction ངོ་སྤྲོད། 介绍](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D)
-
 |       |      |
 |-------|------|
 [Introduction](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D#introduction) | [དྲ་ཚིགས་ངོ་སྤྲོད་མདོར་བསྡུས།](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D#%E0%BD%91%E0%BE%B2%E0%BD%9A%E0%BD%B2%E0%BD%82%E0%BD%A6%E0%BD%84%E0%BD%BC%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BD%A2%E0%BD%96%E0%BD%A6%E0%BE%A1%E0%BD%B4%E0%BD%A6) 
@@ -18,7 +17,6 @@
 [Image size & Resolution](https://github.com/buda-base/digitization-guidelines/wiki/01.-Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#image-size--resolution) | [བཤེར་པར་གྱི་ཆེ་ཆུང་དང་གསལ་ཆ།](https://github.com/buda-base/digitization-guidelines/wiki/01.-Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%82%E0%BE%B1%E0%BD%B2%E0%BD%86%E0%BD%BA%E0%BD%86%E0%BD%B4%E0%BD%84%E0%BD%91%E0%BD%84%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86)
 
 ## [02. Standards ཚད་གཞི། 数字化标](https://github.com/buda-base/digitization-guidelines/wiki/02.-Standards-%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96%E6%A0%87)
-
 |       |        |       |
 |--------|--------|-------|
 [Digitization Standards](https://github.com/buda-base/digitization-guidelines/wiki/02.-Standards-%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96%E6%A0%87#digitization-standards) | [ཨང་བསྒྱུར་ཚད་གཞི།](https://github.com/buda-base/digitization-guidelines/wiki/02.-Standards-%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96%E6%A0%87#%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2) | [数字化标准](https://github.com/buda-base/digitization-guidelines/wiki/02.-Standards-%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96%E6%A0%87#%E6%95%B0%E5%AD%97%E5%8C%96%E6%A0%87%E5%87%86)
