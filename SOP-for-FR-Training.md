@@ -1,10 +1,11 @@
 # Aim
-### To achieve the digitization standard set by the BDRC
+To achieve the digitization standard set by the BDRC
 ### Digitization Standard
-The images of a work are presented in two formats: 1) the archival images and 2) the web images. The web images are derived from the archival images, and both sets of images are kept within a "work folder". Image names, cropping, and orientation should match in both image sets; whole file size, format, color depth, DPI, and compression may be different. Check out the sample files here: [single volume](haha.jpg), [multiple volume](haha.jpg)).
+The images of a work are presented in two formats: 
+1) the archival images and 
+2) the web images. 
 
-
-### **Archive Image Requirements**
+ **Archive Image Requirements**
 
 | Feature | Standard | 
 | ------------ | ------------- | 
@@ -14,7 +15,7 @@ The images of a work are presented in two formats: 1) the archival images and 2)
 | Pixel dimensions | consistent width |
 | Quality | 1 page per image, no borders, no scan lines, no artifacts
 
-### **Web Images Requirements**
+ **Web Images Requirements**
 
 | Feature | Standard | 
 | ------------ | ------------- | 
@@ -24,3 +25,10 @@ The images of a work are presented in two formats: 1) the archival images and 2)
 | Pixel dimensions | consistent width |
 | File size | smaller than 400 KB | 
 
+# Concepts (General Knowledge)
+1. [Format](https://github.com/buda-base/digitization-guidelines/wiki/01.-Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#file-size)
+1. [Compression](https://github.com/buda-base/digitization-guidelines/wiki/01.-Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#common-file-formats-for-digital-images)
+1. [Accession number](https://github.com/buda-base/digitization-guidelines/wiki/03.-Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D%EF%BC%88%E6%95%B0%E5%AD%97%E5%8C%96%EF%BC%89%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E7%9A%84%E5%BB%BA%E8%AE%AE#3-cataloging)
+1. [Folder structure](https://github.com/buda-base/digitization-guidelines/wiki/02.-Standards-%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96%E6%A0%87#folder-structure)
+
+# Procedure
