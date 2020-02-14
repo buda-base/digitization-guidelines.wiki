@@ -95,7 +95,7 @@ The images of a work are presented in at least three folders:
 
 The web images are the images that will appear on the website and should be derivable from the archival images automatically.
 
-Source Folder Requirements
+### Standard Source Folder
 The source images should come as they are originally, organized by volume (one per folder) if relevant. Original files should undergo no processing, except in the case of RAW images that should be converted to TIFF with:
 * compression by order of preference: zip, lzw (only for 8-bit cases, please do not use lzw for 16 bit), no compression
 * 16bit /canal
@@ -104,34 +104,38 @@ The source images should come as they are originally, organized by volume (one p
 
 ### **Standard Archive Images**
 <details>
- <summary>We should document the following options:</summary>
+ <summary>We should document the following options:
 
 * definition of remarkable artefact: manuscript or remarkably beautiful edition (xylo or modern)
 * images should be encoded as grayscale in the following two cases:
    1. when the original is grayscale (ex: scan of a microfilm that is in grayscale, or scan of a xerox reproduction)
-   1. scan of an unillustrated page of an unremarkable modern edition printed in black ink </details>
+   1. scan of an unillustrated page of an unremarkable modern edition printed in black ink </summary>
+
+| Feature | Standard | 
+| ------------ | ------------- | 
+| File format |TIFF with the following compression in order of preference:<ul><li>Zip(most compressed, different from LZW)</li><li>LZW (except in 16 bit case, as this makes the files larger than uncompressed ones)</li><li>no compression</li></ul> </li></ul>|
+| Resolution indication|<ul><li>400 dpi of the original artefact</li><li>600 dpi of the original artefact for remarkable ones</li></ul>               |
+| Bit depth | <ul><li>8 bit/canal (24 bit total) in the general case</li><li>16 bit/canal (48 bit total for color images) for remarkable artefacts</li></ul>
+| Color space | For color images:<ul><li>sRGB in the general case</li><li>Adobe RGB or ProRGB for remarkable artefacts</li></ul> For greyscale:<ul><li>Grey Gamma 2.2 </li></ul>                    
+| Pixel dimensions| consistent width |
+| Processing that should be applied at this stage | <ul><li>file naming (see tutorial)</li><li>rotating</li><li>(no resizing)</li><li>tiff compression (see tutorial)</li><li>make complete exif metadata (see tutorial)<ul><li> for images from camera:</li><li>cropping (see tutorial)</li><li>color correction (see tutorial)</li><li>lens correction (see tutorial)</li><li>include actual dpi in the metadata (see tutorial)
+</li></ul> </li></ul> </details>
+
+
+### **Standard Web Images**
+images should be encoded as:
+
+* grayscale when the original is grayscale (ex: scan of a microfilm that is in grayscale, or scan of a xerox reproduction)
+* grayscale for a non-illustrated page of a remarkable modern edition printed in black ink
+* binary (black and white) for a non-illustrated page of an unremarkable modern edition printed in black ink 
 
 
 | Feature | Standard | 
 | ------------ | ------------- | 
-| File format |
-* TIFF with the following compression in order of preference: 
-* Zip (most compressed, different from LZW) 
-* LZW (except in 16 bit case, as this makes the files larger than uncompressed ones) 
-* no compression 
-
-| Color profile |                |
-| consistent width |
-| Quality |                       |
- ### **Standard Web Images**
-
-| Feature | Standard | 
-| ------------ | ------------- | 
-| File Format | JPEG (**.jpg**) for color pages, TIFF G4 compression (**.tif**) for text only pages 
-| Resolution | consistent ppi/[dpi](https://github.com/buda-base/digitization-guidelines/wiki/12.-Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) |
-| Color Profile | RGB 24-bits for JPEG, BW 1-bit for TIFF |
-| Pixel dimensions | consistent width |
-| File size | smaller than 400 KB | 
+| File format | <ul><li>JPEG for color and grayscale images</li><li>TIFF G4 compression for binary images</li></ul> 
+| Color Profile | <ul><li>sRGB (color)/Grey Gamma 2.2</li></ul>
+| File size | Color images: <ul><li>smaller than 900 KB for remarkable or difficult to read artefacts</li><li>smaller than 600 KB otherwise</li></ul> grayscale:<ul><li>smaller than 400 KB for remarkable or difficult to read artefacts</li><li>smaller than 200 KB otherwise</li></ul>Binary (black and white):<ul><li>smaller than 100 KB</li></ul>|
+| Processing that should be applied at this stage | <ul><li>jpeg encoding and optimization (see tutorial)</li><li>tiff G4 encoding (see tutorial)</li><li>resizing, with dpi conservation (see tutorial)</li></ul> </li></ul></li> 
 
 
 
