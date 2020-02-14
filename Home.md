@@ -1,6 +1,6 @@
 ### Standards
 ### Audit tool
-### USAID Digitization Project
+### USAID digitization project
 ### Fragile Palm Leaves
 ### DDD Burma
-### Mongolian Library Digitization
+### Mongolian library digitization
