@@ -22,12 +22,12 @@ Note that under normal conditions, opening a JPEG and re-encoding it (even with 
 
 ## Options
 
-##### [Subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling)
+#### [Subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling)
 
 - for remarkable or difficult to read artefacts, choose `4:4:4 (1x1, 1x1, 1x1)` 
 - for unremarkable readable artefacts, check if `4:2:2 (2x2, 1x1, 1x1)` (lesser quality but smaller size) makes a noticeable difference
 
-##### [Progressive/Interlacing](https://en.wikipedia.org/wiki/Interlacing_(bitmaps))
+#### [Progressive/Interlacing](https://en.wikipedia.org/wiki/Interlacing_(bitmaps))
 
 This feature is not important for images served by BDRC per se, but it makes images (above 10kB) smaller and thus it is necessary to apply it.
 
