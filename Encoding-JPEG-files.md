@@ -35,13 +35,13 @@ This feature is not important for images served by BDRC per se, but it makes ima
 
 When downsizing the image, having a pixel size that is a multiple of 16 in both directions can help future operations. This is not an optional requirement.
 
-#### color profile
+#### color profile conversion
 
 If the image is not in the final color profile for web images (`sRGB` for color images, `Gray Gamma 2.2` for grayscale images), convert it using the intent:
 - `Perceptual` if the artefact contains very strong colors
 - `Relative colorimetry` otherwise
 
-This has the consequence of making the image size significantly (50%) larger in some cases.
+This has the consequence of making the image size significantly (50%) larger in some cases. If your project falls in one of these cases, it's probably not worth converting unless the difference in quality is worth.
 
 #### simple options
 - do not use arithmetic encoding (not supported by web browsers)
