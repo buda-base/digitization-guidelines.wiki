@@ -16,7 +16,7 @@ There is no rule that can be applied in all cases, so when compressing images:
 
 ##### [SSIM evaluation](https://en.wikipedia.org/wiki/Structural_similarity)
 
-Some automatic evaluations exist and can be used to measure how lossy the settings are on an image, such as [SSIM](https://en.wikipedia.org/wiki/Structural_similarity). These standards are criticized for not representing the human experience correctly, but can be a good indication. These measures are very easy to get in different ways (Python, imagemagick, etc.). It's impossible to give a standard of factor 
+In case you want to evaluate how much lossy your settings are, some automatic evaluations mechanisms can be used, such as [SSIM](https://en.wikipedia.org/wiki/Structural_similarity). These standards are criticized for not representing the human experience correctly, but can be a starting point nonetheless, and can help automatize the process. These measures are very easy to get in different ways (Python, imagemagick, etc.). It's impossible to give a standard of SSIM value, but 0.95 can be an example of target to have in mind.
 
 ##### Re-encoding
 
