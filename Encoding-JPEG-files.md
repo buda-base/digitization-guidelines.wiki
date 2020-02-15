@@ -1,5 +1,3 @@
-# Encoding JPEG files
-
 This page is a summary of advises for encoding JPEG files for the web folder. It is in no way a complete guide and self experimentation is necessary.
 
 ## General guidelines
