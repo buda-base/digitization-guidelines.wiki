@@ -3,12 +3,12 @@ This page is a summary of advises for encoding JPEG files for the web folder. It
 ## General guidelines
 
 The main goal of this operation is to compress the archival image so that it fits the size of the images in the web folder according to the standards. To accomplish this, two aspects are important:
-- tuning the "quality" and subsampling values when saving the image
+- tuning the *quality*, *subsampling* (see below) and *smoothing* (if available) values when saving the image
 - downsize the image dimensions
 - choosing the right compression mechanisms (which are described in further sections)
 
 There is no rule that can be applied in all cases, so when compressing images:
-- experiment with the quality and sub-sampling until you find a point where the quality is visibly affected
+- experiment with the *quality*, *smoothing* and *sub-sampling* values until you find a point where the quality is visibly affected
 - at this point, export the image with full optimization (see below) and see if it fits the standard value of size (in kB)
 - if it does not, downsize the image dimensions and try again from the beginning
 
@@ -33,9 +33,16 @@ This feature is not important for images served by BDRC per se, but it makes ima
 
 #### pixel dimensions
 
-Having a pixel size that is a multiple of 16 in both directions can help rotate, resize, etc. in a more efficient and lossless way. This is not a requirement but it can help.
+When downsizing the image, having a pixel size that is a multiple of 16 in both directions can help future operations. This is not an optional requirement.
 
-## optimization
+#### other simple options
+- do not use arithmetic encoding (not supported by web browsers)
+- do not record a thumbnail in the metadata
+- keep all metadata of the original (including EXIF, XMP and IPTC), except the thumbnail
+- use the *Floating* DCT method
+- do not save restart markers
+
+## Optimization
 
 Optimization is a matter than can be complex. In its most simple form, it is an option in a software that exports JPG. It basically makes the JPG smaller in a lossless way, at the cost of some processing time during encoding. Web images must be optimized.
 
