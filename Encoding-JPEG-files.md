@@ -4,10 +4,23 @@ This page is a summary of advises for encoding JPEG files for the web folder. It
 
 ## General guidelines
 
+The main goal of this operation is to compress the archival image so that it fits the size of the images in the web folder according to the standards. To accomplish this, two aspects are important:
+- tuning the "quality" and subsampling values when saving the image
+- downsize the image dimensions
+- choosing the right compression mechanisms (which are described in further sections)
 
-#### Re-encoding
+There is no rule that can be applied in all cases, so when compressing images:
+- experiment with the quality and sub-sampling until you find a point where the quality is visibly affected
+- at this point, export the image with full optimization (see below) and see if it fits the standard value of size (in kB)
+- if it does not, downsize the image dimensions and try again from the beginning
 
-Note that under normal conditions, opening a JPEG and reencoding it (even with higher quality) is a lossy operation and should be avoided at all cost.
+##### [SSIM evaluation](https://en.wikipedia.org/wiki/Structural_similarity)
+
+Some automatic evaluations exist and can be used to measure how lossy the settings are on an image, such as [SSIM](https://en.wikipedia.org/wiki/Structural_similarity). These standards are criticized for not representing the human experience correctly, but can be a good indication. These measures are very easy to get in different ways (Python, imagemagick, etc.). It's impossible to give a standard of factor 
+
+##### Re-encoding
+
+Note that under normal conditions, opening a JPEG and re-encoding it (even with higher quality) is a lossy operation and should be avoided at all cost. One exception is the optimization encoding which is lossless.
 
 ## Options
 
@@ -16,14 +29,19 @@ Note that under normal conditions, opening a JPEG and reencoding it (even with h
 - for remarkable or difficult to read artefacts, choose `4:4:4 (1x1, 1x1, 1x1)` 
 - for unremarkable readable artefacts, check if `4:2:2 (2x2, 1x1, 1x1)` (lesser quality but smaller size) makes a noticeable difference
 
-#### [Progressive/Interlacing](https://en.wikipedia.org/wiki/Interlacing_(bitmaps))
+##### [Progressive/Interlacing](https://en.wikipedia.org/wiki/Interlacing_(bitmaps))
 
 This feature is not important for images served by BDRC per se, but it makes images (above 10kB) smaller and thus it is necessary to apply it.
 
 #### pixel dimensions
 
-Having a pixel size that is a multiple of 16 in both directions can help rotate, resize, etc. in a more efficient and lossless way. This is not a requirement but it can help. (TODO: put that in the archive images stuff.)
+Having a pixel size that is a multiple of 16 in both directions can help rotate, resize, etc. in a more efficient and lossless way. This is not a requirement but it can help.
 
 ## optimization
 
+Optimization is a matter than can be complex. In its most simple form, it is an option in a software that exports JPG. It basically makes the JPG smaller in a lossless way, at the cost of some processing time during encoding. Web images must be optimized.
 
+The main issue is that not all software use the same libraries and thus have varying optimization performances. The best of them at the time when this article is written is the [mozjpeg library](https://github.com/mozilla/mozjpeg). It has a `jpegtrans` command line tool that can re-encode any jpg with better optimization (note that unlike regular encoding discussed earlier, this operation can be done several times without any loss). If you're sending images to BDRC, please use mozjpeg, it will save about 5 to 10% size, and will:
+- improve the user experience in places where internet connection (or peering to the US) is not good
+- save BDRC some architecture expenses
+- save some electricity in the cloud, and thus generate more eco-friendy images
