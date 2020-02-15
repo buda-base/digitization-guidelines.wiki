@@ -35,12 +35,21 @@ This feature is not important for images served by BDRC per se, but it makes ima
 
 When downsizing the image, having a pixel size that is a multiple of 16 in both directions can help future operations. This is not an optional requirement.
 
-#### other simple options
+#### color profile
+
+If the image is not in the final color profile for web images (`sRGB` for color images, `Gray Gamma 2.2` for grayscale images), convert it using the intent:
+- `Perceptual` if the artefact contains very strong colors
+- `Relative colorimetry` otherwise
+
+This has the consequence of making the image size significantly (50%) larger in some cases.
+
+#### simple options
 - do not use arithmetic encoding (not supported by web browsers)
 - do not record a thumbnail in the metadata
 - keep all metadata of the original (including EXIF, XMP and IPTC), except the thumbnail
 - use the *Floating* DCT method
 - do not save restart markers
+- embed the color profile
 
 ## Optimization
 
