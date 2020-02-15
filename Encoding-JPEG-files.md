@@ -4,7 +4,7 @@ This page is a summary of advises for encoding JPEG files for the web folder. It
 
 The main goal of this operation is to compress the archival image so that it fits the size of the images in the web folder according to the standards. To accomplish this, two aspects are important:
 - tuning the *quality*, *subsampling* (see below) and *smoothing* (if available) values when saving the image
-- downsize the image dimensions
+- downsize the image dimensions (see [below](#pixel-dimensions-downsizing) for dpi caveat)
 - choosing the right compression mechanisms (which are described in further sections)
 
 There is no rule that can be applied in all cases, but a reasonable workflow can be:
@@ -31,9 +31,13 @@ Note that under normal conditions, opening a JPEG and re-encoding it (even with 
 
 This feature is not important for images served by BDRC per se, but it makes images (above 10kB) smaller and thus it is necessary to apply it.
 
-#### pixel dimensions
+#### pixel dimensions (downsizing)
 
-When downsizing the image, having a pixel size that is a multiple of 16 in both directions can help future operations. This is not an optional requirement.
+When downsizing you need to make sure that the software you are using also downsizes the dpi, so that it continues to correspond to the [artefactual dpi](https://github.com/buda-base/digitization-guidelines/wiki/Including-Original-DPI). Some software might do it automatically but not all, so great attention must be given to this important detail.
+
+Note that you should downscale all the images in a volume by the same factor (if possible), so that the experience is coherent in an image viewer.
+
+Finally, having a pixel size that is a multiple of 16 in both directions can help future operations. This is an optional requirement.
 
 #### color profile conversion
 
