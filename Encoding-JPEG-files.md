@@ -7,7 +7,7 @@ The main goal of this operation is to compress the archival image so that it fit
 - downsize the image dimensions
 - choosing the right compression mechanisms (which are described in further sections)
 
-There is no rule that can be applied in all cases, so when compressing images:
+There is no rule that can be applied in all cases, but a reasonable workflow can be:
 - experiment with the *quality*, *smoothing* and *sub-sampling* values until you find a point where the quality is visibly affected
 - at this point, export the image with full optimization (see below) and see if it fits the standard value of size (in kB)
 - if it does not, downsize the image dimensions and try again from the beginning
