@@ -14,9 +14,12 @@ To apply color adjustment, there needs to be a color target in the image (such a
 
 #### Example software / targets
 
+Possible targets for color calibration include:
 - QPcard
-- ColorChecker SG from x-rite
-- [OpenDICE](http://www.digitizationguidelines.gov/guidelines/digitize-OpenDice.html)
+- ColorChecker SG from x-rite, or the [OpenDICE](http://www.digitizationguidelines.gov/guidelines/digitize-OpenDice.html) version
+
+In terms of software, the open-source [Argyll](http://www.argyllcms.com/) works well, see [this tutorial](http://webstaff.itn.liu.se/~karlu20/div/howto/qpcard201_argyll.php).
 
 #### Applying color profile
 
+In the end of the adventure, you should get a `.icc` color profile file. You should then assign it to the archive files. Note that at that point it's best not to convert the image in that color space, but keep the original pixels and assign the color profile.
