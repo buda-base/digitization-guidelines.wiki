@@ -56,7 +56,7 @@ The source images should come as they are originally, organized by volume (one p
 Archive folder is in root folder named with work number. Archive folder contains volume folders named as 01, 02 etc. The images in the archive folder are larger in size and is for long term archival. Each volume folders contain images with certain file format and size as mentioned in [Standard Archive image](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards#standard-archive-images).
 <details><summary> Example </summary><blockquote>
 <details><summary> 📂 W2KG209273 </summary><blockquote>
-<details><summary> 📄 AB0001.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
+<details><summary> 📄 W2KG209273.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
 </blockquote></details>
 <details><summary> 📂 archive </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
@@ -79,7 +79,7 @@ Archive folder is in root folder named with work number. Archive folder contains
 Web folder is in root folder named with work number. Web folder contains volume folders named as 01, 02 etc. Web images for the website and the apps. Each volume folders contain images with certain file format and size as mentioned in [Standard Web image](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards#standard-web-images).
 <details><summary> Example </summary><blockquote>
 <details><summary> 📂 W2KG209273 </summary><blockquote>
-<details><summary> 📄 AB0001.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
+<details><summary> 📄 W2KG209273.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
 </blockquote></details>
 <details><summary> 📂 archive </summary><blockquote></blockquote></details>
 <details><summary> 📂 image </summary><blockquote>
