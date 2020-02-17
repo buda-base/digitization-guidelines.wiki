@@ -37,8 +37,7 @@
 The source images should come as they are originally, organized by volume (one per folder) if relevant. Original files should undergo no processing. 
 
 <details><summary> Example </summary><blockquote>
-<details><summary> 📂 W2KG209273 </summary><blockquote>
-<details><summary> 📂 archive </summary><blockquote>
+<details><summary> 📂 Source folder </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 
 ![0003](https://user-images.githubusercontent.com/42564256/74625281-c02f1500-5186-11ea-95b8-7bce6a7e21ea.png) 0001.tif - (JPEG), RGB, 603.04KB
@@ -54,8 +53,11 @@ The source images should come as they are originally, organized by volume (one p
 
 ## Archive folder 
 
+Archive folder is in root folder named with work number. Archive folder contains volume folders named as 01, 02 etc. The images in the archive folder are larger in size and is for long term archival. Each volume folders contain images with certain file format and size as mentioned in [Standard Archive image](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards#standard-archive-images).
 <details><summary> Example </summary><blockquote>
 <details><summary> 📂 W2KG209273 </summary><blockquote>
+<details><summary> 📄 AB0001.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
+</blockquote></details>
 <details><summary> 📂 archive </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 
@@ -67,12 +69,19 @@ The source images should come as they are originally, organized by volume (one p
 
 ![0006](https://user-images.githubusercontent.com/42564256/74625285-c1f8d880-5186-11ea-95e4-7a393eb60598.png) 0004.tif - (JPEG), RGB, 554.01KB
 
-</blockquote></details></blockquote></details></blockquote></details></blockquote></details>
+</blockquote></details></blockquote></details>
+<details><summary> 📂 image </summary><blockquote>
+
+</blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details>
+
 
 ## Web folder
-
+Web folder is in root folder named with work number. Web folder contains volume folders named as 01, 02 etc. Web images for the website and the apps. Each volume folders contain images with certain file format and size as mentioned in [Standard Web image](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards#standard-web-images).
 <details><summary> Example </summary><blockquote>
 <details><summary> 📂 W2KG209273 </summary><blockquote>
+<details><summary> 📄 AB0001.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
+</blockquote></details>
+<details><summary> 📂 archive </summary><blockquote></blockquote></details>
 <details><summary> 📂 image </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 
@@ -83,7 +92,7 @@ The source images should come as they are originally, organized by volume (one p
 ![0005](https://user-images.githubusercontent.com/42564256/74634575-17d97a80-519f-11ea-938c-37fc1ce5faa7.jpg) 0003.JPG -(Grayscale), RGB, 150.36KB
 
 ![0006](https://user-images.githubusercontent.com/42564256/74634577-18721100-519f-11ea-835a-77bf6adc63d0.jpg) 0004.JPG - (Grayscale), RGB, 128.40KB
-</blockquote></details></blockquote></details></blockquote></details></blockquote></details>
+</blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details>
 
 # Caveats
 
