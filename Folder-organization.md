@@ -1,6 +1,89 @@
-## Source folder
+## Standard Folder Structure
 
-## Archive and web folder
+
+📂 **AB0001** *- work folder named with the current text's Accession Number*
+
+* 📄 **AB0001.xlsx** *- ["Bibliographic Info Sheet" ](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1620906/Biblio_en_2017.1.xlsx)in Excel format
+* 📂 **archive** - large size images for long term archival
+    * 📂 **01** - volume 1 folder. One folder per volume
+        * 🖼 **0001.tif** - cover image 
+        * 🖼**0002.tif** - text image in JPEG2000, RGB, wavelets compression
+        * 🖼 **0003.tif** - ...
+    * 📂 **02** - volume 2 folder
+        * 🖼 **0001.tif**
+        * 🖼 **0002.tif**
+    * 📁 **03** - ...
+        * 🖼 **0001.tif**
+        * 🖼 **0002.tif**
+
+* 📂 **images** - small size web images for the website and the apps
+    * 📂 **01**
+        * 🖼 **0001.jpg** - cover image in JPEG, RGB, JPEG compression
+        * 🖼 **0002.tif** - text image in TIFF, BW, G4 compression
+        * 🖼 **0003.tif** - ...
+    * 📁 **02**
+    * 📁 **03**
+
+* 📂 **Sources**  - comment here 
+    * 📂 **01**
+        * 🖼 **0001.jpg** - ???
+        * 🖼 **0002.tif** - ????
+        * 🖼 **0003.tif** - …
+    * 📁 **02**
+    * 📁 **03**
+    
+
+## Source folder
+The source images should come as they are originally, organized by volume (one per folder) if relevant. Original files should undergo no processing. 
+
+<details><summary> Example </summary><blockquote>
+<details><summary> 📂 W2KG209273 </summary><blockquote>
+<details><summary> 📂 archive </summary><blockquote>
+<details><summary> 📂 01 </summary><blockquote>
+
+![0003](https://user-images.githubusercontent.com/42564256/74625281-c02f1500-5186-11ea-95b8-7bce6a7e21ea.png) 0001.tif - (JPEG), RGB, 603.04KB
+
+![0004](https://user-images.githubusercontent.com/42564256/74625282-c1604200-5186-11ea-9a21-c9affd1cbe39.png) 0002.tif - (JPEG), RGB, 386.57KB
+
+![0005](https://user-images.githubusercontent.com/42564256/74625284-c1f8d880-5186-11ea-9499-13b5da0cf3fe.png) 0003.tif - (JPEG), RGB, 503.19KB
+
+![0006](https://user-images.githubusercontent.com/42564256/74625285-c1f8d880-5186-11ea-95e4-7a393eb60598.png) 0004.tif - (JPEG), RGB, 554.01KB
+
+</blockquote></details></blockquote></details></blockquote></details></blockquote></details>
+
+
+## Archive folder 
+
+<details><summary> Example </summary><blockquote>
+<details><summary> 📂 W2KG209273 </summary><blockquote>
+<details><summary> 📂 archive </summary><blockquote>
+<details><summary> 📂 01 </summary><blockquote>
+
+![0003](https://user-images.githubusercontent.com/42564256/74625281-c02f1500-5186-11ea-95b8-7bce6a7e21ea.png) 0001.tif - (JPEG), RGB, 603.04KB
+
+![0004](https://user-images.githubusercontent.com/42564256/74625282-c1604200-5186-11ea-9a21-c9affd1cbe39.png) 0002.tif - (JPEG), RGB, 386.57KB
+
+![0005](https://user-images.githubusercontent.com/42564256/74625284-c1f8d880-5186-11ea-9499-13b5da0cf3fe.png) 0003.tif - (JPEG), RGB, 503.19KB
+
+![0006](https://user-images.githubusercontent.com/42564256/74625285-c1f8d880-5186-11ea-95e4-7a393eb60598.png) 0004.tif - (JPEG), RGB, 554.01KB
+
+</blockquote></details></blockquote></details></blockquote></details></blockquote></details>
+
+## Web folder
+
+<details><summary> Example </summary><blockquote>
+<details><summary> 📂 W2KG209273 </summary><blockquote>
+<details><summary> 📂 image </summary><blockquote>
+<details><summary> 📂 01 </summary><blockquote>
+
+![0003](https://user-images.githubusercontent.com/42564256/74634572-16a84d80-519f-11ea-9464-a418cbcdd840.jpg) 0001.JPG - (Grayscale), RGB, 133.96KB
+
+![0004](https://user-images.githubusercontent.com/42564256/74634574-17d97a80-519f-11ea-977b-aea9d6fa0f72.jpg) 0002.JPG - (Grayscale), RGB, 98.33KB
+
+![0005](https://user-images.githubusercontent.com/42564256/74634575-17d97a80-519f-11ea-938c-37fc1ce5faa7.jpg) 0003.JPG -(Grayscale), RGB, 150.36KB
+
+![0006](https://user-images.githubusercontent.com/42564256/74634577-18721100-519f-11ea-835a-77bf6adc63d0.jpg) 0004.JPG - (Grayscale), RGB, 128.40KB
+</blockquote></details></blockquote></details></blockquote></details></blockquote></details>
 
 # Caveats
 
