@@ -103,13 +103,12 @@ The source images should come as they are originally, organized by volume (one p
 
 
 ### **Standard Archive Images**
-<details>
- <summary>We should document the following options:
+We should document the following options:
 
 * definition of remarkable artefact: manuscript or remarkably beautiful edition (xylo or modern)
 * images should be encoded as grayscale in the following two cases:
    1. when the original is grayscale (ex: scan of a microfilm that is in grayscale, or scan of a xerox reproduction)
-   1. scan of an unillustrated page of an unremarkable modern edition printed in black ink </summary>
+   1. scan of an unillustrated page of an unremarkable modern edition printed in black ink 
 
 | Feature | Standard | 
 | ------------ | ------------- | 
@@ -119,7 +118,7 @@ The source images should come as they are originally, organized by volume (one p
 | Color space | For color images:<ul><li>sRGB in the general case</li><li>Adobe RGB or ProRGB for remarkable artefacts</li></ul> For greyscale:<ul><li>Grey Gamma 2.2 </li></ul>                    
 | Pixel dimensions| consistent width |
 | Processing that should be applied at this stage | <ul><li>file naming (see tutorial)</li><li>rotating</li><li>(no resizing)</li><li>tiff compression (see tutorial)</li><li>make complete exif metadata (see tutorial)<ul><li> for images from camera:</li><li>cropping (see tutorial)</li><li>color correction (see tutorial)</li><li>lens correction (see tutorial)</li><li>include actual dpi in the metadata (see tutorial)
-</li></ul> </li></ul> </details>
+</li></ul> </li></ul>
 
 
 ### **Standard Web Images**
@@ -136,13 +135,3 @@ images should be encoded as:
 | Color Profile | <ul><li>sRGB (color)/Grey Gamma 2.2</li></ul>
 | File size | Color images: <ul><li>smaller than 900 KB for remarkable or difficult to read artefacts</li><li>smaller than 600 KB otherwise</li></ul> grayscale:<ul><li>smaller than 400 KB for remarkable or difficult to read artefacts</li><li>smaller than 200 KB otherwise</li></ul>Binary (black and white):<ul><li>smaller than 100 KB</li></ul>|
 | Processing that should be applied at this stage | <ul><li>jpeg encoding and optimization (see tutorial)</li><li>tiff G4 encoding (see tutorial)</li><li>resizing, with dpi conservation (see tutorial)</li></ul> </li></ul></li> 
-
-
-
-# Concepts (General Knowledge)
-1. [Format](https://github.com/buda-base/digitization-guidelines/wiki/01.-Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#file-size)
-1. [Compression](https://github.com/buda-base/digitization-guidelines/wiki/01.-Digitization-%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96#common-file-formats-for-digital-images)
-1. [Accession number](https://github.com/buda-base/digitization-guidelines/wiki/03.-Digitization-Workflow--%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D%EF%BC%88%E6%95%B0%E5%AD%97%E5%8C%96%EF%BC%89%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E7%9A%84%E5%BB%BA%E8%AE%AE#3-cataloging)
-1. [Folder structure](https://github.com/buda-base/digitization-guidelines/wiki/02.-Standards-%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E6%95%B0%E5%AD%97%E5%8C%96%E6%A0%87#folder-structure)
-
-# Procedure
