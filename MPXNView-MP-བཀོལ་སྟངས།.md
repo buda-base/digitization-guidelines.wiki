@@ -138,6 +138,8 @@ Drive ཆེ་ཤོས་སྟེང་བསྣུན།-新近文件夹ས�
 
 <span style="color:green">མདོར་བསྟན།-ཤོག་གྲངས་ཞིབ་འཇུག-ཚང་དགོས-ལྷག་པ་བསུབ་དགོས-ཆད་པ་ཤོག་ཚབ་སྣོན་དགོས-མཐའ་དོན་མིང་གཅིག་གྱུར་དགོས།</span>
 
+![001](https://user-images.githubusercontent.com/42564256/74791814-7f560e00-52f6-11ea-9e68-f611f7687f49.PNG)
+
 <details><summary>རྒྱས་བཤད།།</summary><blockquote>
 
 འདིའི་ཐད་གཙོ་བོ་ནོར་འཁྲུལ་རིགས་གཉིས་ཏེ་ཆད་ལྷག་གཉིས་ཡོད། གྲིབ་ནག་གཏུབ་རྗེས་[བརྩམས་ཆོས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%B7%A5%E4%BD%9C-%E0%BD%96%E0%BD%A2%E0%BE%A9%E0%BD%98%E0%BD%A6%E0%BD%86%E0%BD%BC%E0%BD%A6-work)་དེའི་ཤོག་གྲངས་ཚང་མིན་དང་ནོར་འཛོལ་རིགས་བྱུང་ཡོད་མེད་ལ་ཞིབ་འཇུག་བྱེད་དགོས། ཞིབ་འཇུག་བྱེད་ཐབས་དུ་མ་ཡོད་མོད་འདིར་ངོ་སྤྲོད་བྱེད་རྒྱུའི་ཐབས་ལམ་ནི། དང་པོ་དབུ་ཤོག་ནས་དཀར་ཆག་ལ་ཐུག་གི་བར་ཨང་སྡེ་གཅིག་བཟོས། གཉིས་པ།  དཀར་ཆག་ནས་གཞུང་དངོས་ལ་ཐུག་གི་བར་ཨང་སྡེ་གཅིག་བཟོས། གསུམ་པ། གཞུང་དངོས་ལ་ཨང་སྡེ་གཅིག་བཟོས་ན་ཤོག་གྲངས་ཞིབ་འཇུག་ཧ་ཅང་སྟབས་བདེ་ཡིན་ཏེ། [བརྩམས་ཆོས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%B7%A5%E4%BD%9C-%E0%BD%96%E0%BD%A2%E0%BE%A9%E0%BD%98%E0%BD%A6%E0%BD%86%E0%BD%BC%E0%BD%A6-work)་རང་གི་ཤོག་གྲངས་དང་ད་ལྟ་སྤྲད་པའི་ཨང་གྲངས་གཉིས་གཅིག་མཚུངས་ཡིན་སྟབས་དེ་གཉིས་གཤིབ་བསྡུར་བྱས་པ་ཙམ་གྱིས་ཤོག་ངོས་ཚང་མིན་ངོས་འཛིན་ཐུབ་པ་ཡིན། 
@@ -163,6 +165,8 @@ Drive ཆེ་ཤོས་སྟེང་བསྣུན།-新近文件夹ས�
 
 <span style="color:green">མདོར་བསྟན།-ཤོག་གྲངས་གཉིས་ཕྱི་ནང་གཉིས་-གཤིབ་བསྡུར-ཆད་པའི་རིགས་ལ་ཚབ་འཇུག་-གཅིག་གྱུར་གྱི་མིང་།</span>
 
+![002](https://user-images.githubusercontent.com/42564256/74792137-71ed5380-52f7-11ea-93f5-655339d02fdd.PNG)
+
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 འདིར་[བརྩམས་ཆོས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%B7%A5%E4%BD%9C-%E0%BD%96%E0%BD%A2%E0%BE%A9%E0%BD%98%E0%BD%A6%E0%BD%86%E0%BD%BC%E0%BD%A6-work)་རང་གི་ཤོག་གྲངས་དེ་ད་ལྟ་སྤྲད་པའི་ཤོག་གྲངས་ལས་ཤོག་ངོས་གཉིས་ཀྱིས་ཉུང་བ་ཡོད་སྟབས། བཤེར་འབེབས་སྐབས་ཤོག་ངོས་གཉིས་ཆད་ཡོད་པ་རེད། དེའི་ཕྱིར་ཤོག་ངོས་དེ་གཉིས་འཚོལ་ཞིབ་དང་དེ་གཉིས་ཀྱི་ཚབ་ལ་ཤོག་སྟོང་གཞན་གཉིས་སྲུབ་འཇུག་བྱེད་དགོས། དེའི་རྗེས་སྡེ་ཚན་དེ་ལ་མིང་བསྐྱར་འདོགས་བྱོས་དང་ཤོག་གྲངས་གཉིས་དེ་སྙོམ་སྒྲིག་བྱེད་ཡོང་བ་ཡིན། 
@@ -183,6 +187,8 @@ Drive ཆེ་ཤོས་སྟེང་བསྣུན།-新近文件夹ས�
 <span style="color:green">(XNView 设置)选择所有页面-批量重命名-名称模板-（####）开始1-OK）</span>
 
 <span style="color:green">མདོར་བསྟན།-མགོ་གཞུག་ཀུན་ལ་ཞིབ་བཤེར།-མཐའ་དོན་མིང་གཅིག་གྱུར་གྱིས་འདོགས་དགོས།</span>
+
+![004](https://user-images.githubusercontent.com/42564256/74792667-0b693500-52f9-11ea-82c6-c9140529e4e8.PNG)
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -311,7 +317,7 @@ j2k-JPEG-2000 དང་ [dpi](https://github.com/buda-base/digitization-guidelin
 
 ![/img/fs/29.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/29.gif)
 
-<details><summary>རྒྱས་བཤད།</summary><blockquote>
+</blockquote></details>
 
 #### ༦. ཚོན་ལྡན་རིགས་JPG ལ་བསྒྱུར་ཚུལ།
 
@@ -319,7 +325,7 @@ j2k-JPEG-2000 དང་ [dpi](https://github.com/buda-base/digitization-guidelin
 
 <span style="color:green">མདོར་བསྟན།-[ཚོན་ལྡན་རིགས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%BD%A9%E8%89%B2%E5%9B%BE%E5%83%8F-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%94%E0%BD%A2-color-image)་རྣམས་JPEG ལ་བསྒྱུར།-ཡིག་རིགས་མི་གསལ་བ་རྣམས་ཀྱང་JPEG ལ་བསྒྱུར།</span>
 
-<details><summary>རྒྱས་བར་འདི་ནས་གཟིགས།</summary><blockquote>
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 ཚོན་ལྡན་ལ་རིགས་གཉིས་ཡོད་དེ་ཚོན་ལྡན་རང་དང་[སྐྱ་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%81%B0%E9%98%B6-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%94%E0%BD%A2-grayscale)་གཉིས། དཔེ་ཆའི་ནང་གི་འདྲ་པར་རིགས་དང་ཚོན་ལྡན་ཡིག་གཟུགས་རིགས་[སྐྱ་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%81%B0%E9%98%B6-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%94%E0%BD%A2-grayscale)་དང་ཡང་ན་TIFF-G4 ལ་བསྒྱུར་མི་རུང་། པར་རིགས་དེ་དག་དང་སྐྱ་པར་ནང་གསལ་པོ་མེད་པའི་ཡིག་རིགས་རྣམས་ཀྱང་JPEG ལ་བསྒྱུར་ཉར་བྱེད་དགོས་པར་མ་ཟད་ 设置 ནང་གི་བརྒྱ་ཆ་ 60 ནས་85 བར་འཇོག་དགོས། JPG རྣམ་སྒྲིིག་གིས་པར་གྱི་སྤྱིའི་[བོངས་ཚད](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%B0%BA%E5%AF%B8-%E0%BD%96%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BD%9A%E0%BD%91-dimension)་ཆུང་རུ་གཏོང་བ་ཙམ་ལས། པར་དེའི་གཏན་འབེབས་བྱས་པའི་མཐོ་ཞེང་གཉིས་ཀྱི་ཚད་གཞི་ལ་འགྱུར་བ་མི་གཏོང་བ་ཡིན།  འདིའི་སྔ་གཞུག་གི་[བོངས་ཚད](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%B0%BA%E5%AF%B8-%E0%BD%96%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BD%9A%E0%BD%91-dimension)་ཀྱི་ཁྱད་པར་ལ་གཟིགས།
 
