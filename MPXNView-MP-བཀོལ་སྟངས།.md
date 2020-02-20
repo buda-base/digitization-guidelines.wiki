@@ -22,7 +22,7 @@
 
 ![XNView](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView_logo.png?raw=true)
 
- [བཤེར་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%89%AB%E6%8F%8F%E7%9A%84%E5%9B%BE%E5%83%8F%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%A2%E0%BD%98%E0%BD%A1%E0%BD%84%E0%BD%93%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%94%E0%BD%A2-scanned-imagedigital-image)་ཞིབ་འཇུག་གི་མགོ་གཞུག་ཀུན་ཏུ་XNView མཉེན་ཆས་འདི་བཀོལ་དགོས་པས། ཐོག་མར་ཁྱེད་ཀྱི་གློག་ཀླད་ནང་མཉེན་ཆས་འདི་ངེས་པར་ཕབ་ལེན་བྱེད་དགོས། མཉེན་ཆས་འདིའི་དྲ་ཚིགས་ལ་གཟིགས་འདོད་ཚེ་[འདིར་སྣུན](https://www.xnview.com/en/xnconvert/#downloads)། གཤམ་ནས་རང་གི་གློག་ཀླད་ཀྱི་རིགས་དང་མཐུན་པའི་XNView མཉེན་ཆས་ཕབ་ལེན་བྱོས།
+[བཤེར་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%89%AB%E6%8F%8F%E7%9A%84%E5%9B%BE%E5%83%8F%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%A2%E0%BD%98%E0%BD%A1%E0%BD%84%E0%BD%93%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%94%E0%BD%A2-scanned-imagedigital-image)་ཞིབ་འཇུག་གི་མགོ་གཞུག་ཀུན་ཏུ་XNView མཉེན་ཆས་འདི་བཀོལ་དགོས་པས། ཐོག་མར་ཁྱེད་ཀྱི་གློག་ཀླད་ནང་མཉེན་ཆས་འདི་ངེས་པར་ཕབ་ལེན་བྱེད་དགོས། མཉེན་ཆས་འདིའི་དྲ་ཚིགས་ལ་གཟིགས་འདོད་ཚེ་[འདིར་སྣུན](https://www.xnview.com/en/xnconvert/#downloads)། གཤམ་ནས་རང་གི་གློག་ཀླད་ཀྱི་རིགས་དང་མཐུན་པའི་XNView མཉེན་ཆས་ཕབ་ལེན་བྱོས།
 
 ![windows](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/windows2.png?raw=true)
 ![Apple](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/apple2.png?raw=true)
@@ -33,11 +33,11 @@
 
 #### ༢. པར་སྣོད་དང་མཁོ་སྒྲུབ་ཨང་།
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `打开C or D Drive 🡲 新近文件夹 🡲 文件夹名 🡲 打开文件夹 🡲 新近文件夹 🡲 archive 🡲 新近文件夹 🡲 文件夹名 🡲 01,02.`
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 打开C or D Drive 🡲 新近文件夹 🡲 文件夹名 🡲 打开文件夹 🡲 新近文件夹 🡲 archive 🡲 新近文件夹 🡲 文件夹名 🡲 01,02.
 
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) `Driveཆེ་ཤོས་སྟེང་བསྣུན། 🡲 新近文件夹སྟེང་བསྣུན། 🡲 ཡིག་སྣོད་ཀྱི་མིང་བྲིས། 🡲 ཡིག་སྣོད་ཁ་ཕྱེས། 🡲 新近文件夹སྟེང་བསྣུན། 🡲 མིང་archiveབྲིས། 🡲 archiveཡིག་སྣོད་ཁ་ཕྱེ། 🡲 新近文件夹སྟེང་ཐེངས་གཉིས་ནོན། 🡲 ཡིག་སྣོད་ཀྱི་མིང་01,02 བྲིས།`
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) Driveཆེ་ཤོས་སྟེང་བསྣུན། 🡲 新近文件夹སྟེང་བསྣུན། 🡲 ཡིག་སྣོད་ཀྱི་མིང་བྲིས། 🡲 ཡིག་སྣོད་ཁ་ཕྱེས། 🡲 新近文件夹སྟེང་བསྣུན། 🡲 མིང་archiveབྲིས། 🡲 archiveཡིག་སྣོད་ཁ་ཕྱེ། 🡲 新近文件夹སྟེང་ཐེངས་གཉིས་ནོན། 🡲 ཡིག་སྣོད་ཀྱི་མིང་01,02 བྲིས།
 
-![image](https://user-images.githubusercontent.com/17675331/74800525-b0dad380-530e-11ea-88d4-22b0aa13ef9f.png)
+<img src="https://user-images.githubusercontent.com/17675331/74800525-b0dad380-530e-11ea-88d4-22b0aa13ef9f.png" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -52,17 +52,23 @@
 </blockquote></details>
 
 #### ༣. བཤེར་པར་ངོ་བཤུས་བྱེད་ཚུལ།
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
+
 ཁྱེད་ཀྱི་གློག་ཀླད་ནང་ད་སྔ་བཟོས་པའི་པར་སྣོད་ནང་[མཐེབ་སྡེར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%AC%94%E9%A9%B1%E5%8A%A8-%E0%BD%98%E0%BD%90%E0%BD%BA%E0%BD%96%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BD%A2-pen-drive)་དང་ཡང་ན་སྲ་སྡེར་གང་རུང་ནས་ཁྱེད་ཀྱི་[བཤེར་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%89%AB%E6%8F%8F%E7%9A%84%E5%9B%BE%E5%83%8F%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%A2%E0%BD%98%E0%BD%A1%E0%BD%84%E0%BD%93%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%94%E0%BD%A2-scanned-imagedigital-image)་རྣམས་ཕབ་ལྡུག་བྱེད་དགོས། འོག་གི་དཔེ་རིས་དེས་ཁྱེད་ཀྱིས་ད་བར་བཟོས་པའི་མཁོ་སྒྲུབ་ཨང་ཅན་གྱི་པར་སྣོད་དང་དེའི་ནང་གསེས་[ཡིག་ཚགས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%A1%A3%E6%A1%88-%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BD%9A%E0%BD%82%E0%BD%A6-archive)་པར་སྣོད་དེ་ལའང་ནང་
 གསེས་པོད་གཉིས་ཅན་གྱི་པར་སྣོད། [དན་གྲངས་གོང་མ](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%85%83%E6%95%B0%E6%8D%AE-%E0%BD%91%E0%BD%93%E0%BD%82%E0%BE%B2%E0%BD%84%E0%BD%A6%E0%BD%82%E0%BD%BC%E0%BD%84%E0%BD%98-metadata)། བཤེར་པར་བཅས་མཉམ་འཛོམས་བྱུང་ཡོད་པའི་[རྣམ་པ](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%89%B9%E5%BE%81-%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BD%94-feature)་རེད།
 
 ![/img/fs/5.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/5.gif)
 
+</blockquote></details>
+
 #### ༤. 预览 ནང་གི་ཚོན་མདོག་བརྗེ་སྟངས།
-<span style="color:green">(批量转换-设置-预览背景色-pick a screen color-选颜色-ok)</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (批量转换 🡲 设置 🡲 预览背景色 🡲 pick a screen color 🡲 选颜色 🡲 
+ok)
 
-པར་གཅིག་འདེམས།-ཙི་ཙི་གཡས་ནོན་བྱོས།-批量转换འདེམས།-设置ནོན།-预览背景色འདེམས།-pick a screen color སྟེང་ནོན།-ཚོན་མདོག་འདེམ།-okནོན།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་གཅིག་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 设置ནོན། 🡲 预览背景色འདེམས། 🡲 pick a screen colorསྟེང་ནོན། 🡲 ཚོན་མདོག་འདེམ། 🡲 okནོན།
 
-![003](https://user-images.githubusercontent.com/42564256/74718175-a536d080-526c-11ea-9929-e26a9d503a1a.PNG)
+<img src="https://user-images.githubusercontent.com/42564256/74891741-b134a680-53c2-11ea-9882-cd2ab7fb5831.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -93,11 +99,12 @@
 
 #### ༢. ཤོག་འཐའི་གྲིབ་ནག་གཏུབ་ཚུལ།
 
-<span style="color:green">(XNView 设置)(批量转换-动作-添加动作-图传-裁剪-边缘开始-（123）-转挨-Yes）</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置) 批量转换 🡲 动作 🡲 添加动作 🡲 图传 🡲 裁剪 🡲 边缘开始 🡲（123）🡲 转挨 🡲 Yes
 
-མདོར་བསྟན། པར་འདེམས།-ཙི་ཙི་གཡས་ནོན་བྱོས།-批量转换འདེམས།-动作འདེམས།-添加动作འདེམས།-图传འདེམས།-裁剪འདེམས།-边缘开始ནང་ནས་ཨང་གྲངས་བྲིས།-转挨ནོན།-Yesནོན།）
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作འདེམས། 🡲 添加动作འདེམས། 🡲 图传འདེམས། 🡲 裁剪འདེམས། 🡲 边缘开始ནང་ནས་ཨང་གྲངས་བྲིས། 🡲 转挨ནོན། 🡲 Yesནོན།
 
-![004](https://user-images.githubusercontent.com/42564256/74718454-35751580-526d-11ea-9b3f-8f5942c2315a.PNG)
+<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -135,14 +142,15 @@
 
 #### ༣. ཤོག་གྲངས་ཞིབ་བཤེར།
 
-(XNView 设置)（批量重命名-名称模板-（####）开始1-OK）
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置)批量重命名 🡲 名称模板 🡲（####）🡲་开始1 🡲 OK
 
-ཤོག་གྲངས་ཞིབ་འཇུག-ཚང་དགོས།-ལྷག་པ་བསུབ་དགོས།-ཆད་པ་ཤོག་ཚབ་སྣོན་དགོས།-མཐའ་དོན་མིང་གཅིག་གྱུར་དགོས།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་ཚང་མ་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量重命名སྟེང་ནོན། 🡲 名称模板འདེམས། 🡲 (####)འདི་བྲིས། 🡲 开始འདེམས། 🡲 1བྲིས། 🡲 OKནོན།
 
-![001](https://user-images.githubusercontent.com/42564256/74791814-7f560e00-52f6-11ea-9e68-f611f7687f49.PNG)
+<img src="https://user-images.githubusercontent.com/42564256/74891757-b98ce180-53c2-11ea-9c8b-db88c13bf6c4.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།།</summary><blockquote>
 
+ཤོག་གྲངས་ཞིབ་འཇུག-ཚང་དགོས།-ལྷག་པ་བསུབ་དགོས།-ཆད་པ་ཤོག་ཚབ་སྣོན་དགོས།-མཐའ་དོན་མིང་གཅིག་གྱུར་དགོས།`
 འདིའི་ཐད་གཙོ་བོ་ནོར་འཁྲུལ་རིགས་གཉིས་ཏེ་ཆད་ལྷག་གཉིས་ཡོད། གྲིབ་ནག་གཏུབ་རྗེས་[བརྩམས་ཆོས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%B7%A5%E4%BD%9C-%E0%BD%96%E0%BD%A2%E0%BE%A9%E0%BD%98%E0%BD%A6%E0%BD%86%E0%BD%BC%E0%BD%A6-work)་དེའི་ཤོག་གྲངས་ཚང་མིན་དང་ནོར་འཛོལ་རིགས་བྱུང་ཡོད་མེད་ལ་ཞིབ་འཇུག་བྱེད་དགོས། ཞིབ་འཇུག་བྱེད་ཐབས་དུ་མ་ཡོད་མོད་འདིར་ངོ་སྤྲོད་བྱེད་རྒྱུའི་ཐབས་ལམ་ནི། དང་པོ་དབུ་ཤོག་ནས་དཀར་ཆག་ལ་ཐུག་གི་བར་ཨང་སྡེ་གཅིག་བཟོས། གཉིས་པ།  དཀར་ཆག་ནས་གཞུང་དངོས་ལ་ཐུག་གི་བར་ཨང་སྡེ་གཅིག་བཟོས། གསུམ་པ། གཞུང་དངོས་ལ་ཨང་སྡེ་གཅིག་བཟོས་ན་ཤོག་གྲངས་ཞིབ་འཇུག་ཧ་ཅང་སྟབས་བདེ་ཡིན་ཏེ། [བརྩམས་ཆོས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%B7%A5%E4%BD%9C-%E0%BD%96%E0%BD%A2%E0%BE%A9%E0%BD%98%E0%BD%A6%E0%BD%86%E0%BD%BC%E0%BD%A6-work)་རང་གི་ཤོག་གྲངས་དང་ད་ལྟ་སྤྲད་པའི་ཨང་གྲངས་གཉིས་གཅིག་མཚུངས་ཡིན་སྟབས་དེ་གཉིས་གཤིབ་བསྡུར་བྱས་པ་ཙམ་གྱིས་ཤོག་ངོས་ཚང་མིན་ངོས་འཛིན་ཐུབ་པ་ཡིན། 
 
 ![/img/fs/11.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/11.gif)
@@ -162,11 +170,11 @@
 
 #### ༤. ཤོག་ཚབ་སྲུབ་འཇུག་བྱེད་ཚུལ།
 
-<span style="color:green">(XNView 设置)复制一个空页面-(0001(A)-重新命名-ok)</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置)复制一个空页面 🡲་0001(A)་🡲་重新命名་🡲་ok
 
-<span style="color:green">མདོར་བསྟན།-ཤོག་གྲངས་གཉིས་ཕྱི་ནང་གཉིས་-གཤིབ་བསྡུར-ཆད་པའི་རིགས་ལ་ཚབ་འཇུག་-གཅིག་གྱུར་གྱི་མིང་།</span>
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ཤོག་ངོས་སྟོང་པ་བཤུས། 🡲 མིང་འདོགས་དགོས། 🡲 重新命名འདེམས། 🡲 OKནོན།
 
-![002](https://user-images.githubusercontent.com/42564256/74792137-71ed5380-52f7-11ea-93f5-655339d02fdd.PNG)
+<img src="https://user-images.githubusercontent.com/42564256/74891760-bb56a500-53c2-11ea-8eb0-5692a0c20080.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -185,11 +193,11 @@
 
 #### ༥. མིང་གཅིག་གྱུར་དང་བསྐྱར་འདོགས།
 
-<span style="color:green">(XNView 设置)选择所有页面-批量重命名-名称模板-（####）开始1-OK）</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置)选择所有页面 🡲 批量重命名 🡲 名称模板 🡲（####）🡲 开始1 🡲 OK）
 
-<span style="color:green">མདོར་བསྟན།-མགོ་གཞུག་ཀུན་ལ་ཞིབ་བཤེར།-མཐའ་དོན་མིང་གཅིག་གྱུར་གྱིས་འདོགས་དགོས།</span>
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་ཚང་མ་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量重命名སྟེང་ནོན། 🡲 名称模板འདེམས། 🡲 (####)འདི་བྲིས། 🡲 开始འདེམས། 🡲 1བྲིས། 🡲 OKནོན།
 
-![004](https://user-images.githubusercontent.com/42564256/74792667-0b693500-52f9-11ea-82c6-c9140529e4e8.PNG)
+<img src="https://user-images.githubusercontent.com/42564256/74891762-bdb8ff00-53c2-11ea-8b61-2ddc2b02e5f7.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -215,9 +223,11 @@
 
 #### ༡. དྲ་སྤེལ་པར་སྣོད་བཟོ་ཚུལ།
 
-<span style="color:green">(XNView 设置)复制-粘贴-重新命名image)</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置)复制archive 🡲 粘贴 🡲 重新命名image)
 
-<span style="color:green">མདོར་བསྟན།-ཉར་ཚགགས་པར་སྣོད་ངོ་བཤུས།-image ཞེས་མིང་འདོགས་པ།</span>
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ཉར་ཚགགས་པར་སྣོད་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱས་རྗེས་粘贴སྟེང་ནོན། 🡲 image ཞེས་མིང་འདོགས་པ།
+
+<img src="https://user-images.githubusercontent.com/42564256/74893847-4edea480-53c8-11ea-84d7-de4116ba55fa.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -231,10 +241,11 @@
 
 #### ༢. j2k བཤེར་པར་ཆུང་རུ་གཏོང་ཚུལ།
 
-<span style="color:green">(XNView 设置)批量转换-动作-添加动作-图像-调整大小-像素-百分比-高度-宽度%50-转挨）</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置)批量转换 🡲 动作 🡲་添加动作 🡲 图像 🡲 调整大小 🡲 像素 🡲 百分比 🡲 高度-宽度 🡲 50% 🡲 转挨）
 
-<span style="color:green">མདོར་བསྟན།-བསྐྱར་ཚད་སྒོ་འབྱེད།-བརྒྱ་ཆའི་ཕྱེད་འཕྲི།-ཡང་ན་དེ་ལས་མང་བ།-[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) ཡང་ཕྱེད་འཕྲི།-ཡིག་རིགས་སྐྱ་པར་tiff-g4-[ཚོན་ལྡན་རིགས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%BD%A9%E8%89%B2%E5%9B%BE%E5%83%8F-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%94%E0%BD%A2-color-image)་JPEG
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换སྟེང་བསྣུན། 🡲 动作འདེམས། 🡲 添加动作འདེམས། 🡲 图像འདེམས། 🡲 调整大小འདེམས། 🡲 像素འདེམས། 🡲 百分比འདེམས། 🡲 高度དང་宽度50%བཟོས། 🡲 转挨ནོན།
 
+<img src="https://user-images.githubusercontent.com/42564256/74893850-5140fe80-53c8-11ea-9f94-6a8528b2c942.PNG" height="300" width="450" >
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 j2k-JPEG-2000 དང་ [dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi)-600 ཡིན་པའི་བཤེར་པར་རིགས་[དྲ་སྤེལ](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%BD%91%E7%BB%9C%E5%9B%BE%E7%89%87-%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%94%E0%BD%A2%E0%BD%A2%E0%BD%98%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2-web-image)་པར་སྣོད་བཟོ་སྐབས་དང་པོ་བསྐྱར་ཚད་ཀྱི་སྒྲིག་འགོད་ནང་གི་བརྒྱ་ཆ་ཟེར་བ་དེ་བདམ་རྗེས་དེའི་ཕྱེད་ཀ་50%ཉུང་འཕྲི་བྱེད་དགོས། ད་གཟོད་[བཤེར་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%89%AB%E6%8F%8F%E7%9A%84%E5%9B%BE%E5%83%8F%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%A2%E0%BD%98%E0%BD%A1%E0%BD%84%E0%BD%93%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%94%E0%BD%A2-scanned-imagedigital-image)་དེའི་མཐོ་ཞེང་ཡང་དེ་བཞིན་རང་འགུལ་གྱིས་ཕྱེད་ཀ་མར་ཆགས་ཡོང་། དེ་བཞིན་དེའི་dpi གྱི་ཕྱེད་ཀ་ཡང་དེ་བཞིན་མར་ཆགས་ཡོད། འོན་ཀྱང་། རང་འགུལ་གྱིས་འགྱུར་བ་འགྲོ་མི་སྲིད་པས་ངེས་པར་དུ་དེའི་[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) ༣༠༠ ལ་མར་ཕབ་དགོས་རྒྱུ་མཚན་བཤེར་པར་དེའི་[པིག་ཟེལ](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%83%8F%E7%B4%A0-%E0%BD%94%E0%BD%B2%E0%BD%82%E0%BD%9F%E0%BD%BA%E0%BD%A3-pixel)་ཕྱེད་ཀ་ཉུང་འཕྲི་བྱས་ཟིན་པ་རེད། j2k-JPEG-2000 བཤེར་པར་རིགས་[སྐྱ་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%81%B0%E9%98%B6-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%94%E0%BD%A2-grayscale)་ལ་བསྒྱུར་སྐབས་དེའི་dpi རང་འགུལ་གྱིས་72 ལ་བསྒྱུར་འགྲོ་མོད། དོན་དངོས་སྔ་མོའི་བཤེར་འབེབས་སྐབས་[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) གང་བཞག་པ་དེ་ཡིན། 
@@ -255,9 +266,11 @@ j2k-JPEG-2000 དང་ [dpi](https://github.com/buda-base/digitization-guidelin
 
 #### ༣. dpi གཅིག་གྱུར་བཟོ་ཚུལ།
 
-<span style="color:green">(XNView 设置)选择所有-批量转换-动作-添加动作-图像-没定[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi)-x-y 300&200-转挨）</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置)选择所有 🡲 批量转换 🡲 动作 🡲 添加动作 🡲 图像 🡲 没定[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) 🡲 x-y 300&200 🡲 转挨）
 
-<span style="color:green">མདོར་བསྟན།-ཤོག་ངོས་ཡོངས་ཀྱི་[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) གཅིག་གྱུར།-ཤོག་ངོས་རེ་KB ༤༠༠ ལས་མན།</span>
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་ཚང་མ་འདེམ།ས 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作འདེམས། 🡲 添加动作འདེམས། 🡲 图像འདེམས། 🡲 没定འདེམས། 🡲 x-yནང་དུ་300&200བྲིས། 🡲 转挨ནོན།
+
+<img src="https://user-images.githubusercontent.com/42564256/74893852-530ac200-53c8-11ea-8846-d1783075daf2.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -279,9 +292,11 @@ j2k-JPEG-2000 དང་ [dpi](https://github.com/buda-base/digitization-guidelin
 
 #### ༤. པར་ངོས་ཀྱི་མཐོ་ཞེང་གཅིག་གྱུར། 
 
-<span style="color:green">(XNView 设置)选择所有-批量转换-动作-添加动作-图像-调整大小-高度-宽度2000&1600-转挨）</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置)选择所有 🡲 批量转换 🡲 动作 🡲 添加动作 🡲 图像 🡲 调整大小 🡲 高度-宽度2000&1600 🡲 转挨）
 
-<span style="color:green">མདོར་བསྟན།-མཐོ་ཞེང་གཅིག་གྱུར།-རྒྱབ་ཤ་དང་གཞུང་ཤོག་བར་གྱི་ཁྱད་པར་KB༡༠༠ལས་མན།-བསྐྱར་ཚད་ནང་[མཐོ་ཚད](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E9%AB%98%E5%BA%A6-%E0%BD%98%E0%BD%90%E0%BD%BC%E0%BD%91%E0%BD%98%E0%BD%A0-height)་སྒྲིག-[རས་གཞི་ཆེ་ཆུང་བཅོས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#canva-%E8%B0%83%E6%95%B4-%E0%BD%95%E0%BE%B1%E0%BD%B2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%BC%E0%BD%98%E0%BD%9A%E0%BD%91%E0%BD%A4%E0%BD%B2%E0%BD%84-canvas-resize)་ནང་ཞེང་ཚད་སྒྲིག</span>
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་ཚང་མ་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲་批量转换འདེམས། 🡲 动作འདེམས། 🡲 添加动作ནོན། 🡲 图像འདེམས། 🡲 调整大小འདེམས 🡲 高度-宽度གཉིས་ཀྱི་ནང་དུ་2000&1600བྲིས། 🡲 转挨ནོན།
+
+<img src="https://user-images.githubusercontent.com/42564256/74893860-543bef00-53c8-11ea-8469-efd53338cd24.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།།</summary><blockquote>
 
@@ -306,9 +321,11 @@ j2k-JPEG-2000 དང་ [dpi](https://github.com/buda-base/digitization-guidelin
 
 #### ༥. TIFF-G4 སྐྱ་པར་བཟོ་ཚུལ།
 
-<span style="color:green">(XNView 设置)选择所有-批量转换-动作-添加动作-图像-改变颜色深度-二进制-抖动-没有-输出-格式(tiff-revision-6)-设置-ccitt g4-彩色图像压缩-没有-OK-转挨-OK）</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置)选择所有 🡲 批量转换 🡲 动作 🡲 添加动作 🡲 图像 🡲 改变颜色深度 🡲 二进制 🡲 抖动 🡲 没有 🡲 输出 🡲 格式(tiff-revision-6) 🡲 设置 🡲 ccitt g4 🡲 彩色图像压缩 🡲 没有 🡲 OK 🡲 转挨 🡲 OK）
 
-<span style="color:green">མདོར་བསྟན།-ཡིག་རྐྱང་རིགས་TIFF G4 ལ་བསྒྱུར།-[ཚོན་ལྡན་རིགས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%BD%A9%E8%89%B2%E5%9B%BE%E5%83%8F-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%94%E0%BD%A2-color-image)་JPEG ལ་བསྒྱུར།-KB 400 ལས་ཆེ་མི་རུང་།</span>
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དཔར་ཚང་མ་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换 🡲 动作འདེམས། 🡲 添加动作འདེམས། 🡲 图像འདེམས། 🡲 改变颜色深度འདེམས། 🡲 二进制འདེམས། 🡲 抖动 🡲 没有འདེམ།ས 🡲 输出སྟེང་ནོན། 🡲 格式(tiff-revision-6)འདེམས། 🡲 设置སྟེང་ནོན། 🡲 ccitt g4འདེམས། 🡲 彩色图像压缩 🡲 没有འདེམས། 🡲 OKནོན། 🡲 转挨ནོན། 🡲 OKནོན།་
+
+<img src="https://user-images.githubusercontent.com/42564256/74893867-569e4900-53c8-11ea-94a0-c08b3bd4f1b4.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -322,9 +339,11 @@ j2k-JPEG-2000 དང་ [dpi](https://github.com/buda-base/digitization-guidelin
 
 #### ༦. ཚོན་ལྡན་རིགས་JPG ལ་བསྒྱུར་ཚུལ།
 
-<span style="color:green">（选择所有-批量转换-输出-格式-JPG-JPEG-设置-质量-80-ok-转挨）</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 选择所有 🡲 批量转换 🡲 输出 🡲 格式 🡲 JPG-JPEG 🡲 设置 🡲 质量 🡲 80 🡲 ok 🡲 转挨
 
-<span style="color:green">མདོར་བསྟན།-[ཚོན་ལྡན་རིགས](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%BD%A9%E8%89%B2%E5%9B%BE%E5%83%8F-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%94%E0%BD%A2-color-image)་རྣམས་JPEG ལ་བསྒྱུར།-ཡིག་རིགས་མི་གསལ་བ་རྣམས་ཀྱང་JPEG ལ་བསྒྱུར།</span>
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་ཚང་མ་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 输出སྟེང་ནོན། 🡲 格式JPG-JPEGབཟོས། 🡲 设置སྟེང་ནོན། 🡲 质量80བཟོས། 🡲 okནོན། 🡲 转挨ནོན།
+
+<img src="https://user-images.githubusercontent.com/42564256/74893870-58680c80-53c8-11ea-985a-e926583de537.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -338,9 +357,11 @@ j2k-JPEG-2000 དང་ [dpi](https://github.com/buda-base/digitization-guidelin
 
 #### ༧. རྒྱབ་ཤའི་ཆེ་ཆུང་སྣོན་སྒྲིག
 
-<span style="color:green">(XNView 设置)选择所有-批量转换-动作-添加动作-图像-画布大小-高度-宽度2000&1600-位置-选上下左右-转挨）</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置)选择所有 🡲 批量转换 🡲 动作 🡲 添加动作 🡲 图像 🡲 画布大小 🡲 高度དང་宽度2000&1600 🡲 位置 🡲 选上下左右 🡲 转挨）
 
-<span style="color:green">མདོར་བསྟན།-རྒྱབ་ཤའི་ཆེ་ཆུང་གཞན་དང་སྙོམས་དགོས།-གལ་ཏེ་གཞན་ལས་ཆུང་ཡོད་ཚེ་རྒྱ་བསྐྱེད་དགོས།-ཤོག་སྟོང་དེ་ཀླད་ལ་འགོད་དགོས།-གཡས་གཡོན་གཉིས་ཀྱི་གཡོན་ཏུ་འགོད་དགོས།</span>
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་ཚང་མ་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作སྟེང་ནོན། 🡲 添加动作སྟེང་ནོན། 🡲 图像འདེམས། 🡲 画布大小འདེམས། 🡲 高度དང་宽度གཉིས་2000&1600བཟོས། 🡲 位置སྟེང་ནོན། 🡲 选上下左右འདེམས། 🡲 转挨ནོན།
+
+<img src="https://user-images.githubusercontent.com/42564256/74893873-59993980-53c8-11ea-91d0-f45bdc1a5ae2.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -352,9 +373,11 @@ j2k-JPEG-2000 དང་ [dpi](https://github.com/buda-base/digitization-guidelin
 
 #### ༨. ཚོན་པར་གྱི་བརྒྱ་ཆ་འཕྲི་ཐབས།
 
-<span style="color:green">(XNView 设置)选择所有-批量转换-动作-添加动作-图像-调整大小-像素-百分比-高度-宽度%50-转挨）</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置)选择所有 🡲 批量转换 🡲 动作 🡲 添加动作 🡲 图像 🡲 调整大小 🡲 像素 🡲 百分比 🡲 高度-宽度%50 🡲 转挨
 
-ཚོན་ལྡན་འདྲ་པར་རིགས་JPG ལ་བསྒྱུར་ཏེ་དེའི་སྤུས་ཚད་བརྒྱ་ཆ་༦༠ ལས་ཆུང་བར་བསྒྱུར་མི་རུང་།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་ཚང་མ་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作སྟེང་ནོན། 🡲 添加动作འདེམས། 🡲 图像འདེམས། 🡲 调整大小འདེམས། 🡲 像素 🡲 百分比བཟོས། 🡲 高度-宽度གཉིས 50%བཟོས། 🡲 转挨ནོན།
+
+<img src="https://user-images.githubusercontent.com/42564256/74893877-5bfb9380-53c8-11ea-9065-7c03023f7a1f.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -371,7 +394,11 @@ j2k-JPEG-2000 དང་ [dpi](https://github.com/buda-base/digitization-guidelin
 </blockquote></details>
 
 ## ང་༽ XNView མཉེན་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།
-<span style="color:green">(设置-综合-路径-打开配置文件位置-(删除-xnview.ini)-重新启动)</span>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 设置 🡲 综合 🡲 路径 🡲 打开配置文件位置 🡲 (删除-xnview.ini) 🡲 重新启动
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+)设置འདེམས། 🡲 综合སྟེང་ནོན། 🡲 路径སྟེངནོན། 🡲 打开配置文件位置 🡲 (删除-xnview.ini)སྟེང་ནོན། 🡲 重新启动ནོན།
+
+<img src="https://user-images.githubusercontent.com/42564256/74893880-5d2cc080-53c8-11ea-96ea-d52fed5a4f6a.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
