@@ -17,13 +17,15 @@ Scan Tailor [མཉེན་ཆས](https://github.com/buda-base/digitization-gu
 
 </blockquote></details>
 
-## ༠. ScanTailorཕབ་ལེན་བྱེད་ཚུལ།
+## ༠. ScanTailor མཉེན་ཆས་ཕབ་ལེན་གྱི་སྡེ་ཚན།
 
 མདོར་བསྟན། གློག་ཀླད་སྒེའུ་ཁུང་རྟགས་ཅན་ Windows གྱི་ཆེད། [32bitsཕབ་ལེན།](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-32bit-install.exe)  [64bitsཕབ་ལེན།](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-64bit-install.exe)
 
 <br>
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
+
+སྒེའུ་ཁུང་རྟགས་ཅན་གྱི་གློག་ཀླད་ལ་ bit32 དང་ bit64 ཅན་གཉིས་ཡོད། གཤམ་གྱི་ཕབ་ལེན་དྲ་ཐག་ནས་སོ་སོའི་གློག་ཀླད་ཀྱི་པེས་ཐི་དང་འཚམ་པའི་མཉེན་ཆས་ཕབ་ལེན་བྱོས།
 
 ![windows](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/windows2.png?raw=true)
 ![windows](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/windows2.png?raw=true)
