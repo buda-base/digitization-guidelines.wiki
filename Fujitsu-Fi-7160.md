@@ -42,50 +42,64 @@ If you’re about to scan, you’ll first want to make folders to hold the new f
 
 First, navigate to the folder where you’d like to put your new folders. (In this example, we’re putting our new folders directly on the desktop). Right-click and select "New Folder" (F). A new folder will appear, with its new name highlighted, ready to be changed. Name the folder.  
 
-![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_24.png)
+![image alt text](https://user-images.githubusercontent.com/42564256/75134647-e1a97700-5719-11ea-9477-b6e434e31c0d.PNG)
 
-Here, we’ve followed the process twice, creating two new folders on our desktop. We’ve named them "AA-150" and “AA-400.” Create a new folder for each work that you are planning on scanning. Name them according to BDRC convention.  
+Here, we’ve followed the process twice, creating two new folders on our desktop. We’ve named them "Pecha color" and “Pecha BW.” Create a new folder for each work that you are planning on scanning. Name them according to BDRC convention.  
 
 </blockquote></details>
 
 ### 3. **Scanning (fi-7160)**
+a) Selecting folder and Page naming
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 打开ScandAll-Pro 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" > 🡲 浏览 🡲 选文件夹 🡲 确定 🡲 文件名 🡲 0001 🡲 命名规则 🡲 可用设置 🡲 日期和时间 🡲 已应用设置 🡲 页面计数器 🡲 确定 🡲 文件格式 🡲 Tagged Image File Format(.tif) 🡲 确定 🡲 设置扫描 🡲 纸张来源 🡲 进纸器（双面） 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >  🡲 基本设置 🡲 图像模式 🡲 彩色 🡲 确定
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 打开ScandAll-Pro 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" > 🡲 浏览 🡲 选文件夹 🡲 确定 🡲 文件名 🡲 0001 🡲 命名规则 🡲 可用设置 🡲 日期和时间 🡲 已应用设置 🡲 页面计数器 🡲 确定 
 
 
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 浏览སྟེང་ནོན། 🡲 ཡིག་སྣོད་འདེམས། 🡲 确定སྟེང་ནོན། 🡲 文件名 🡲 0001བྲིས། 🡲 命名规则སྟེང་ནོན། 🡲 可用设置 🡲 日期和时间སྟེང་ནོན། 🡲 已应用设置 🡲 页面计数器 🡲 确定ནོན། 🡲 文件格式 🡲 Tagged Image File Format(.tif)འདེམས། 🡲 确定ནོན། 🡲 设置扫描སྟེང་ནོན། 🡲 纸张来源 🡲 进纸器（双面）འདེམས། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 基本设置སྟེང་ནོན། 🡲 图像模式སྟེང་ནོན། 🡲 彩色འདེམས།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 浏览སྟེང་ནོན། 🡲 ཡིག་སྣོད་འདེམས། 🡲 确定སྟེང་ནོན། 🡲 文件名 🡲 0001བྲིས། 🡲 命名规则སྟེང་ནོན། 🡲 可用设置 🡲 日期和时间སྟེང་ནོན། 🡲 已应用设置 🡲 页面计数器 🡲 确定ནོན། 
 
-<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_29.png" height="500" width="450" >
+<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_26.png" height="500" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 First, make sure you’ve installed the 2 drivers (TWAIN and ISIS) and set up the scanning software (ScandALL PRO). After that, you should’ve also created the new folders where you’ll be organizing your scanned images. 
 
+Make sure your scanner is plugged in and turned on. Now you’re ready to begin scanning. Open ScandALL PRO by double-clicking the icon (there should be a shortcut on your desktop). Next, select the "Scanner Settings" icon (in red); or, find it under “Scan” in the menu options (also shortcut **ctrl+n**).
+
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_25.png)
+
+The first option points to the output folder; select the folder you created in the previous step by clicking the top right button (red box "1"). Navigate to the folder you created for the work you’re scanning (red box “2”). Then, hit “okay” (red box “3”).
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_26.png)
 
-Make sure your scanner is plugged in and turned on. Now you’re ready to begin scanning. Open ScandALL PRO by double-clicking the icon (there should be a shortcut on your desktop). Next, select the "Scanner Settings" icon (in red); or, find it under “Scan” in the menu options (also shortcut **ctrl+n**). 
+ The second option sets the starting page number of the work you’ll be scanning (here, we’ve set it to 0001). By clicking on the button (red box "2"), you’ll be able to set the progression of image numbering (see example screenshots). In the screenshot above, our red arrows point out where you can set the naming convention of scanned images, which can be given page numbers and/or dates. For BDRC use, we’ll only need page numbers. Set (H) to 1 (red “1”), (P) to 1 (red “2”), and select (Y) of the two options (red “3”). Then, hit “Okay.” 
 
-![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_27.png)
-
-The first option points to the output folder; select the folder you created in the previous step by clicking the top right button (red box "1"). Navigate to the folder you created for the work you’re scanning (red box “2”). Then, hit “okay” (red box “3”). 
+![image alt text](https://user-images.githubusercontent.com/42564256/75134657-e66e2b00-5719-11ea-9a0d-c1bd07895a2d.PNG)
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_28.png)
 
-The second option sets the starting page number of the work you’ll be scanning (here, we’ve set it to 0001). By clicking on the button (red box "2"), you’ll be able to set the progression of image numbering (see example screenshots). In the screenshot above, our red arrows point out where you can set the naming convention of scanned images, which can be given page numbers and/or dates. For BDRC use, we’ll only need page numbers. Set (H) to 1 (red “1”), (P) to 1 (red “2”), and select (Y) of the two options (red “3”). Then, hit “Okay.” 
+</blockquote></details>
 
-![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_29.png)
 
-The third option sets the image quality. To meet BDRC standards, this setting **must** be JPEG 2000 (.j2k). In the fourth option, select () that we’ve highlighted here (outlined in red). 
+b) Image quality setting
 
-![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_30.png)
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 打开ScandAll-Pro 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" > 文件格式 🡲 Tagged Image File Format(.tif) 🡲 确定 🡲 设置扫描 🡲 纸张来源 🡲 进纸器（双面） 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >  🡲 基本设置 🡲 图像模式 🡲 彩色 🡲 确定
 
- Then, click on the button (G) in the lower left-hand corner. This will open the TWAIN Driver settings menu. 
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 文件格式 🡲 Tagged Image File Format(.tif)འདེམས། 🡲 确定ནོན། 🡲 设置扫描སྟེང་ནོན། 🡲 纸张来源 🡲 进纸器（双面）འདེམས། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 基本设置སྟེང་ནོན། 🡲 图像模式སྟེང་ནོན། 🡲 彩色འདེམས།
+
+<img src="https://user-images.githubusercontent.com/42564256/75134653-e3733a80-5719-11ea-8dfb-4669acdb301b.PNG" height="500" width="450" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
+he third option sets the image quality. To meet BDRC standards, this setting **must** be JPEG 2000 (.j2k). In the fourth option, select () that we’ve highlighted here (outlined in red). 
+
+![image alt text](https://user-images.githubusercontent.com/42564256/75134653-e3733a80-5719-11ea-8dfb-4669acdb301b.PNG)
+
+Then, click on the button (G) in the lower left-hand corner. This will open the TWAIN Driver settings menu. 
+
+![image alt text](https://user-images.githubusercontent.com/42564256/75134656-e53cfe00-5719-11ea-974d-9a94f999f76c.PNG)
+
+ From the drop-down menu, select () (outlined here in red). In the upper, right-hand corner, you’ll see a double-arrow icon (outlined here in red). Click on it. This will reveal detailed menu options for the TWAIN Driver Settings.
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_31.png)
-
-From the drop-down menu, select () (outlined here in red). In the upper, right-hand corner, you’ll see a double-arrow icon (outlined here in red). Click on it. This will reveal detailed menu options for the TWAIN Driver Settings.
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_32.png)
 
@@ -139,29 +153,34 @@ From the drop-down menu, select () (outlined here in red). In the upper, right-h
 
 **1.a)** **Image Mode**
 
-Above is a screenshot of the Driver menu options. In the first menu (outlined in red), make sure you choose "Color" as the color setting (also outlined in red) in the first menu.  
+From the drop-down menu, select () (outlined here in red). In the upper, right-hand corner, you’ll see a double-arrow icon (outlined here in red). Click on it. This will reveal detailed menu options for the TWAIN Driver Settings.
+
+![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_31.png)
+
+Above is a screenshot of the Driver menu options. In the first menu (outlined in red), make sure you choose "Color" as the color setting (also outlined in red) in the first menu.
+
+![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_32.png)
+
+After color setting is the paper source settings; select () for double-sided works coming through the feeder. 
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_33.png)
 
-**1.b) Paper Source**
-
-After color setting is the paper source settings; select (??) for double-sided works coming through the feeder. 
-
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_34.png)
 
-**1.c) Resolution**
+**1.c) Resolution and Paper Size
 
 Following page settings are resolution settings; you **must** select 400 [dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) (or higher) to meet BDRC standards. 
 
-**1.d) Paper Size**
+![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_34.png)
 
 Next, you’ll need to set the page size. 
+Our example Tibetan text measures 98mm high x 353mm wide (see screenshot settings); you’ll need to measure the physical dimensions of the text you’re scanning, and set these dimensions manually here. Measuring the text is extremely important. You **must** do this for each text you scan, or the digital images may be cut off at the edges or contain extra blank space. Above is a screenshot of how to measure your text. 
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_35.png)
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_36.png)
 
-Our example Tibetan text measures 98mm high x 353mm wide (see screenshot settings); you’ll need to measure the physical dimensions of the text you’re scanning, and set these dimensions manually here. Measuring the text is extremely important. You **must** do this for each text you scan, or the digital images may be cut off at the edges or contain extra blank space. Above is a screenshot of how to measure your text. 
+
 
 **#.#) **
 
