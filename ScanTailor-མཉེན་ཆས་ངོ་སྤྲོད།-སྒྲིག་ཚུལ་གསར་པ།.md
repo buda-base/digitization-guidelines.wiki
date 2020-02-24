@@ -21,8 +21,6 @@ Scan Tailor [མཉེན་ཆས](https://github.com/buda-base/digitization-gu
 
 མདོར་བསྟན། གློག་ཀླད་སྒེའུ་ཁུང་རྟགས་ཅན་ Windows གྱི་ཆེད། [32bitsཕབ་ལེན།](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-32bit-install.exe)  [64bitsཕབ་ལེན།](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-64bit-install.exe)
 
-<br>
-
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 སྒེའུ་ཁུང་རྟགས་ཅན་གྱི་གློག་ཀླད་ལ་ bit32 དང་ bit64 ཅན་གཉིས་ཡོད། གཤམ་གྱི་ཕབ་ལེན་དྲ་ཐག་ནས་སོ་སོའི་གློག་ཀླད་ཀྱི་པེས་ཐི་དང་འཚམ་པའི་མཉེན་ཆས་ཕབ་ལེན་བྱོས།
@@ -34,11 +32,25 @@ Scan Tailor [མཉེན་ཆས](https://github.com/buda-base/digitization-gu
 
 </blockquote></details>
 
-## ༡. བཤེར་པར་ནང་འདྲེན་བྱེད་ཚུལ།
+## ༡ མཉེན་ཆས་ནང་བསྒྲིག་བྱའི་ཡིག་ཆ་ལེན་ཚུལ།
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། Scan Tailor སྒོ་ཕྱེ། 🡲 New project ལ་སྣུན། 🡲 browse ལ་བསྣུན་ཏེ་ཡིག་ཆ་ལོངས། 🡲 Ok ལ་སྣུན། 🡲 select all ལ་སྣུན། 🡲 Fix DPIs, even if they look ok འགྲིག་རྟགས་རྒྱོབ། 🡲 Ok ལ་སྣུན། 🡲 All pages ལ་སྣུན། 🡲 Custom ལ་བསྣུན་ཏེ་ 600 
+
+<img src="https://user-images.githubusercontent.com/28945342/75137713-45846d80-5723-11ea-9e4f-bee209f2e28d.png" height="300" width="450" >
+
+<br>
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
+
+དང་བོ། མཉེན་ཆས་ Scan Tailor མཉེན་ཆས་སྒོ་ཕྱེས་ཏེ་འདིའི་ནང་སྒྲིག་བཟོ་བྱ་རྒྱུའི་ཡིག་ཆ་ལོངས།
+
+<br>
 
 ![/img/st/1.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/st/1.gif)
 
 ![/img/st/2.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/st/2.gif)
+
+</blockquote></details>
 
 ## ༢. ཤོག་ངོས་ཀྱི་རྣམ་པ་བསྲང་ཚུལ།
 
