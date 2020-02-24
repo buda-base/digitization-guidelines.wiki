@@ -149,11 +149,11 @@ Then, click on the button (G) in the lower left-hand corner. This will open the 
 
 8. About 
 
-**2sic Settings** 
+### TWAIN Driver Settings
 
-**1.a)** **Image Mode**
+a) Image Mode
 
-From the drop-down menu, select () (outlined here in red). In the upper, right-hand corner, you’ll see a double-arrow icon (outlined here in red). Click on it. This will reveal detailed menu options for the TWAIN Driver Settings.
+From the drop-down menu, select Feeder(Both Sides) (outlined here in red). In the upper, right-hand corner, you’ll see a double-arrow icon (outlined here in red). Click on it. This will reveal detailed menu options for the TWAIN Driver Settings.
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_31.png)
 
@@ -167,7 +167,7 @@ After color setting is the paper source settings; select () for double-sided wor
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_34.png)
 
-**1.c) Resolution and Paper Size
+b) Resolution and Paper Size
 
 Following page settings are resolution settings; you **must** select 400 [dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) (or higher) to meet BDRC standards. 
 
@@ -180,64 +180,60 @@ Our example Tibetan text measures 98mm high x 353mm wide (see screenshot setting
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_36.png)
 
+c) Image, Page Rotation and Edge Detection 
 
-
-**#.#) **
-
-The setting for ??? should be "Automatic" (??); the rest can be set to “Disabled” (??). 
+The setting for image should be "Automatic" the rest can be set to “Disabled”. 
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_37.png)
 
-**3.c) Rotation?**** **
-
-If your Tibetan work is a traditional "*poti*"-style text, you’ll want to select a 90 degree rotation. If it’s a modern book, 180 degrees (and ?) is the better option. (See screenshot).  
+If your Tibetan work is a traditional "*poti*"-style text, you’ll want to select a 90 degree rotation. If it’s a modern book, 180 degrees is the better option. (See screenshot).  
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_38.png)
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_39.png)
 
-**3.d) Edge Detection? **
-
-Disable (??) edge detection?—otherwise you’ll get unwanted empty space in the margins.
+Disable edge detection—otherwise you’ll get unwanted empty space in the margins.
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_40.png)
 
-**5.a-e)** **????**
+d) Batch and Endorser
 
-Disable (??) everything in ????. 
+Assisted Scan off. Digital Endorser off
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_41.png)
 
-**6****.a)** **????**
-
-Disable (??) ????.  
-
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_42.png)
 
-**7.a) JPG Compression**
+E) JPG Compression
 
 Finally, set the JPG compression to "6". All the other settings you may leave on “Default;” make sure you use these settings any time you scan for BDRC. Remember to check them each time—be especially careful to update the “Measurement” section with each scan! 
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_43.png)
 
+The following picture is a picture of the Fi-7160 scanner with a Tibetan text ready to scan; after you’ve carefully set the settings, you should be ready with a similar setup.  
+
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_44.png)
 
-Above is a picture of the Fi-7160 scanner with a Tibetan text ready to scan; after you’ve carefully set the settings, you should be ready with a similar setup.  
+f) Scaning
 
-![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_45.png)
-
-You have now: 1) Created a new folder for the Work; 2) Set the software and driver settings for the Work; and 3) Physically put the Work in the scanner. You’re now prepared to scan. 
+You have now: 
+1) Created a new folder for the Work; 
+2) Set the software and driver settings for the Work; and 
+3) Physically put the Work in the scanner. You’re now prepared to scan. 
 
 Scan by clicking on the "Scan" icon (outlined in red)—or, select “Scan” from the “Scan” option in the main menu. Make sure your settings are selected and hit “Scan??? Okay???” () to begin scanning. 
 
+![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_45.png)
+
+During the scanning process, you should see the scanning software begin populating with the digital images of the text. 
+After the scanner has finished scanning the text, the digital images can be found in the folder you created (in Step 1) and designated to hold the images (in Step 2). 
+ 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_46.png)
 
- During the scanning process, you should see the scanning software begin populating with the digital images of the text. 
-
-After the scanner has finished scanning the text, the digital images can be found in the folder you created (in Step 1) and designated to hold the images (in Step 2). 
+It’s best to open the images in a piece of software called [XnView](http://www.xnview.com/); we describe how to use XnView here (insert link).
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_47.png)
 
-It’s best to open the images in a piece of software called [XnView](http://www.xnview.com/); we describe how to use XnView here (insert link).
+
 
 [Back to top](https://github.com/buda-base/digitization-guidelines/wiki/07.-Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160)
