@@ -19,13 +19,18 @@ Scan Tailor [མཉེན་ཆས](https://github.com/buda-base/digitization-gu
 
 ## ༠. ScanTailorཕབ་ལེན་བྱེད་ཚུལ།
 
-གློག་ཀླད་སྒེའུ་ཁུང་རྟགས་ཅན་ Windows གྱི་ཆེད། [32bitsཕབ་ལེན།](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-32bit-install.exe)  [64bitsཕབ་ལེན།](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-64bit-install.exe)
+མདོར་བསྟན། གློག་ཀླད་སྒེའུ་ཁུང་རྟགས་ཅན་ Windows གྱི་ཆེད། [32bitsཕབ་ལེན།](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-32bit-install.exe)  [64bitsཕབ་ལེན།](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-64bit-install.exe)
+
+<br>
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 ![windows](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/windows2.png?raw=true)
 ![windows](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/windows2.png?raw=true)
 | -- | -- 
 | སྒེའུ་ཁུང་གློག་ཀླད་ནང་ཕབ་ལེན་དྲ་ཐག་འདིའི་སྟེང་སྣུན། 32bits <a href="https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-32bit-install.exe"><button type="button" class="btn btn-success"><i class="fa fa-cloud-download"></i> win 32bits </button></a> |  སྒེའུ་ཁུང་གློག་ཀླད་ནང་ཕབ་ལེན་དྲ་ཐག་འདིའི་སྟེང་སྣུན། 64bits<a href="https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-64bit-install.exe"><button type="button" class="btn btn-success"><i class="fa fa-cloud-download"></i> 64bit </button></a>
 
+</blockquote></details>
 
 ## ༡. བཤེར་པར་ནང་འདྲེན་བྱེད་ཚུལ།
 
