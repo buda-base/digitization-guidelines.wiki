@@ -141,7 +141,7 @@ All pages ཞེས་པ་བདམས་ན་ཚང་མ་འགྱུར�
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
-སྡེ་ཚན་འདི་ནས་གཙོ་བོ་པར་གྱི་[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) ཚད་ག་ཚོད་དགོས་མིན་དང་པར་རྣམས་རྣམ་སྒྲིག་གང་ལ་བསྒྱུར་དགོས་མིན། དཔེར་ན། ཁྱེད་ཀྱིས་ལས་བཞིན་བའི་ཡིག་ཆ་དང་ཡང་ན་དཔེ་ཆ་དེ་ཚོན་ལྡན་དང་སྐྱ་པར་ཡང་ན་བསྲེས་མ་བཅས་གང་ལ་བསྒྱུར་དགོས་མིན་གྱི་འདེམ་
+སྡེ་ཚན་འདི་ནས་གཙོ་བོ་པར་གྱི་[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) ཚད་གཞི་ག་ཚོད་དགོས་པ་དང་པར་རྣམས་རྣམ་སྒྲིག་གང་ལ་བསྒྱུར་དགོས་མིན། དཔེར་ན། ཁྱེད་ཀྱིས་སྒྲིག་བཞིན་བའི་ཡིག་ཆ་དང་ཡང་ན་དཔེ་ཆ་དེ་ཚོན་ལྡན་དང་སྐྱ་པར་ཡང་ན་བསྲེས་མ་བཅས་གང་ལ་བསྒྱུར་དགོས་མིན་གྱི་འདེམ་
 གསེས་འདི་ནས་བྱེད་དགོས་པ་ཡིན། འོན་ཀྱང་། འདིར་དཔེ་ཆ་འདིའི་རྒྱབ་ཤ་རྒྱབ་མདུན་གཉིས་དང་འདྲ་པར་ཡོད་སའི་རིགས་རྣམས་ཚོན་ལྡན་ནང་ཉར་ཏེ། ཡིག་རྐྱང་རིགས་[སྐྱ་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%81%B0%E9%98%B6-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%94%E0%BD%A2-grayscale)་ལ་བསྒྱུར་ཡོད། འདེམ་གསེས་ཀྱི་རིམ་པ་གྲུབ་རྗེས། [སྒྲིག་འགོད](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%AE%BE%E7%BD%AE-%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%A0%E0%BD%82%E0%BD%BC%E0%BD%91-setting)་སྟེགས་བུའི་
 སྣེ་མོའི་སྒྲིག་འཁོར་སྟེང་བསྣུན་ན་གཞན་ཚང་མ་ཆ་སྙོམས་ཀྱིས་བསྒྱུར་འགྲོ་བ་ཡིན། བསྒྲིགས་ཟིན་པ་རྣམས་མ་ཕྱིའི་ཡིག་སྣོད་ནང་ out ཟེར་བའི་ཡིག་སྣོད་ཅིག་གི་ནང་ཉར་འགྲོ་བ་ཡིན།
 
@@ -157,7 +157,7 @@ All pages ཞེས་པ་བདམས་ན་ཚང་མ་འགྱུར�
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
-འདི་ནས་[བཤེར་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%89%AB%E6%8F%8F%E7%9A%84%E5%9B%BE%E5%83%8F%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%A2%E0%BD%98%E0%BD%A1%E0%BD%84%E0%BD%93%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%94%E0%BD%A2-scanned-imagedigital-image)་གཙང་སྒྲིག་གི་བརྒྱུད་རིམ་རྣམས་མཉེན་ཆས་འདིའི་ནང་བསྒྲུབ་ཐུབ་པ་རྣམས་བསྒྲིགས་ཟིན་པ་ཡིན། གཤམ་གྱི་དཔེ་རིས་ནང་གསལ་བཞིན། སྒྲིག་འཕྲོ་ཉར་ཚགས་བྱེད་དགོས། རྗེས་སུ་བསྐྱར་སྒྲིག་བྱ་དགོས་ན་ད་ལྟ་ཉར་ཚགས་བྱས་པའི་ཡིག་སྣོད་འདི་སྒོ་ཕྱེས་ན་མཉེན་ཆས་ནང་ཐད་ཀར་སྒྲིག་འཕྲོ་འདི་སྒོ་ཕྱེ་ཡོང་།
+འདི་ནས་[བཤེར་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%89%AB%E6%8F%8F%E7%9A%84%E5%9B%BE%E5%83%8F%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%A2%E0%BD%98%E0%BD%A1%E0%BD%84%E0%BD%93%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%94%E0%BD%A2-scanned-imagedigital-image)་གཙང་སྒྲིག་གི་བརྒྱུད་རིམ་རྣམས་མཉེན་ཆས་འདིའི་ནང་བསྒྲུབ་ཐུབ་པ་རྣམས་བསྒྲིགས་ཟིན་པ་ཡིན། གཤམ་གྱི་དཔེ་རིས་ནང་གསལ་བཞིན། སྒྲིག་འཕྲོ་ཉར་ཚགས་བྱེད་དགོས། རྗེས་སུ་བསྐྱར་སྒྲིག་བྱ་དགོས་ན་ད་ལྟ་ཉར་ཚགས་བྱས་པའི་ཡིག་སྣོད་འདི་སྒོ་ཕྱེས་ན་སྒྲིག་འཕྲོ་འདི་མཉེན་ཆས་ནང་ཐད་ཀར་སྒོ་ཕྱེ་ཡོང་།
 
 ![/img/st/12.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/st/12.gif)
 
