@@ -1,11 +1,11 @@
 Content | 
 --------|
-[Texts](https://github.com/buda-base/digitization-guidelines/wiki/04.-Selection-%E0%BD%82%E0%BD%91%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%BA%E0%BD%A6%E0%BC%8D-%E9%80%89%E6%8B%A9#texts) |  
-[Works](https://github.com/buda-base/digitization-guidelines/wiki/04.-Selection-%E0%BD%82%E0%BD%91%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%BA%E0%BD%A6%E0%BC%8D-%E9%80%89%E6%8B%A9#works) | 
-[Titles](https://github.com/buda-base/digitization-guidelines/wiki/04.-Selection-%E0%BD%82%E0%BD%91%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%BA%E0%BD%A6%E0%BC%8D-%E9%80%89%E6%8B%A9#titles) |  
-[Authors](https://github.com/buda-base/digitization-guidelines/wiki/04.-Selection-%E0%BD%82%E0%BD%91%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%BA%E0%BD%A6%E0%BC%8D-%E9%80%89%E6%8B%A9#authors) | 
-[Classification numbers](https://github.com/buda-base/digitization-guidelines/wiki/04.-Selection-%E0%BD%82%E0%BD%91%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%BA%E0%BD%A6%E0%BC%8D-%E9%80%89%E6%8B%A9#classification-numbers--shelving-numbers) |
-[ID Numbers](https://github.com/buda-base/digitization-guidelines/wiki/04.-Selection-%E0%BD%82%E0%BD%91%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%BA%E0%BD%A6%E0%BC%8D-%E9%80%89%E6%8B%A9#id-numbers) | 
+[Texts](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP#texts) |  
+[Works](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP#works) | 
+[Titles](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP#titles) |  
+[Authors](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP#authors) | 
+[Classification numbers](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP#classification-numbers--shelving-numbers) |
+[ID Numbers](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP#id-numbers) | 
 ### Texts
 
 ### Analog Text
