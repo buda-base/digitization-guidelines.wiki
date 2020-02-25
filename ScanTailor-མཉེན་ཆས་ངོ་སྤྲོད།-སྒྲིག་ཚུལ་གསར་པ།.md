@@ -135,23 +135,33 @@ All pages ཞེས་པ་བདམས་ན་ཚང་མ་འགྱུར�
 
 ## ༧ རྣམ་སྒྲིག་བརྗེ་བསྒྱུར་དང་གཏན་འབེབས།
 
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། 5 Margins བདམས་ཏེ་རང་འདོད་ལྟར་སྒྲིག་སྦྱོར་བྱ་ཆོག 🡲 Alignment ནང་རྟགས་རེ་རེའི་སྟེང་བསྣུན་ནས་གཡས་གཡོན་སོགས་ལ་སྣུར་ཆོག 🡲 Margins འདིའི་སྣེ་མོའི་སྒྲིག་འཁོར་དེའི་སྟེང་སྣུན།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། 6 Output འདེམ། 🡲 Mode ནང་ནས་Color/Greyscale འདེམ། 🡲 Apply to ནས་ 🡲 All pages ལ་འགྲིག་རྟགས་རྒྱོབས། 🡲 Ok ལ་སྣུན། 🡲 6 Output སྣེ་མོའི་སྒྲིག་འཁོར་སྟེང་སྣུན།
 
-<img src="https://user-images.githubusercontent.com/28945342/75214789-a8c8db00-57c9-11ea-9f47-bf7e3b85f588.png" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/28945342/75216492-1f1c0c00-57cf-11ea-8dc6-12d17aef7844.png" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
-སྡེ་ཚན་འདི་ནས་གཙོ་བོ་པར་གྱི་[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) ཚད་ག་ཚོད་དགོས་མིན་དང་པར་རྣམ་སྒྲིག་གང་ལ་བསྒྱུར་དགོས་མིན། དཔེར་ན། ཁྱེད་ཀྱིས་ལས་བཞིན་བའི་ཡིག་ཆ་དང་ཡང་ན་དཔེ་ཆ་དེ་ཚོན་ལྡན་དང་སྐྱ་པར་ཡང་ན་བསྲེས་མ་བཅས་གང་ལ་བསྒྱུར་དགོས་མིན་གྱི་འདེམ་
+སྡེ་ཚན་འདི་ནས་གཙོ་བོ་པར་གྱི་[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) ཚད་ག་ཚོད་དགོས་མིན་དང་པར་རྣམས་རྣམ་སྒྲིག་གང་ལ་བསྒྱུར་དགོས་མིན། དཔེར་ན། ཁྱེད་ཀྱིས་ལས་བཞིན་བའི་ཡིག་ཆ་དང་ཡང་ན་དཔེ་ཆ་དེ་ཚོན་ལྡན་དང་སྐྱ་པར་ཡང་ན་བསྲེས་མ་བཅས་གང་ལ་བསྒྱུར་དགོས་མིན་གྱི་འདེམ་
 གསེས་འདི་ནས་བྱེད་དགོས་པ་ཡིན། འོན་ཀྱང་། འདིར་དཔེ་ཆ་འདིའི་རྒྱབ་ཤ་རྒྱབ་མདུན་གཉིས་དང་འདྲ་པར་ཡོད་སའི་རིགས་རྣམས་ཚོན་ལྡན་ནང་ཉར་ཏེ། ཡིག་རྐྱང་རིགས་[སྐྱ་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%81%B0%E9%98%B6-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%94%E0%BD%A2-grayscale)་ལ་བསྒྱུར་ཡོད། འདེམ་གསེས་ཀྱི་རིམ་པ་གྲུབ་རྗེས། [སྒྲིག་འགོད](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%AE%BE%E7%BD%AE-%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%A0%E0%BD%82%E0%BD%BC%E0%BD%91-setting)་སྟེགས་བུའི་
 སྣེ་མོའི་སྒྲིག་འཁོར་སྟེང་བསྣུན་ན་གཞན་ཚང་མ་ཆ་སྙོམས་ཀྱིས་བསྒྱུར་འགྲོ་བ་ཡིན།
 
 ![/img/st/10.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/st/10.gif)
 
+</blockquote></details>
+
 ## ༨ པར་སྣོད་དང་ཉར་ཚགས་བྱེད་ཚུལ།
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། 6 Output འདེམ། 🡲 
+
+<img src="https://user-images.githubusercontent.com/28945342/75216492-1f1c0c00-57cf-11ea-8dc6-12d17aef7844.png" height="300" width="450" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 འདི་ནས་[བཤེར་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%89%AB%E6%8F%8F%E7%9A%84%E5%9B%BE%E5%83%8F%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%A2%E0%BD%98%E0%BD%A1%E0%BD%84%E0%BD%93%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%94%E0%BD%A2-scanned-imagedigital-image)་ཞིབ་འཇུག་གི་བརྒྱུད་རིམ་མཉེན་ཆེས་འདིའི་ནང་བསྒྲུབ་ཐུབ་པ་རྣམས་བསྒྲིགས་ཟིན་པ་ཡིན། གཤམ་གྱི་དཔེ་རིས་ནང་གསལ་བཞིན། བཤེར་པར་རྣམས་ཉར་ཚགས་བྱེད་སའི་པར་སྣོད་བཟོས་ཏེ་ཉར་ཚགས་བྱེད་དགོས། 
 
 ![/img/st/12.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/st/12.gif)
+
+</blockquote></details>
 
 [དབུ་ལ་འགྲོ།](https://github.com/buda-base/digitization-guidelines/wiki/09.-ScanTailor-%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D)
 
