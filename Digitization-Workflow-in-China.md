@@ -1,18 +1,18 @@
 Content |
 -------------|
-[Digitization Workflow](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#digitization-workflow) | 
-[1. Selection of materials](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#1-selection-of-materials) | 
-[2. Condition evaluation](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#2-condition-evaluation) | 
-[3. Cataloging](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#3-cataloging) | 
-[4. Metadata creation](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#4-metadata-creation) |
-[5. Production scheduling](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#5-production-scheduling) | 
-[6. Digitization prep](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#6-digitization-prep) | 
-[7. Digitization](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#7-digitization) | 
-[8. Post processing](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#8-post-processing) | 
-[9. Quality review](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#9-quality-review) |
-[10. Archiving](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#10-archiving) | 
-[11. Publishing](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#11-publishing) | 
-[༡༡. དྲ་སྤེལ།](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China--#%E0%BC%A1%E0%BC%A1-%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3) |
+[Digitization Workflow](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#digitization-workflow) | 
+[1. Selection of materials](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#1-selection-of-materials) | 
+[2. Condition evaluation](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#2-condition-evaluation) | 
+[3. Cataloging](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#3-cataloging) | 
+[4. Metadata creation](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#4-metadata-creation) |
+[5. Production scheduling](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#5-production-scheduling) | 
+[6. Digitization prep](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#6-digitization-prep) | 
+[7. Digitization](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#7-digitization) | 
+[8. Post processing](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#8-post-processing) | 
+[9. Quality review](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#9-quality-review) |
+[10. Archiving](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#10-archiving) | 
+[11. Publishing](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#11-publishing) | 
+[༡༡. དྲ་སྤེལ།](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#%E0%BC%A1%E0%BC%A1-%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3) |
 
 
 
