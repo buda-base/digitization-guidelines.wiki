@@ -1,6 +1,6 @@
 Content |
 --------|
-[Fujitsu Fi-7160](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#1-fujitsu-fi-7160) |
+[Fujitsu Fi-7160](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#1-Fujitsu-Fi-7160) |
 [1. Download Scanning Software](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#1-downloading-scanning-software) | 
 [2. Creating New Folders](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#2-creating-new-folders) | 
 [3. Scanning (fi-7160)](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#3-scanning-fi-7160) | 
