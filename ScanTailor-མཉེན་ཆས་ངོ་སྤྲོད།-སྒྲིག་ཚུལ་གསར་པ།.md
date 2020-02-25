@@ -153,7 +153,7 @@ All pages ཞེས་པ་བདམས་ན་ཚང་མ་འགྱུར�
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། File སྒོ་ཕྱེས་ཏེ་ 🡲 Save Project As...བདམས་རྗེས་ཡིག་སྣོད་ཀྱི་མིང་ཕྲིས། 🡲 Save ལ་བསྣུན་ཏེ་ཉོར།
 
-<img src="https://user-images.githubusercontent.com/28945342/75216492-1f1c0c00-57cf-11ea-8dc6-12d17aef7844.png" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/28945342/75217626-812a4080-57d2-11ea-95fe-6d8e64912c81.png" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
