@@ -1,10 +1,10 @@
 Content |
 --------|
-[Fujitsu Fi-7160](https://github.com/buda-base/digitization-guidelines/wiki/07.-Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#1-fujitsu-fi-7160) |
-[1. Download Scanning Software](https://github.com/buda-base/digitization-guidelines/wiki/07.-Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#1-downloading-scanning-software) | 
-[2. Creating New Folders](https://github.com/buda-base/digitization-guidelines/wiki/07.-Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#2-creating-new-folders) | 
-[3. Scanning (fi-7160)](https://github.com/buda-base/digitization-guidelines/wiki/07.-Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#3-scanning-fi-7160) | 
-[4. TWAIN Driver Settings](https://github.com/buda-base/digitization-guidelines/wiki/07.-Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160#4-twain-driver-settings) |
+[Fujitsu Fi-7160](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#1-fujitsu-fi-7160) |
+[1. Download Scanning Software](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#1-downloading-scanning-software) | 
+[2. Creating New Folders](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#2-creating-new-folders) | 
+[3. Scanning (fi-7160)](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#3-scanning-fi-7160) | 
+[4. TWAIN Driver Settings](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#4-twain-driver-settings) |
 
 ### 1. **Downloading Scanning Software**
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) fujitsu 7160 ཕབ་ལེན། [TWAIN,ISIS,ScandALL PRO](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/releases/tag/fi-7160)
@@ -249,4 +249,4 @@ It’s best to open the images in a piece of software called [XnView](http://www
 
 
 
-[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/07.-Fujitsu-Fi-7160-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160--%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C-Fi-7160)
+[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
