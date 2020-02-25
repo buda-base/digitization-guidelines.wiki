@@ -1,9 +1,6 @@
 # **File Formats**
 
-## Key Concepts
-- [ ] format
-- [ ] extension
-- [ ] compression
+**Key Concepts:** format, extension, compression
 
 Files on the computer come in many different **formats**. File formats are different ways of encoding bits to be read by software. Some file formats are "proprietary"—for use by specific, paid-for software. Others are “free,” and thus more widely accessible and more widely used. To keep data accessible and useful, it is best *not* to use proprietary file formats.
 
