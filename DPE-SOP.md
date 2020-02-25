@@ -1,0 +1,5 @@
+- Read the Digitization Standards
+- Follow the Selection SOP
+- Follow the Biblio Info Sheet SOP
+- Follow the Fujitsu Scanner SOP
+- Follow the XnView SOP
