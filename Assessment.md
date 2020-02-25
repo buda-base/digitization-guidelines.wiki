@@ -1,15 +1,15 @@
 Content | 
 --------|
-[Assessment FR](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0#assessment---fr) |
-[1. Finding Opportunities and Selection](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0#1-finding-opportunities-and-selection) |
-[2. Cataloguing and Digitization](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0#2-cataloguing-and-digitization) |
-[3. Processing and Quality Control](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0#3-processing-and-quality-control) |
-[4. Collaboration and Support](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0#4-collaboration-and-support) |
-[Assessment - DPE](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0#assessment---dpe)  |
-[1. Finding Opportunities and Selection](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0#1-finding-opportunities-and-selection-1)  |
-[2. Cataloguing and Digitization](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0#2-cataloguing-and-digitization-1) |
-[3. Processing and Quality Control](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0#3-processing-and-quality-control-1) | 
-[4. Collaboration and Support](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0#4-collaboration-and-support-1) |
+[Assessment FR](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#assessment---fr) |
+[1. Finding Opportunities and Selection](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#1-finding-opportunities-and-selection) |
+[2. Cataloguing and Digitization](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#2-cataloguing-and-digitization) |
+[3. Processing and Quality Control](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#3-processing-and-quality-control) |
+[4. Collaboration and Support](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#4-collaboration-and-support) |
+[Assessment - DPE](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#assessment---dpe)  |
+[1. Finding Opportunities and Selection](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#1-finding-opportunities-and-selection-1)  |
+[2. Cataloguing and Digitization](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#2-cataloguing-and-digitization-1) |
+[3. Processing and Quality Control](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#3-processing-and-quality-control-1) | 
+[4. Collaboration and Support](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#4-collaboration-and-support-1) |
 
 # Assessment - FR
 ## 1. Finding Opportunities and Selection
@@ -261,4 +261,4 @@ Content |
 * The DPE asks the FR to show him how to adjust the data quality in the scanning software using QQ remote assistance. 
 * The DPE searches for the meaning of a technical term in Baidu.
 
-[Back to Top](https://github.com/buda-base/digitization-guidelines/wiki/10.-Assessment--%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D-%E8%AF%84%E4%BC%B0)
+[Back to Top](https://github.com/buda-base/digitization-guidelines/wiki/Assessment)
