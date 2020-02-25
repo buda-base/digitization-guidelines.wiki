@@ -117,6 +117,13 @@ All pages ཞེས་པ་བདམས་ན་ཚང་མ་འགྱུར�
 
 ## ༦ ཤོག་མཐའ་གཙང་སྒྲིག་བྱེད་ཚུལ།
 
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། 5 Margins བདམས་ཏེ་རང་འདོད་ལྟར་སྒྲིག་སྦྱོར་བྱ་ཆོག 🡲 Alignment ནང་རྟགས་རེ་རེའི་སྟེང་བསྣུན་ནས་གཡས་གཡོན་སོགས་ལ་སྣུར་ཆོག 🡲 Margins འདིའི་སྣེ་མོའི་སྒྲིག་འཁོར་དེའི་སྟེང་སྣུན།
+
+<img src="https://user-images.githubusercontent.com/28945342/75214789-a8c8db00-57c9-11ea-9f47-bf7e3b85f588.png" height="300" width="450" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
+
+
 སྡེ་ཚན་འདིའི་ནང་གཙོ་བོ་ཤོག་ངོས་རེ་རེའི་མཐའི་གཏུབ་མཚམས་རྣམས་གཙང་སྒྲིག་དང་ཆེ་ཆུང་བཅས་འདི་ནས་གཏན་འབེབས་བྱེད་དགོས། ཤོག་མཐའི་གཏུབ་མཚམས་ཉམ་པ་དང་ནག་ནོག་རིགས་འདི་ནས་གཙང་སྒྲིག་བྱེད་མ་ཐུབ་ཚེ་[ཚོན་ལྡན་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%BD%A9%E8%89%B2%E5%9B%BE%E5%83%8F-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%94%E0%BD%A2-color-image)་རིགས་
 ལ་དྲི་མ་དེ་དག་ཤོག་ངོས་སུ་ལྷག་འགྲོ་བ་ཡིན། འོན་ཀྱང་། [སྐྱ་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%81%B0%E9%98%B6-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%94%E0%BD%A2-grayscale)་རིགས་ལ་དྲི་མ་་དེ་དག་རང་འགུལ་གྱིས་གཙང་ཟོ་བྱེད་འགྲོ། 
 
@@ -124,7 +131,15 @@ All pages ཞེས་པ་བདམས་ན་ཚང་མ་འགྱུར�
 
 ![/img/st/7.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/st/7.gif)
 
+</blockquote></details>
+
 ## ༧ རྣམ་སྒྲིག་བརྗེ་བསྒྱུར་དང་གཏན་འབེབས།
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། 5 Margins བདམས་ཏེ་རང་འདོད་ལྟར་སྒྲིག་སྦྱོར་བྱ་ཆོག 🡲 Alignment ནང་རྟགས་རེ་རེའི་སྟེང་བསྣུན་ནས་གཡས་གཡོན་སོགས་ལ་སྣུར་ཆོག 🡲 Margins འདིའི་སྣེ་མོའི་སྒྲིག་འཁོར་དེའི་སྟེང་སྣུན།
+
+<img src="https://user-images.githubusercontent.com/28945342/75214789-a8c8db00-57c9-11ea-9f47-bf7e3b85f588.png" height="300" width="450" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 སྡེ་ཚན་འདི་ནས་གཙོ་བོ་པར་གྱི་[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi) ཚད་ག་ཚོད་དགོས་མིན་དང་པར་རྣམ་སྒྲིག་གང་ལ་བསྒྱུར་དགོས་མིན། དཔེར་ན། ཁྱེད་ཀྱིས་ལས་བཞིན་བའི་ཡིག་ཆ་དང་ཡང་ན་དཔེ་ཆ་དེ་ཚོན་ལྡན་དང་སྐྱ་པར་ཡང་ན་བསྲེས་མ་བཅས་གང་ལ་བསྒྱུར་དགོས་མིན་གྱི་འདེམ་
 གསེས་འདི་ནས་བྱེད་དགོས་པ་ཡིན། འོན་ཀྱང་། འདིར་དཔེ་ཆ་འདིའི་རྒྱབ་ཤ་རྒྱབ་མདུན་གཉིས་དང་འདྲ་པར་ཡོད་སའི་རིགས་རྣམས་ཚོན་ལྡན་ནང་ཉར་ཏེ། ཡིག་རྐྱང་རིགས་[སྐྱ་པར](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%81%B0%E9%98%B6-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%94%E0%BD%A2-grayscale)་ལ་བསྒྱུར་ཡོད། འདེམ་གསེས་ཀྱི་རིམ་པ་གྲུབ་རྗེས། [སྒྲིག་འགོད](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%AE%BE%E7%BD%AE-%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%A0%E0%BD%82%E0%BD%BC%E0%BD%91-setting)་སྟེགས་བུའི་
