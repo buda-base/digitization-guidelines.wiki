@@ -1,10 +1,10 @@
 Content | 
 --------|
-[Introduction](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D#introduction) | 
-[BUDA](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D#buda) |
-[I. Buddhist Resources & Research Center](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D#i-buddhist-resources--research-center) | 
-[II. BDRC](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D#ii-bdrc) | 
-[III. Harvard University Digital Repository Service](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D#iii-harvard-university-digital-repository-service) | 
+[Introduction](https://github.com/buda-base/digitization-guidelines/wiki/Need-for-digitization#introduction) | 
+[BUDA](https://github.com/buda-base/digitization-guidelines/wiki/Need-for-digitization#buda) |
+[I. Buddhist Resources & Research Center](https://github.com/buda-base/digitization-guidelines/wiki/Need-for-digitization#i-buddhist-resources--research-center) | 
+[II. BDRC](https://github.com/buda-base/digitization-guidelines/wiki/Need-for-digitization#ii-bdrc) | 
+[III. Harvard University Digital Repository Service](https://github.com/buda-base/digitization-guidelines/wiki/Need-for-digitization#iii-harvard-university-digital-repository-service) | 
 
 # Introduction
 Welcome to the Digitization Tutorials and Guidelines for BDRC and the BUDA project!
@@ -52,4 +52,4 @@ Here you'll find an introduction to:
 
 The website is presented in 3 languages (**Chinese**, **Tibetan**, and **English**) to allow staff to easily consult equivalent documents. This is especially useful in the case of Tibetan, where technical terms either aren't unified or don't exist. In such cases, staff are able to quickly refer to the English or Chinese.
 
-[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/00.-Introduction-%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D-%E4%BB%8B%E7%BB%8D)
+[Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Need-for-digitization)
