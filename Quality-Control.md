@@ -1,10 +1,10 @@
 Content |
 --------|
-[Quality Control](https://github.com/buda-base/digitization-guidelines/wiki/05.-Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#quality-control) |
-[Original/Documented Related](https://github.com/buda-base/digitization-guidelines/wiki/05.-Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#originaldocument-related) |
-[File Related](https://github.com/buda-base/digitization-guidelines/wiki/05.-Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#file-related) |
-[Metadata Related](https://github.com/buda-base/digitization-guidelines/wiki/05.-Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#metadata-related) |
-[Image Quality Related](https://github.com/buda-base/digitization-guidelines/wiki/05.-Quality-Control-%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D-%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6#image-quality-related) |
+[Quality Control](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control#quality-control) |
+[Original/Documented Related](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control#originaldocument-related) |
+[File Related](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control#file-related) |
+[Metadata Related](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control#metadata-related) |
+[Image Quality Related](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control#image-quality-related) |
 
 ## Quality Control
 The inspection of image files is done in the same way for QC1, QC2, and QA (Quality Assurance). It involves two processes:
