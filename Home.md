@@ -1,6 +1,6 @@
 ### Standards
 ### Audit tool
 ### [Digitization project in China](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-program-in-China)
-### Fragile Palm LeaveDs
+### Fragile Palm Leaves
 ### DDD Burma
 ### Mongolian library digitization
