@@ -34,7 +34,7 @@ Scan Tailor [མཉེན་ཆས](https://github.com/buda-base/digitization-gu
 
 ## ༡ མཉེན་ཆས་ནང་བསྒྲིག་བྱའི་ཡིག་ཆ་ལེན་ཚུལ།
 
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། Scan Tailor སྒོ་ཕྱེ། 🡲 New project ལ་སྣུན། 🡲 browse ལ་བསྣུན་ཏེ་ཡིག་ཆ་ལོངས། 🡲 Ok ལ་སྣུན། 🡲 select all ལ་སྣུན། 🡲 Fix DPIs, even if they look ok འགྲིག་རྟགས་རྒྱོབ། 🡲 Ok ལ་སྣུན། 🡲 All pages ལ་སྣུན། 🡲 Custom ལ་བསྣུན་ཏེ་ 600 
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། Scan Tailor སྒོ་ཕྱེ། 🡲 New project 🡲 browse ལ་བསྣུན་ཏེ་ཡིག་ཆ་ལོང། 🡲 Ok ལ་སྣུན། 🡲 select all ལ་སྣུན། 🡲 Fix DPIs, even if they look ok འགྲིག་རྟགས་རྒྱོབ། 🡲 Ok 🡲 All pages ལ་སྣུན། 🡲 Custom ལ་བསྣུན་ཏེ་ 600*600 འདེམ། 🡲 apply 🡲 Ok ལ་སྣུན་དགོས། 
 
 <img src="https://user-images.githubusercontent.com/28945342/75137713-45846d80-5723-11ea-9e4f-bee209f2e28d.png" height="300" width="450" >
 
@@ -42,7 +42,7 @@ Scan Tailor [མཉེན་ཆས](https://github.com/buda-base/digitization-gu
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
-དང་བོ། མཉེན་ཆས་ Scan Tailor མཉེན་ཆས་སྒོ་ཕྱེས་ཏེ་འདིའི་ནང་སྒྲིག་བཟོ་བྱ་རྒྱུའི་ཡིག་ཆ་ལོངས།
+དང་བོ། མཉེན་ཆས་ Scan Tailor མཉེན་ཆས་སྒོ་ཕྱེས་ཏེ་འདིའི་ནང་སྒྲིག་བཟོ་བྱ་རྒྱུའི་ཡིག་ཆ་ལོང།
 
 <br>
 
@@ -52,20 +52,38 @@ Scan Tailor [མཉེན་ཆས](https://github.com/buda-base/digitization-gu
 
 </blockquote></details>
 
-## ༢. ཤོག་ངོས་ཀྱི་རྣམ་པ་བསྲང་ཚུལ།
+## ༢ ཤོག་ངོས་ཀྱི་རྣམ་པ་བསྲང་ཚུལ།
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། ཡོ་བསྲང་རྒྱུའི་ཤོག་ངོས་དེ་འདེམ། 🡲 rotate ནས་སྐོར། 🡲 Fix orientation ལ་སྣུན།
+
+<img src="https://user-images.githubusercontent.com/28945342/75208095-92188900-57b5-11ea-8cd7-86124666abfc.png" height="300" width="450" >
+
+<br>
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 ནང་གསེས་སྡེ་ཚན་དང་པོའི་ནང་གཙོ་ཤོག་ངོས་རྣམས་ཀྱི་[རྣམ་པ](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%89%B9%E5%BE%81-%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BD%94-feature)་ཇི་ལྟར་བསྲང་ཚུལ་ཡིན། ཤོག་ངོས་དང་པོ་འགྲེང་བ་དང་ཡང་ན་འཕྲེད་སོགས་ཇི་ལྟར་དགོས་པ་ལྟར་བསྲངས་རྗེས་འོག་གི་སྒྲིག་འགོད་ནང་ཤོག་ངོས་ཡོངས་ལ་འགྱུར་བ་གཏོང་རྒྱུ་ཡིན་
 ཞེས་པ་བདམས་ཏེ་[སྒྲིག་འགོད](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%AE%BE%E7%BD%AE-%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%A0%E0%BD%82%E0%BD%BC%E0%BD%91-setting)་སྟེགས་བུའི་སྣེ་མོའི་སྒྲིག་འཁོར་དེའི་སྟེང་སྣུན་ན་ཡིག་སྣོད་དེའི་ནང་ཡོད་ཀྱི་ཤོག་ངོས་ཡོངས་ཆ་སྙོམས་ཀྱིས་བསྒྱུར་འགྲོ་བ་ཡིན།
 
 ![/img/st/3.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/st/3.gif)
 
-## ༣.་ཤོག་ངོས་གཉིས་འབྱར་རིགས་གཏུབ་ཚུལ།
+</blockquote></details>
+
+## ༣ ཤོག་ངོས་གཉིས་འབྱར་རིགས་གཏུབ་ཚུལ།
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) དང་བོ། Split Page འདེམ། 🡲 ཤོག་ངོས་གཉིས་འབྱར་རིགས་འདེམ། 🡲 Page Layout ནང་དཀྱིལ་ནས་གཏུབ་བྱེད་དེ་འདེམ། 🡲 Split Line ནས་ Auto རང་འགུལ། Manul ལག་སྒྲིག གཉིས་ཀྱི་གང་རུང་འདེམ། 🡲 Split Page ནང་གི་སྒྲིག་འཁོར་དེའི་སྟེང་སྣུན།
+
+<img src="https://user-images.githubusercontent.com/28945342/75209858-5e8c2d80-57ba-11ea-9695-edc82151beab.png" height="300" width="450" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 སྡེ་ཚན་འདིའི་ནང་གཙོ་བོ་ཤོག་ངོས་གཉིས་པར་ངོས་གཅིག་གི་ནང་ཚུད་ཡོད་པའི་པར་རིགས་སྡེབ་གཅིག་ལ་ཤོག་ངོས་སོ་སོར་གཏུབ་འགྲོ་བ་ཡིན། སྡེ་ཚན་འདིའི་ནང་ཤོག་ངོས་གཉིས་འབྱར་རིགས་གཏུབ་སྐབས་གཏུབ་བྱའི་ཤོག་ངོས་རྣམས་ལ་རིམ་པར་
-གཟིགས་ཏེ་གཏུབ་མཚམས་ཀྱི་ཐིག་འགྲིག་ཡོད་མེད་ཞིབ་འཇུག་བྱེད་དགོས། དེའི་རྗེས་ཤོག་ངོས་ཡོངས་ལ་འགྱུར་བ་གཏོང་རྒྱུ་ཡིན་ཞེས་པ་བདམས་ཏེ་[སྒྲིག་འགོད](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%AE%BE%E7%BD%AE-%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%A0%E0%BD%82%E0%BD%BC%E0%BD%91-setting)་སྟེགས་བུའི་སྣེ་མོའི་སྒྲིག་འཁོར་དེའི་སྟེང་སྣུན་ན་ཡིག་སྣོད་དེའི་ནང་ཡོད་ཀྱི་གཏུབ་དགོས་
+གཟིགས་ཏེ་གཏུབ་མཚམས་ཀྱི་ཐིག་འགྲིག་ཡོད་མེད་ཞིབ་འཇུག་བྱེད་དགོས། དེའི་རྗེས་ཤོག་ངོས་ཡོངས་ལ་འགྱུར་བ་གཏོང་རྒྱུ་ཡིན་ཞེས་པ་བདམས་ཏེ་[སྒྲིག་འགོད](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%AE%BE%E7%BD%AE-%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%A0%E0%BD%82%E0%BD%BC%E0%BD%91-setting)་སྟེགས་བུའི་སྣེ་མོའི་སྒྲིག་འཁོར་དེའི་སྟེང་བསྣུན་ན་ཡིག་སྣོད་དེའི་ནང་ཡོད་པའི་གཏུབ་དགོས་
 ངེས་ཀྱི་ཤོག་ངོས་ཡོངས་སྡེབ་གཏུབ་བྱེད་འགྲོ།
 
 ![/img/st/4.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/st/4.gif)
+
+</blockquote></details>
 
 ## ༤. ཤོག་ངོས་ཡོ་བསྲང་བྱེད་ཚུལ།
 
