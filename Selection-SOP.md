@@ -9,13 +9,13 @@ Content |
 ### Texts
 
 ## Key concept
-- *format,**
-**resolution,** *metadata,* *[compression](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%8E%8B%E7%BC%A9-%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%96%E0%BD%A6%E0%BE%A1%E0%BD%B4%E0%BD%A6%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-compression),* *bibliographical information,* *Wylie,*work
-Title
-text
-Classification numbers / Shelving Numbers
-digital collection
-collection
+🡲 *[format](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F-%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82-file-format),**
+*[resolution](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%A7%A3%E6%9E%90%E5%BA%A6-%E0%BD%94%E0%BD%A2%E0%BD%82%E0%BE%B1%E0%BD%B2%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86-resolution),* *[metadata](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%85%83%E6%95%B0%E6%8D%AE-%E0%BD%91%E0%BD%93%E0%BD%82%E0%BE%B2%E0%BD%84%E0%BD%A6%E0%BD%82%E0%BD%BC%E0%BD%84%E0%BD%98-metadata),* *[compression](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%8E%8B%E7%BC%A9-%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%96%E0%BD%A6%E0%BE%A1%E0%BD%B4%E0%BD%A6%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-compression),* *[bibliographical information](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E4%B9%A6%E7%9B%AE%E4%BF%A1%E6%81%AF%E8%A1%A8-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B2%E0%BD%B4%E0%BD%93%E0%BD%82%E0%BD%93%E0%BD%A6%E0%BD%9A%E0%BD%B4%E0%BD%A3-bibliographical-info-sheet),* *[Wylie](),* *[work](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%B7%A5%E4%BD%9C-%E0%BD%96%E0%BD%A2%E0%BE%A9%E0%BD%98%E0%BD%A6%E0%BD%86%E0%BD%BC%E0%BD%A6-work),* 
+*[Title](),*
+*[text](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%96%87%E6%9C%AC-%E0%BD%86%E0%BD%BC%E0%BD%A6%E0%BD%9A%E0%BD%93-text),*
+*Classification numbers,* 
+*[Shelving Numbers](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%9E%B6%E5%AD%90%E5%8F%B7%E7%94%B5%E8%AF%9D%E5%8F%B7%E7%A0%81-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%BC%E0%BD%98%E0%BD%A8%E0%BD%84-shelving-number-call-number),*
+*[collection](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E9%87%87%E9%9B%86-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%9A%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BD%91%E0%BD%84%E0%BD%91%E0%BD%BA%E0%BD%96%E0%BD%95%E0%BE%B2%E0%BD%BA%E0%BD%84-collection),*
 
 ### Analog Text
 
