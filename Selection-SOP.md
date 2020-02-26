@@ -9,8 +9,13 @@ Content |
 ### Texts
 
 ## Key concept
-- **format,**
-**resolution,** **metadata** **[compression](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%8E%8B%E7%BC%A9-%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%96%E0%BD%A6%E0%BE%A1%E0%BD%B4%E0%BD%A6%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-compression),**
+- *format,**
+**resolution,** *metadata,* *[compression](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%8E%8B%E7%BC%A9-%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%96%E0%BD%A6%E0%BE%A1%E0%BD%B4%E0%BD%A6%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-compression),* *bibliographical information,* *Wylie,*work
+Title
+text
+Classification numbers / Shelving Numbers
+digital collection
+collection
 
 ### Analog Text
 
