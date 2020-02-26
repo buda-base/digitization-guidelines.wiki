@@ -1,19 +1,19 @@
 
 |   k  |   k   |   k     |   k 
 ------|------|------|------|
-images/image18.png | images/image46.png | images/image39.png | images/image58.png | 
+![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/018.png) | ![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/046.png) | ![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/039.png) | ![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/058.png) | 
 Tiff; rgb; 600; 3.77 MB | Tiff; rgb; 400; 1.60 MB | Tiff; B&W; 600; 241.02 KB | Tiff; B&W; 400; 212.12 KB | 
-images/image71.png | images/image33.png | images/image69.png | images/image25.png | 
+![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/071.png) | ![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/033.png) | ![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/069.png) | ![image alt text](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/025.png) | 
 Tiff; rgb; 600; 1.41 MB | Tiff; rgb; 400; 814.26 KB | Tiff; B&W; 600; 241.02 KB | Tiff; B&W; 400; 212.12 KB | 
-images/image5.png | images/image21.png | images/image26.png | images/image44.png | 
+![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/05.png)| ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/021.png)| ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/026.png) | ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/044.png) | 
 Tiff; grey; 600; 4.23 MB | Tiff; grey; 400; 1.7 MB | Tiff; B&W; 600; 241.02 KB | Tiff; B&W; 400; 124.48 KB | 
-images/image30.png | images/image10.png | images/image17.png | images/image54.png | 
+![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/030.png)| ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/010.png)| ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/017.png) | ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/054.png)| 
 Tiff; grey; 600; 1.45 MB | Tiff; grey; 400; 835.72 KB | Tiff; B&W; 600; 108.77 KB | Tiff; B&W; 400; 64.90 KB | 
-images/image79.png | images/image62.png | images/image60.png | images/image59.png | 
+![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/079.png) | ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/062.png) | ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/060.png) | ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/059.png) | 
 Tiff; B&W; 600; 1.69 MB | Tiff; B&W; 400; 1.33 MB | Tiff; B&W; 600; 207.65 KB | Tiff; B&W; 600; 260.46 KB | 
-images/image65.png | images/image16.png | images/image51.png | images/image78.png | 
+![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/065.png)| ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/016.png) | ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/051.png) | ![](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/078.png) | 
 Tiff; B&W; 600; 1.67 MB | Tiff;&nbsp;B&W; 400; 973.45 KB | Tiff; B&W; 600; 108.77 KB | Tiff; B&W; 600; 64.90 KB |
-
+<img src="https://user-images.githubusercontent.com/42564256/75000634-e233da80-5499-11ea-9a5b-098c34437f45.PNG" height="200" width="250" > | <img src="https://user-images.githubusercontent.com/42564256/75000634-e233da80-5499-11ea-9a5b-098c34437f45.PNG" height="200" width="250" > | <img src="https://user-images.githubusercontent.com/42564256/75000634-e233da80-5499-11ea-9a5b-098c34437f45.PNG" height="200" width="250" > | <img src="https://user-images.githubusercontent.com/42564256/75000634-e233da80-5499-11ea-9a5b-098c34437f45.PNG" height="200" width="250" >
 
 |   k  |   k   |   k     |   k 
 ------|------|------|------|
