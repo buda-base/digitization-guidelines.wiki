@@ -8,6 +8,10 @@ Content |
 [ID Numbers](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP#id-numbers) | 
 ### Texts
 
+## Key concept
+- **format,**
+**resolution,** **metadata** **[compression](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%8E%8B%E7%BC%A9-%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%96%E0%BD%A6%E0%BE%A1%E0%BD%B4%E0%BD%A6%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-compression),**
+
 ### Analog Text
 
 There are many kinds of Tibetan writing—*most* under BDRC’s scope are "analog" (non-digital). While BDRC doesn’t collect stone carvings, they collect just about every other kind of Tibetan writing. This includes various printing techniques, like: hand-written manuscripts, woodblock prints, and modern prints. It includes various papers, like བོད་ཤོག, in various sizes (bound or loose-leaf དཔེ་ཆ, bound books) and various inks, such as མཚལ་པར. 
