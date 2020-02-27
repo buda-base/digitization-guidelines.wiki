@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%80%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D">བོད་ཡིག</a> |
+  <span>English</span> |
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E6%96%87%E4%BB%B6%E5%A4%B9%E7%BB%93%E6%9E%84">简体中文</a> 
+</p>
+
+
+
 ## Standard Folder Structure
 
 
