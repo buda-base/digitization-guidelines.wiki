@@ -10,4 +10,4 @@
 1. [བཤེར་ཆས་fi 7160 བཀོལ་སྤྱོད་བྱེད་ཚུལ། ཨིན་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
 1. [བཤེར་པར་གཙང་སྒྲིག་བྱེད་ཆས་XNView MP བཀོལ་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
 1. [བཤེར་པར་གྱི་སྤུས་ཚད་བལྟ་འདོམས།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D)
-1. [དཔེ་ཆའི་གནས་ཚུལ་འབྲི་ས་འདི་ནས་ཕབ་ལེན་བྱོས།](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1966535/ALA0000.xlsx)
+1. [དཔེ་ཆའི་གནས་ཚུལ་འབྲི་ས་འདི་ནས་ཕབ་ལེན་བྱོས། Biblio Info sheet](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1966535/ALA0000.xlsx)
