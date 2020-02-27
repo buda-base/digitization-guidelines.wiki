@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%A6%E0%BE%A4%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%98%E0%BD%A6%E0%BC%8D">བོད་ཡིག</a> |
+  <span>English</span> |
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E8%B4%A8%E9%87%8F%E6%8E%A7%E5%88%B6">简体中文</a> 
+</p>
+
 Content |
 --------|
 [Quality Control](https://github.com/buda-base/digitization-guidelines/wiki/Quality-Control#quality-control) |
