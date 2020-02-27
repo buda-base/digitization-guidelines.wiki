@@ -7,7 +7,7 @@
 
 * BDRC ཚོགས་པས་[དཔེ་དེབ](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E4%B9%A6-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BD%91%E0%BD%BA%E0%BD%96-book)་ཁག་ཚོང་བསྒྱུར་བྱེད་ཀྱིན་ཡོད་དམ།
 
-* (B྆RRC) ཟེར་བ་གང་ཡིན་ནམ།
+* (BRRC) ཟེར་བ་གང་ཡིན་ནམ།
 
 * (BUDA) བུདྷ་ཟེར་བའི་ནང་དོན་གང་ཡིན་ནམ།
 
