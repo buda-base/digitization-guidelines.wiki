@@ -298,112 +298,85 @@ The test were done using a Fujitsu fi-7160 scanner, and [XNView MP](https://www.
 
 <table>
 <tr>
-    <td colspan="2">Scan-time་JPEG </td>
+    <td colspan="2">Scan-time JPEG(24bits)</td>
     <td colspan="2">After Conversion to B&W, TIFF (G4 compression)</td>
   </tr>
 <tr>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/052.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/049.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/045.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/032.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/jpg08.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/jpg04.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW07.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW03.png" height="170" width="220" ></td>
   </tr>
 <tr>
-    <td>J2K; &nbsp;rgb; 600; 2.33 MB</td>
-    <td>J2K; rgb; 400; 1.04 MB</td>
-    <td>Tiff; B&W; 600; 432.49 KB</td>
-    <td>Tiff; B&W; 600; 105.12 KB</td>
+    <td>Tiff; &nbsp;rgb; 600; 6.45 MB</td>
+    <td>Tiff; rgb; 400; 2.81 MB</td>
+    <td>Tiff; B&W; 600; 88.02 KB</td>
+    <td>Tiff; B&W; 400; 40.70 KB</td>
   </tr>
 <tr>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/06.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/03.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/015.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/01.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/jpg06.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/jpg02.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW05.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW01.png" height="170" width="220" ></td>
   </tr>
 <tr>
-    <td>J2K; rgb; 600; 2.33 MB</td>
-    <td>J2K; rgb; 400; 1.04 MB</td>
-    <td>Tiff; B&W; 600; 71.48 KB</td>
-    <td>Tiff; B&W; 400; 43.51 KB</td>
-  </tr>
-<tr>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/04.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/043.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/075.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/023.png" height="170" width="220" ></td>
-  </tr>
-<tr>
-    <td>J2K; GS; 600; 2.33 MB</td>
-    <td>J2K; GS; 400; 1.04 MB</td>
-    <td>Tiff; B&W; 600; 228.17 KB</td>
-    <td>Tiff; B&W; 400; 205.12 KB</td>
-  </tr>
-<tr>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/061.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/09.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/035.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/022.png" height="170" width="220" ></td>
-  </tr>
-<tr>
-    <td>J2K; GS; 600; 2.33 MB</td>
-    <td>J2K; GS; 400; 1.04 MB</td>
-    <td>Tiff; B&W; 600; 72.54 KB</td>
-    <td>Tiff; B&W; 400; 44.25 KB</td>
+    <td>Tiff; rgb; 600; 6.12 MB</td>
+    <td>Tiff; rgb; 400; 2.85 MB</td>
+    <td>Tiff; B&W; 600; 1.13 MB</td>
+    <td>Tiff; B&W; 400; 486.09 KB</td>
   </tr>
 </table>
 
-### E) Scan-time TIFF(JPEG Compression) after Conversion to B&W, TIFF (G4 compression)
+### F) Scan-time TIFF(JPEG Progressive) after Conversion to B&W, TIFF (G4 compression)
 
 <table>
 <tr>
-    <td colspan="2">Scan-time TIFF(JPEG Compression) 24bit </td>
+    <td colspan="2">Scan-time TIFF(24bit, JPEG Progressive)</td>
     <td colspan="2">After Conversion to B&W, TIFF (G4 compression)</td>
   </tr>
 <tr>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW01.tif" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/049.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/045.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/032.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/jpg16.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/jpg012.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW015.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW011.png" height="170" width="220" ></td>
   </tr>
 <tr>
-    <td>J2K; &nbsp;rgb; 600; 2.33 MB</td>
-    <td>J2K; rgb; 400; 1.04 MB</td>
-    <td>Tiff; B&W; 600; 432.49 KB</td>
-    <td>Tiff; B&W; 600; 105.12 KB</td>
+    <td>Tiff; &nbsp;rgb; 600; 2.97 MB</td>
+    <td>Tiff; rgb; 400; 1.01 MB</td>
+    <td>Tiff; B&W; 600; 91.48 KB</td>
+    <td>Tiff; B&W; 400; 42.33 KB</td>
   </tr>
 <tr>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/06.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/03.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/015.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/01.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/jpg014.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/jpg010.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW013.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW09.png" height="170" width="220" ></td>
   </tr>
 <tr>
-    <td>J2K; rgb; 600; 2.33 MB</td>
-    <td>J2K; rgb; 400; 1.04 MB</td>
-    <td>Tiff; B&W; 600; 71.48 KB</td>
-    <td>Tiff; B&W; 400; 43.51 KB</td>
+    <td>Tiff; rgb; 600; 3.18 MB</td>
+    <td>Tiff; rgb; 400; 1.72 MB</td>
+    <td>Tiff; B&W; 600; 1.12 MB</td>
+    <td>Tiff; B&W; 400; 509.47 KB</td>
+  </tr>
+</table>
+
+### G) Scan-time TIFF( 8bit-Gray, LZW), After Conversion to B&W, TIFF (G4 compression)
+
+<table>
+<tr>
+    <td colspan="2">Scan-time TIFF( 8bit-Gray, LZW)</td>
+    <td colspan="2">After Conversion to B&W, TIFF (G4 compression)</td>
   </tr>
 <tr>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/04.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/043.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/075.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/023.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/LZW20.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/LZW018.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW019.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression%20test/BW017.png" height="170" width="220" ></td>
   </tr>
 <tr>
-    <td>J2K; GS; 600; 2.33 MB</td>
-    <td>J2K; GS; 400; 1.04 MB</td>
-    <td>Tiff; B&W; 600; 228.17 KB</td>
-    <td>Tiff; B&W; 400; 205.12 KB</td>
-  </tr>
-<tr>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/061.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/09.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/035.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/022.png" height="170" width="220" ></td>
-  </tr>
-<tr>
-    <td>J2K; GS; 600; 2.33 MB</td>
-    <td>J2K; GS; 400; 1.04 MB</td>
-    <td>Tiff; B&W; 600; 72.54 KB</td>
-    <td>Tiff; B&W; 400; 44.25 KB</td>
+    <td>Tiff; &nbsp;rgb; 600; 9.80 MB</td>
+    <td>Tiff; rgb; 400; 3.72 MB</td>
+    <td>Tiff; B&W; 600; 2.59 KB</td>
+    <td>Tiff; B&W; 400; 1.10 MB</td>
   </tr>
 </table>
