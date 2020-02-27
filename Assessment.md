@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%82%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%91%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D">བོད་ཡིག</a> |
+  <span>English</span> |
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E8%AF%84%E4%BC%B0">简体中文</a> 
+</p>
+
+
 Content | 
 --------|
 [Assessment FR](https://github.com/buda-base/digitization-guidelines/wiki/Assessment#assessment---fr) |
