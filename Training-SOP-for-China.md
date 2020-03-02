@@ -35,6 +35,7 @@ The digitization training has three parts: 1) the need for digitization, 2) stan
    1. [བཤེར་ཆས་fi 7160 ཕབ་ལེན་དང་བཀོལ་ཚུལ། ཨིན་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
    1. [MPXNView MP ཕབ་ལེན་དང་བཀོལ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
    1. [Scan Tailor ཕབ་ལེན་དང་བཀོལ་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/ScanTailor-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BC%8D)
+   1. [Contributing-images](https://github.com/buda-base/digitization-guidelines/wiki/Contributing-images-to-BDRC)
 1. **Practical Training and Assessment**
    1. Print the reusable SOP checklists
    1. Go through the each SOP with the trainee
