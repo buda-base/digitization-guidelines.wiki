@@ -13,5 +13,5 @@
 1. [Scanner fujitsu-fi-7160 Install, Tutorial, Tibetan](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160)
 1. [Scannerfi 7160 Install, Tutorial, English](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
 1. [MPXNView MP Insatall, Tutorial](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
-1. [Scan Tailor Install བཀོལ་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/ScanTailor-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BC%8D)
+1. [Scan Tailor Tutorial](https://github.com/buda-base/digitization-guidelines/wiki/ScanTailor-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BC%8D)
 1. [Assessment](https://github.com/buda-base/digitization-guidelines/wiki/Assessment)
