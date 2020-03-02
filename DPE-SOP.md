@@ -17,3 +17,4 @@
 1. [བཤེར་ཆས་fi 7160 Install,Usage, English](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
 1. [MPXNView MP Install,Usage](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
 1. [Scan Tailor Install,Usage བཀོལ་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/ScanTailor-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BC%8D)
+1. [Assessment](https://github.com/buda-base/digitization-guidelines/wiki/Assessment)
