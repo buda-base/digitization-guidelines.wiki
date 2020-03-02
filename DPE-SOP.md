@@ -10,11 +10,11 @@
 1. Follow the Biblio Info Sheet SOP
 1. Follow the Fujitsu Scanner SOP
 1. Follow the XnView SOP
-
+1. [Selection SOP](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP)
 1. [Image standards](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards)
-1. [Biblio Info sheet Install](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1966535/ALA0000.xlsx)
-1. [བཤེར་ཆས་ fujitsu-fi-7160 Install,Usage, Tibetan](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160)
-1. [བཤེར་ཆས་fi 7160 Install,Usage, English](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
-1. [MPXNView MP Install,Usage](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
-1. [Scan Tailor Install,Usage བཀོལ་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/ScanTailor-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BC%8D)
 1. [Assessment](https://github.com/buda-base/digitization-guidelines/wiki/Assessment)
+1. [Biblio Info sheet Install](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1966535/ALA0000.xlsx)
+1. [བཤེར་ཆས་ fujitsu-fi-7160 Settings, Tibetan](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160)
+1. [བཤེར་ཆས་fi 7160 Settings, English](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
+1. [MPXNView MP Settings](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
+1. [Scan Tailor Install,Usage བཀོལ་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/ScanTailor-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BC%8D)
