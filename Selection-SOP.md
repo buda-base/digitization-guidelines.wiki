@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%82%E0%BD%91%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%BA%E0%BD%A6%E0%BC%8D">བོད་ཡིག</a> |
+  <span>English</span> |
+  <a href="none yet">简体中文</a>
+
 Content | 
 --------|
 [Texts](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP#texts) |  
