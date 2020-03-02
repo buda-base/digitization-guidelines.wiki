@@ -1,6 +1,4 @@
 
-<br>
-
 <p align="center">
   <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%90%E0%BD%B4%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%BC%E0%BD%84%E0%BC%8B%E0%BD%82%E0%BD%B2%E0%BD%A6%E0%BC%8B%E0%BD%A4%E0%BD%BA%E0%BD%A6%E0%BC%8B%E0%BD%96%E0%BE%B1%E0%BC%8B%E0%BD%81%E0%BD%82">བོད་ཡིག</a> |
   <span>English</span> |
