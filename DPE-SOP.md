@@ -5,11 +5,6 @@
 
 
 
-1. Read the Digitization Standards 
-1. Follow the Selection SOP
-1. Follow the Biblio Info Sheet SOP
-1. Follow the Fujitsu Scanner SOP
-1. Follow the XnView SOP
 1. [Selection SOP](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP)
 1. [Image standards](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards)
 1. [Assessment](https://github.com/buda-base/digitization-guidelines/wiki/Assessment)
