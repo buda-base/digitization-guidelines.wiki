@@ -41,4 +41,4 @@ The digitization training has three parts: 1) the need for digitization, 2) stan
    1. Print the reusable SOP checklists
    1. Go through the each SOP with the trainee
    1. Test the trainee on each SOP
-   1. [དཔེ་ཆའི་གནས་ཚུལ་འབྲི་ས་འདི་ནས་ཕབ་ལེན་བྱོས། Biblio Info sheet](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1966535/ALA0000.xlsx)
+  
