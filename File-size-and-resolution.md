@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%86%E0%BD%BA%E0%BC%8B%E0%BD%86%E0%BD%B4%E0%BD%84%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%86%E0%BC%8D">བོད་ཡིག</a> |
+  <span>English</span> |
+  <a href="none yet">简体中文</a>
+
+
 ### **File Size**
 
 No digital object captures *all* the information of its analog. It can only *approximate* it. Digital information is stored in "bits"—strings of 1s and 0s. More information requires more bits (more 1s and 0s). There are typically 8 bits to 1 byte (8 bits-per-byte is based on the number of 0s and 1s needed to encode characters). For example, ‘a’ is encoded as the 8-bit string 01100001:
