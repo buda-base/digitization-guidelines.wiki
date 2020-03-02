@@ -28,6 +28,7 @@ The digitization training has three parts: 1) the need for digitization, 2) stan
    1. [FR's SOP](https://github.com/buda-base/digitization-guidelines/wiki/FR's-SOP)
    1. Intro to each staff's SOP
    1. Tutorials for specific equipment or software
+   1. [Resources](https://github.com/buda-base/digitization-guidelines/wiki/Resources)
    1. [ཨང་ཅན་ཡིག་ཆའི་ཆེ་ཆུང་དང་གསལ་ཆ།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%86%E0%BD%BA%E0%BC%8B%E0%BD%86%E0%BD%B4%E0%BD%84%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%86%E0%BC%8D)
    1. [ཨང་ཅན་ཡིག་ཆའི་རྣམ་སྒྲིག digital file format](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82)
    1. [བཤེར་ཆས་ fujitsu-fi-7160 ཕབ་ལེན་དང་བཀོལ་ཚུལ། བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160)
