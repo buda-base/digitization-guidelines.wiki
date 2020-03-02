@@ -22,19 +22,20 @@ The digitization training has three parts: 1) the need for digitization, 2) stan
    1. description of the standards
    1. concepts and general knowledge needed to understand the standards
    1. [Image standards](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards)
+   1. [File-format](https://github.com/buda-base/digitization-guidelines/wiki/File-format)
+   1. [Biblio Info sheet Install](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1966535/ALA0000.xlsx)
 1. **Digitization workflow training**
    1. [Intro to the general workflow](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%B2%E0%BD%98%E0%BC%8D-(%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BC%8B%E0%BD%93%E0%BD%82))
-   1. [བཤེར་འབེབས་པས་བསྒྲུབ་བྱ་ཁག](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-program-in-China#dpe-sop)
-   1. [འབྲེལ་མཐུད་པས་བསྒྲུབ་བྱ་ཁག](https://github.com/buda-base/digitization-guidelines/wiki/FR's-SOP)
+   1. [DPE's SOP](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-program-in-China#dpe-sop)
+   1. [FR's SOP](https://github.com/buda-base/digitization-guidelines/wiki/FR's-SOP)
    1. Intro to each staff's SOP
    1. Tutorials for specific equipment or software
    1. [Resources](https://github.com/buda-base/digitization-guidelines/wiki/Resources)
-   1. [ཨང་ཅན་ཡིག་ཆའི་ཆེ་ཆུང་དང་གསལ་ཆ།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%86%E0%BD%BA%E0%BC%8B%E0%BD%86%E0%BD%B4%E0%BD%84%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%86%E0%BC%8D)
-   1. [ཨང་ཅན་ཡིག་ཆའི་རྣམ་སྒྲིག digital file format](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82)
-   1. [བཤེར་ཆས་ fujitsu-fi-7160 ཕབ་ལེན་དང་བཀོལ་ཚུལ། བོད་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160)
-   1. [བཤེར་ཆས་fi 7160 ཕབ་ལེན་དང་བཀོལ་ཚུལ། ཨིན་ཡིག](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
-   1. [MPXNView MP ཕབ་ལེན་དང་བཀོལ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
-   1. [Scan Tailor ཕབ་ལེན་དང་བཀོལ་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/ScanTailor-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BC%8D)
+   1. [File size and resolution](https://github.com/buda-base/digitization-guidelines/wiki/File-size-and-resolution)
+   1. [བཤེར་ཆས་ fujitsu-fi-7160 Settings, Tibetan](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160)
+   1. [བཤེར་ཆས་fi 7160 Settings, English](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
+   1. [MPXNView MP Settings](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
+   1. [Scan Tailor Install,Usage བཀོལ་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/ScanTailor-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BC%8D)
    1. [Contributing-images](https://github.com/buda-base/digitization-guidelines/wiki/Contributing-images-to-BDRC)
 1. **Practical Training and Assessment**
    1. Print the reusable SOP checklists
