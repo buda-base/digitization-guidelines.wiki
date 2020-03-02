@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8B%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%A1%E0%BD%B4%E0%BD%A6%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8B%E0%BD%9A%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%A3%E0%BE%9F%E0%BC%8D">བོད་ཡིག</a> |
+  <span>English</span> |
+  <a href="None yet">简体中文</a>
+
 ### Format tests for TIFF, JPEG, J2K
 
 Here are a few tests illustrating the quality variations occurring as a result of different format settings at scanning time and after conversion. The aim of this test is to determine if JPEG2000 is a good archive quality choice, and whether scanning should be done at 400 DPI or at 600 DPI.
