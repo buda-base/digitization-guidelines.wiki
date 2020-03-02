@@ -155,7 +155,7 @@ Then, click on the button Scanner Setting in the lower left-hand corner. This wi
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 当前的设置སྟེང་ནོན། 🡲 纸张来源 🡲 进纸器(双面)འདེམས། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75208843-b37a7480-57b7-11ea-924e-da8527fc9452.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 基本设置སྟེང་ནོན། 🡲 图像模式 🡲 彩色འདེམས། 🡲 纸张来源 🡲 进纸器(双面)འདེམས།
 
-<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_33.png" height="500" width="450" > 
+<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_33.png" height="400" width="450" > 
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 From the drop-down menu, select Feeder(Both Sides) (outlined here in red). In the upper, right-hand corner, you’ll see a double-arrow icon (outlined here in red). Click on it. This will reveal detailed menu options for the TWAIN Driver Settings.
@@ -177,7 +177,7 @@ After color setting is the paper source settings; select Feeder(Both Sides) for 
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 基本设置སྟེང་ནོན། 🡲 分辨率 སྟེང་ནོན། 🡲 400 dpiབཟོས། 🡲 纸张大小སྟེང་ནོན། 🡲 自定义འདེམས། 🡲 宽度(ཚད་ཕྲིས།) 🡲 长度(ཚད་ཕྲིས།) 
 
-<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_34.png" height="500" width="450" > 
+<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_34.png" height="400" width="450" > 
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -195,6 +195,14 @@ Our example Tibetan text measures 98mm high x 353mm wide (see screenshot setting
 
 #### c) Image, Page Rotation and Edge Detection 
 
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  基本设置 🡲 图像 🡲 自动 🡲 页面 🡲 旋转 🡲 逆时针旋转90度 或是 180度 🡲 翻页类型 🡲 书 🡲 页面 🡲 页边距 🡲 禁用
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 基本设置 སྟེང་ནོན། 🡲 图像འདེམས། 🡲 自动འདེམས། 🡲 页面སྟེང་ནོན། 🡲 旋转འདེམས། 🡲 逆时针旋转90度འདེམས། 或是ཡང་ན། 180度འདེམས། 🡲 翻页类型སྟེང་ནོན། 🡲 书འདེམས། 🡲 页面སྟེང་ནོན། 🡲 页边距 སྟེང་ནོན། 🡲 禁用འདེམས།
+
+<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_37.png" height="400" width="450" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
+
 The setting for image should be "Automatic" the rest can be set to “Disabled”. 
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_37.png)
@@ -208,16 +216,35 @@ If your Tibetan work is a traditional "*poti*"-style text, you’ll want to sele
 Disable edge detection—otherwise you’ll get unwanted empty space in the margins.
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_40.png)
+</blockquote></details>
 
 #### d) Batch and Endorser
 
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  当前的设置 🡲 批处理 🡲 助扫描 🡲 禁用 🡲 签署器 🡲 禁用
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 当前的设置འདེམས། 🡲 批处理སྟེང་ནོན། 🡲 辅助扫描སྟེང་ནོན། 🡲 禁用འདེམས། 🡲 签署器སྟེང་ནོན། 🡲 禁用འདེམས།
+
+<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_41.png" height="400" width="450" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
 Assisted Scan off. Digital Endorser off
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_41.png)
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_42.png)
 
+</blockquote></details>
+
 #### E) JPG Compression
+
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 当前的设置 🡲 输出 🡲 数据大小 🡲 6 🡲 确定 
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 当前的设置སྟེང་ནོན། 🡲 输出སྟེང་ནོན། 🡲 数据大小 🡲 6འདེམས། 🡲 确定སྟེང་ནོན། 
+
+
+<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_43.png" height="400" width="450" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 Finally, set the JPG compression to "6". All the other settings you may leave on “Default;” make sure you use these settings any time you scan for BDRC. Remember to check them each time—be especially careful to update the “Measurement” section with each scan! 
 
@@ -227,8 +254,18 @@ The following picture is a picture of the Fi-7160 scanner with a Tibetan text re
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_44.png)
 
+</blockquote></details>
+
 #### f) Scaning
 
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) <img src="https://user-images.githubusercontent.com/42564256/75657738-d61df900-5ca1-11ea-8503-522658615aab.PNG" height="20" width="20" > 扫描 🡲 打开XviewMP 
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) <img src="https://user-images.githubusercontent.com/42564256/75657738-d61df900-5ca1-11ea-8503-522658615aab.PNG" height="20" width="20" > རྟགས་འདིའི་སྟེང་དུ་ནོན།🡲 扫描སྟེང་ནོན། 🡲 打开XviewMP ཁ་ཕྱེ་ནས་པར་ལ་ལྟོས། 
+
+
+<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_43.png" height="400" width="450" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
 You have now: 
 1) Created a new folder for the Work; 
 2) Set the software and driver settings for the Work; and 
@@ -247,6 +284,6 @@ It’s best to open the images in a piece of software called [XnView](http://www
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_47.png)
 
-
+</blockquote></details>
 
 [Back to top](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
