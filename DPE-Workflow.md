@@ -1,14 +1,13 @@
 Aim: To scan a Pecha with BDRC Digitization Standards.
 
-concepts: BDRC Digitization Standards
+concepts: [BDRC Digitization Standards](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards)
 
 Procedure:
-* looks for acquisition opportunities.
-* Identifies potential acquisitions and confirms they are needed by 1). consulting the mobile1 app or 2). consulting the FR.
+* looks for acquisition opportunities. [Identifies potential acquisitions](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#1-selection-of-materials) and confirms they are needed by 1). consulting the mobile1 app or 2). consulting the FR.
 * Check the condition such as missing texts, missing pages etc.
-* Cataloging (Accession number, bibliographic information sheet)
-* Create metadata (Bibliographic information sheet)
-* Create folders(standard folder structure)
-* Digitization with Fijitsu fi-7160
-* Post processing with XviewMP
-* Submit to FR for Quality Review
+* [Cataloging](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#3-cataloging) (Accession number, bibliographic information sheet)
+* Create [metadata](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#4-metadata-creation) (Bibliographic information sheet)
+* Create folders[(standard folder structure)](https://github.com/buda-base/digitization-guidelines/wiki/Folder-organization)
+* Digitizing [Fijitsu fi-7160](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160)
+* Post processing with [XviewMP](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
+* Submit to FR for [Quality Review](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Workflow-in-China#9-quality-review)
