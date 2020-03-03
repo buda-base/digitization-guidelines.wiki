@@ -263,7 +263,7 @@ The following picture is a picture of the Fi-7160 scanner with a Tibetan text re
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) <img src="https://user-images.githubusercontent.com/42564256/75657738-d61df900-5ca1-11ea-8503-522658615aab.PNG" height="20" width="20" > རྟགས་འདིའི་སྟེང་དུ་ནོན།🡲 扫描སྟེང་ནོན། 🡲 打开XviewMP ཁ་ཕྱེ་ནས་པར་ལ་ལྟོས། 
 
 
-<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_43.png" height="400" width="450" >
+<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_45.png" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 You have now: 
