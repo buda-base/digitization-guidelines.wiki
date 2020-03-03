@@ -1,29 +1,204 @@
-A) Source folder: Scan time- Tiff, 24bit, 400dpi, No Compression
+###  1) Source folder
+<table>
+<tr>
+    <td colspan="4">A) Scan time- Tiff, 24bit, 400dpi, No Compression</td>
+    <td colspan="4">B) Scan time- JPEG2000. 24bit, 400dpi, JPEG2000</td>
+  </tr>
+  <tr>
+    <td>Image</td>
+    <td>Size</td>
+    <td>Image</td>
+    <td>Size</td>
+     <td>Image</td>
+      <td>Size</td>
+       <td>Image</td>
+        <td>Size</td>
+  </tr>
+  <tr>
+    <td>0001</td>
+    <td>23.25MB</td>
+    <td>0006</td>
+    <td>23.44MB</td>
+    <td>0001</td>
+    <td>743.92KB</td>
+    <td>0006</td>
+    <td>747.85KB</td>
+  </tr>
+ <tr>
+    <td>0002</td>
+    <td>23.41MB</td>
+    <td>0007</td>
+    <td>23.39MB</td>
+    <td>0002</td>
+    <td>749.15KB</td>
+    <td>0007</td>
+    <td>749.02KB</td>
+  </tr>
+ <tr>
+    <td>0003</td>
+    <td>23.41MB</td>
+    <td>0008</td>
+    <td>23.45MB</td>
+    <td>0003</td>
+    <td>743.88KB</td>
+    <td>0008</td>
+    <td>748.63KB</td>
+  </tr>
+ <tr>
+    <td>0004</td>
+    <td>23.52MB</td>
+    <td>0009</td>
+    <td>23.65MB</td>
+    <td>0004</td>
+    <td>593.14KB</td>
+    <td>0009</td>
+    <td>743.85KB</td>
+  </tr>
+ <tr>
+    <td>0005</td>
+    <td>23.44MB</td>
+    <td>0010</td>
+    <td>23.55MB</td>
+    <td>0005</td>
+    <td>749.12KB</td>
+    <td>0010</td>
+    <td>745.19KB</td>
+  </tr>
+<table>
 
-Image|Size|Image|Size|
-----------|----------|-------------|----------|
-|0001|23.25MB  |0006|23.44MB 
-|0002|23.41MB  |0007|23.39MB  
-|0003|23.41MB  |0008|23.45MB  
-|0004|23.52MB  |0009|23.65MB  
-|0005|23.44MB  |0010|23.55MB
-    
-B) Archive - Tiff, 24bit, 400dpi, Zip
+###  2) Archive folder
+<table>
+<tr>
+    <td colspan="4">A) Tiff, 24bit, 400dpi, Zip</td>
+    <td colspan="4">B) Tiff. 24bit, Zip</td>
+  </tr>
+  <tr>
+    <td>Image</td>
+    <td>Size</td>
+    <td>Image</td>
+    <td>Size</td>
+     <td>Image</td>
+      <td>Size</td>
+       <td>Image</td>
+        <td>Size</td>
+  </tr>
+  <tr>
+    <td>0001</td>
+    <td>9.11MB</td>
+    <td>0006</td>
+    <td>5.76MB</td>
+    <td>0001</td>
+    <td>15.42MB</td>
+    <td>0006</td>
+    <td>8.45MB</td>
+  </tr>
+ <tr>
+    <td>0002</td>
+    <td>10.81MB</td>
+    <td>0007</td>
+    <td>5.27MB</td>
+    <td>0002</td>
+    <td>15.85MB</td>
+    <td>0007</td>
+    <td>8.37MB</td>
+  </tr>
+ <tr>
+    <td>0003</td>
+    <td>4.12MB</td>
+    <td>0008</td>
+    <td>4.67MB</td>
+    <td>0003</td>
+    <td>6.74MB</td>
+    <td>0008</td>
+    <td>8.28MB</td>
+  </tr>
+ <tr>
+    <td>0004</td>
+    <td>1.19MB</td>
+    <td>0009</td>
+    <td>2.43MB</td>
+    <td>0004</td>
+    <td>1.81MB</td>
+    <td>0009</td>
+    <td>3.79MB</td>
+  </tr>
+ <tr>
+    <td>0005</td>
+    <td>8.27MB</td>
+    <td>0010</td>
+    <td>3.06MB</td>
+    <td>0005</td>
+    <td>15.04MB</td>
+    <td>0010</td>
+    <td>4.84MB</td>
+  </tr>
+<table>
 
-Image|Size|Image|Size|
-----------|----------|-------------|----------|
-|0001|9.11MB  |0006|5.76MB
-|0002|10.81MB |0007|5.27MB 
-|0003|4.12MB  |0008|4.67MB
-|0004|1.19MB  |0009|2.43MB 
-|0005|8.27MB  |0010|3.06MB
+###  3) Image folder
+<table>
+<tr>
+    <td colspan="4">A) jpg(color image) Tiff,BW,G4</td>
+    <td colspan="4">B) jpg(color image) Tiff,BW,G4</td>
+  </tr>
+  <tr>
+    <td>Image</td>
+    <td>Size</td>
+    <td>Image</td>
+    <td>Size</td>
+     <td>Image</td>
+      <td>Size</td>
+       <td>Image</td>
+        <td>Size</td>
+  </tr>
+  <tr>
+    <td>0001(jpg)</td>
+    <td>145.03KB</td>
+    <td>0006</td>
+    <td>173.18KB</td>
+    <td>0001(jpg)</td>
+    <td>827.42KB</td>
+    <td>0006</td>
+    <td>196.69KB</td>
+  </tr>
+ <tr>
+    <td>0002</td>
+    <td>528.62KB</td>
+    <td>0007</td>
+    <td>117.9.KB</td>
+    <td>0002</td>
+    <td>467.40KB</td>
+    <td>0007</td>
+    <td>127.13KB</td>
+  </tr>
+ <tr>
+    <td>0003</td>
+    <td>87.15KB</td>
+    <td>0008</td>
+    <td>91.10KB </td>
+    <td>0003</td>
+    <td>88.32KB</td>
+    <td>0008</td>
+    <td>88.12KB</td>
+  </tr>
+ <tr>
+    <td>0004</td>
+    <td>11.41KB</td>
+    <td>0009</td>
+    <td>63.08KB</td>
+    <td>0004</td>
+    <td>11.33KB</td>
+    <td>0009</td>
+    <td>64.15KB</td>
+  </tr>
+ <tr>
+    <td>0005</td>
+    <td>94.06KB</td>
+    <td>0010</td>
+    <td>75.36KB</td>
+    <td>0005</td>
+    <td>88.48KB</td>
+    <td>0010</td>
+    <td>77.61KB</td>
+  </tr>
+<table>
 
-C) Image folder: jpg(color image) Tiff,BW,G4
-
-Image|Size|Image|Size|
-----------|----------|-------------|----------|
-|0001(jpg)|145.03KB  |0006|173.18KB 
-|0002|528.62KB  |0007|117.9.KB
-|0003|87.15KB   |0008|91.10KB  
-|0004|11.41KB   |0009|63.08KB
-|0005|94.06KB   |0010|75.36KB
