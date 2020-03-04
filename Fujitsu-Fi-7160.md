@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160">བོད་ཡིག</a> |
+  <span>English</span> |
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E8%AF%84%E4%BC%B0">简体中文</a> 
+</p>
+
+
 Content |
 --------|
 [Fujitsu Fi-7160](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#1-Fujitsu-Fi-7160) |
