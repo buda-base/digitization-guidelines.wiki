@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%A8%E0%BD%84%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BC%8B%E0%BD%91%E0%BD%82%E0%BD%BC%E0%BD%A6%E0%BC%8B%E0%BD%94%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BC%8B%E0%BD%98%E0%BD%9A%E0%BD%93%E0%BC%8D">བོད་ཡིག</a> |
+  <span>English</span> |
+  <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E6%95%B0%E5%AD%97%E5%8C%96%E7%9A%84%E5%BF%85%E8%A6%81%E6%80%A7">简体中文</a> 
+</p>
+
+
 Content | 
 --------|
 [Introduction](https://github.com/buda-base/digitization-guidelines/wiki/Need-for-digitization#introduction) | 
