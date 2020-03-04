@@ -70,7 +70,7 @@
 <table>
 <tr>
     <td colspan="4">A) Tiff, 24bit, 400dpi, Zip</td>
-    <td colspan="4">B) Tiff. 24bit, Zip</td>
+    <td colspan="4">B) JPEG2000. 24bit,JPEG2000</td>
   </tr>
   <tr>
     <td>Image</td>
