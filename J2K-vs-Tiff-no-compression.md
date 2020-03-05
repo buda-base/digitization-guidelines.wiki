@@ -1,5 +1,5 @@
 #### Benchmark test on 10 pecha pages [(files)](https://github.com/buda-base/digitization-guidelines/tree/master/docs/img/file%20size%20and%20scan%20time)
-| Source Pages     | Scanning                |        |          |
+| Source Pages     | @scan time                |        |          |
 |------------------|--------------------------|--------|----------|
 |  | format, DPI, bits, compression | size   | duration |
 | Color content    | Tiff, 400, 24, none           | 241MB  | 23s      |
@@ -7,7 +7,7 @@
 | Color content    | j2k, 400, 24, wavelets        | 60.3MB | 26s      |
 | BW content       | j2k, 400, 24, wavelets        | 60.3MB | 26s      |
 
-| Derivation  |  (Archive + Images)               |          | Final Size   | Total Time   |
+| @derivation time  |  (Archive + Images)               |          | Final Size   | Total Time   |
 |------------------------------------|-----------------|----------|--------------|-------------------|
 | format, compression                            | size            | duration | (no sources) |  |
 | Tiff, zip + JPEG, 60                 | 146MB + 2MB     | 7s + 3s  | 148MB        | 37s               |
