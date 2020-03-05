@@ -1,4 +1,4 @@
-#### Benchmark test on 10 pecha pages ([images](https://github.com/buda-base/digitization-guidelines/tree/master/docs/img/file%20size%20and%20scan%20time))
+#### Benchmark test on 10 pecha pages [(files)](https://github.com/buda-base/digitization-guidelines/tree/master/docs/img/file%20size%20and%20scan%20time)
 | Source Pages     | Scanning                |        |          | Derivation  |  (Archive + Images)               |          | Final Size   | Total Time   |
 |------------------|--------------------------|--------|----------|------------------------------------|-----------------|----------|--------------|-------------------|
 |  | format, DPI, bits, compression | size   | duration | format, compression                            | size            | duration | (no sources) |  |
