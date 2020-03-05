@@ -41,11 +41,7 @@ Finally, having a pixel size that is a multiple of 16 in both directions can hel
 
 #### color profile conversion
 
-If the image is not in the final color profile for web images (`sRGB` for color images, `Gray Gamma 2.2` for grayscale images), convert it using the intent:
-- `Perceptual` if the artefact contains very strong colors
-- `Relative colorimetry` otherwise
-
-This has the consequence of making the image size significantly (50%) larger in some cases. If your project falls in one of these cases, it's probably not worth converting unless the difference in quality is worth.
+Converting the color profile into sRGB is not necessary, but make sure the color profile is embedded in the jpeg file.
 
 #### simple options
 - do not use arithmetic encoding (not supported by web browsers)
