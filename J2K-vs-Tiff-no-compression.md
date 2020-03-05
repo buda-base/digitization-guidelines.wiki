@@ -7,10 +7,18 @@
 | Color content    | j2k, 400, 24, wavelets        | 60.3MB | 26s      |
 | BW content       | j2k, 400, 24, wavelets        | 60.3MB | 26s      |
 
-| @derivation time  |  (Archive + Images)               |          | Final Size   | Total Time   |
-|------------------------------------|-----------------|----------|--------------|-------------------|
-| format, compression                            | size            | duration | (no sources) |  |
-| Tiff, zip + JPEG, 60                 | 146MB + 2MB     | 7s + 3s  | 148MB        | 37s               |
-| Tiff, zip + BW, G4                   | 146MB + 970KB   | 7s + 5s  | 146.97MB     | 35s               |
-| Tiff, zip + JPEG, 60                 | 60.3MB + 1.94MB | 0s + 13s | 62.24MB      | 39s               |
-| Tiff, zip + BW, G4                   | 60.3MB + 982KB  | 0s + 14s | 61.28MB      | 40s               |
+| @derivation time  |  (Archive + Web)               |          |
+|------------------------------------|-----------------|----------|
+| format, compression                            | size            | duration |
+| Tiff, zip + JPEG, 60                 | 146MB + 2MB     | 7s + 3s  |
+| Tiff, zip + BW, G4                   | 146MB + 970KB   | 7s + 5s  |
+| Tiff, zip + JPEG, 60                 | 60.3MB + 1.94MB | 0s + 13s |
+| Tiff, zip + BW, G4                   | 60.3MB + 982KB  | 0s + 14s |
+
+| Final Size   | Total Time   |
+|--------------|-------------------|
+| (archive+web) | (scanning & deriving) |
+| 148MB        | 37s               |
+| 146.97MB     | 35s               |
+| 62.24MB      | 39s               |
+| 61.28MB      | 40s               |
