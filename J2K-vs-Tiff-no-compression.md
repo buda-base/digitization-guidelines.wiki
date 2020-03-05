@@ -9,13 +9,13 @@
 
 |  | @derivation time  |  (Archive + Web)               |          |
 |---|------------------------------------|-----------------|----------|
-|  | format, compression                            | total size            | duration |
+|   | format, compression                            | total size            | duration |
 | Color content    | Tiff, zip + JPEG, 60                 | 146MB + 2MB     | 7s + 3s  |
 | Color content    | Tiff, zip + JPEG, 60                 | 60.3MB + 1.94MB | 0s + 13s |
 | BW content    | Tiff, zip + BW, G4                   | 146MB + 970KB   | 7s + 5s  |
 | BW content    | Tiff, zip + BW, G4                   | 60.3MB + 982KB  | 0s + 14s |
 
-| |  | Final Size   | Total Time   |
+| | Final Size   | Total Time   |
 |--|------------|-------------------|
 | | (archive+web) | (scanning & deriving) |
 | Color content    | 148MB        | 37s               |
