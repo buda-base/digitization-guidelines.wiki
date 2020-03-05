@@ -29,7 +29,7 @@ Note that under normal conditions, opening a JPEG and re-encoding it (even with 
 
 #### [Progressive/Interlacing](https://en.wikipedia.org/wiki/Interlacing_(bitmaps))
 
-This feature is not important for images served by BDRC per se, but it makes images (above 10kB) smaller and thus it is necessary to apply it.
+This feature is not important for images served by BDRC per se, but it makes images smaller in most cases and thus it is necessary to apply it.
 
 #### pixel dimensions (downsizing)
 
