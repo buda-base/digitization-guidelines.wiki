@@ -1,3 +1,10 @@
+thumbnail | **file name** - format, quality/compression, color, dimension, size
+
+* [___] **0001.jpg** - progressive JPEG, quality: 60, RGB, 145x4751, 261.57KB
+* [___] 0001.tif, TIFF, compression: none, RGB, 145x4751, 261.57KB
+* [___] 0001.tif, TIFF, compression: G4, BW, 145x4751, 261.57KB
+
+
 <p align="center">
   <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%80%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D">བོད་ཡིག</a> |
   <span>English</span> |
@@ -31,9 +38,9 @@
     * 📁 **02**
     * 📁 **03**
 
-* 📂 **Sources**  - comment here 
+* 📂 **Sources**  - The source images should come as they are originally. 
     * 📂 **01**
-        * 🖼 **0001.tiff** - tiff, RGB, No Compression
+        * 🖼 **0001.tif** - tiff, RGB, No Compression
         * 🖼 **0002.tif** - tiff, RGB, No Compression
         * 🖼 **0003.tif** - …
     * 📁 **02**
@@ -48,13 +55,13 @@ The source images should come as they are originally, organized by volume (one p
 <details><summary> 📂 Source folder </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 
-![0003](https://user-images.githubusercontent.com/42564256/74625281-c02f1500-5186-11ea-95b8-7bce6a7e21ea.png) 0001.tif - (JPEG), RGB, 603.04KB
+<img src="https://user-images.githubusercontent.com/42564256/76047826-ea623e80-5f9e-11ea-8eb7-124d9ba97226.png" height="23" width="85"> 0001.tif - (JPEG), RGB, no compression, 24.4MB
 
-![0004](https://user-images.githubusercontent.com/42564256/74625282-c1604200-5186-11ea-9a21-c9affd1cbe39.png) 0002.tif - (JPEG), RGB, 386.57KB
+<img src="https://user-images.githubusercontent.com/42564256/76047828-eb936b80-5f9e-11ea-9216-a48c00946c01.png" height="23" width="85"> 0002.tif - (JPEG), RGB, no compression, 24.60MB
 
-![0005](https://user-images.githubusercontent.com/42564256/74625284-c1f8d880-5186-11ea-9499-13b5da0cf3fe.png) 0003.tif - (JPEG), RGB, 503.19KB
+<img src="https://user-images.githubusercontent.com/42564256/76047833-ecc49880-5f9e-11ea-804b-b26b48b68534.png" height="23" width="85"> 0003.tif - (JPEG), RGB, no compression, 24.55MB
 
-![0006](https://user-images.githubusercontent.com/42564256/74625285-c1f8d880-5186-11ea-95e4-7a393eb60598.png) 0004.tif - (JPEG), RGB, 554.01KB
+<img src="https://user-images.githubusercontent.com/42564256/76047836-edf5c580-5f9e-11ea-8450-59821b88a2ad.png" height="23" width="85"> 0004.tif - (JPEG), RGB, no compression, 24.45MB
 
 </blockquote></details></blockquote></details></blockquote></details></blockquote></details>
 
@@ -69,13 +76,13 @@ Archive folder is in root folder named with work number. Archive folder contains
 <details><summary> 📂 archive </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 
-![0003](https://user-images.githubusercontent.com/42564256/74625281-c02f1500-5186-11ea-95b8-7bce6a7e21ea.png) 0001.tif - (JPEG), RGB, 603.04KB
+<img src="https://user-images.githubusercontent.com/42564256/76048212-23e77980-5fa0-11ea-8cb2-a29edc6631ed.png" height="23" width="85"> 0001.tif - (JPEG), RGB, Zip compression, 16.46MB
 
-![0004](https://user-images.githubusercontent.com/42564256/74625282-c1604200-5186-11ea-9a21-c9affd1cbe39.png) 0002.tif - (JPEG), RGB, 386.57KB
+<img src="https://user-images.githubusercontent.com/42564256/76048214-2518a680-5fa0-11ea-934a-ea5695e6b661.png" height="23" width="85"> 0002.tif - (JPEG), RGB, Zip compression, 15.79MB
 
-![0005](https://user-images.githubusercontent.com/42564256/74625284-c1f8d880-5186-11ea-9499-13b5da0cf3fe.png) 0003.tif - (JPEG), RGB, 503.19KB
+<img src="https://user-images.githubusercontent.com/42564256/76048217-2649d380-5fa0-11ea-90fa-b78a39966575.png" height="23" width="85"> 0003.tif - (JPEG), RGB, Zip compression, 14.92MB
 
-![0006](https://user-images.githubusercontent.com/42564256/74625285-c1f8d880-5186-11ea-95e4-7a393eb60598.png) 0004.tif - (JPEG), RGB, 554.01KB
+<img src="https://user-images.githubusercontent.com/42564256/76048222-28139700-5fa0-11ea-81d7-2c73fcf8837d.png" height="23" width="85"> 0004.tif - (JPEG), RGB, Zip compression, 14.21MB
 
 </blockquote></details></blockquote></details>
 <details><summary> 📂 image </summary><blockquote>
@@ -93,13 +100,14 @@ Web folder is in root folder named with work number. Web folder contains volume 
 <details><summary> 📂 image </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 
-![0003](https://user-images.githubusercontent.com/42564256/74634572-16a84d80-519f-11ea-9464-a418cbcdd840.jpg) 0001.JPG - (Grayscale), RGB, 133.96KB
+<img src="https://user-images.githubusercontent.com/42564256/76050365-1fbc5b80-5fa2-11ea-9e45-ffab2e8a7cd8.png" height="23" width="85"> 0001.JPG - RGB, Progressive JPEG, 261.57KB
 
-![0004](https://user-images.githubusercontent.com/42564256/74634574-17d97a80-519f-11ea-977b-aea9d6fa0f72.jpg) 0002.JPG - (Grayscale), RGB, 98.33KB
+<img src="https://user-images.githubusercontent.com/42564256/76050371-24810f80-5fa2-11ea-9d2b-7d1afe4b4605.png" height="23" width="85"> 0002.JPG - RGB, Progressive JPEG, 215.35KB
 
-![0005](https://user-images.githubusercontent.com/42564256/74634575-17d97a80-519f-11ea-938c-37fc1ce5faa7.jpg) 0003.JPG -(Grayscale), RGB, 150.36KB
+<img src="https://user-images.githubusercontent.com/42564256/76050403-3f538400-5fa2-11ea-8594-64982062e6e9.png" height="23" width="85"> 0003.tif - (Binary), BW, G4, 84.86KB
 
-![0006](https://user-images.githubusercontent.com/42564256/74634577-18721100-519f-11ea-835a-77bf6adc63d0.jpg) 0004.JPG - (Grayscale), RGB, 128.40KB
+<img src="https://user-images.githubusercontent.com/42564256/76050406-411d4780-5fa2-11ea-948a-cc57962b655c.png" height="23" width="85"> 0004.tif - (Binary), BW, G4, 80.37KB
+
 </blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details>
 
 # Caveats
