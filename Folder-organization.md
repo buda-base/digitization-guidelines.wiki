@@ -8,14 +8,13 @@
 
 ## Standard Folder Structure
 
-
 📂 **AB0001** *- work folder named with the current text's Accession Number*
 
 * 📄 **AB0001.xlsx** *- ["Bibliographic Info Sheet" ](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1620906/Biblio_en_2017.1.xlsx)in Excel format
 * 📂 **archive** - large size images for long term archival
     * 📂 **01** - volume 1 folder. One folder per volume
-        * 🖼 **0001.tif** - cover image 
-        * 🖼**0002.tif** - text image in JPEG2000, RGB, wavelets compression
+        * 🖼 **0001.tif** - tiff, RGB, Zip Compression
+        * 🖼**0002.tif** - tiff, RGB, Zip Compression
         * 🖼 **0003.tif** - ...
     * 📂 **02** - volume 2 folder
         * 🖼 **0001.tif**
@@ -26,7 +25,7 @@
 
 * 📂 **images** - small size web images for the website and the apps
     * 📂 **01**
-        * 🖼 **0001.jpg** - cover image in JPEG, RGB, JPEG compression
+        * 🖼 **0001.jpg** - cover(color) image in JPEG, RGB, Progressive JPEG compression
         * 🖼 **0002.tif** - text image in TIFF, BW, G4 compression
         * 🖼 **0003.tif** - ...
     * 📁 **02**
@@ -34,12 +33,13 @@
 
 * 📂 **Sources**  - comment here 
     * 📂 **01**
-        * 🖼 **0001.jpg** - ???
-        * 🖼 **0002.tif** - ????
+        * 🖼 **0001.tiff** - tiff, RGB, No Compression
+        * 🖼 **0002.tif** - tiff, RGB, No Compression
         * 🖼 **0003.tif** - …
     * 📁 **02**
     * 📁 **03**
     
+
 
 ## Source folder
 The source images should come as they are originally, organized by volume (one per folder) if relevant. Original files should undergo no processing. 
