@@ -79,7 +79,7 @@ We should document the following options:
   * 📂 **03** - ...
 
 
-#### A) Color images
+#### A. Color images
 Features|Standards|
 --------|---------|
 File format | Progressive JPEG
@@ -91,7 +91,7 @@ File size | Less than 400KB
 Pixel dimensions | Consistent width
 [Resizing](https://github.com/buda-base/digitization-guidelines/wiki/Image-resizing-ratio) | According to scan-time Shad
 
-#### A) Black and White
+#### B. Black and White
 Features|Standards|
 --------|---------|
 File format | TIFF
@@ -103,15 +103,15 @@ File size | Less than 100KB
 Pixel dimensions | Consistent width
 [Resizing](https://github.com/buda-base/digitization-guidelines/wiki/Image-resizing-ratio) | According to scan-time Shad
 
-#### A) Grayscale
+#### C. Grayscale
 Features|Standards|
 --------|---------|
-File format | TIFF
+File format | JPEG Grayscale 
 Resolution indication | 400dpi
-bit depth | binary
-Color space | BW
-Compression | G4
-File size | Less than 100KB
+bit depth | 8
+Color space | RGB
+Compression | JPEG Progressive
+File size | Less than 400KB
 Pixel dimensions | Consistent width
 [Resizing](https://github.com/buda-base/digitization-guidelines/wiki/Image-resizing-ratio) | According to scan-time Shad
 
