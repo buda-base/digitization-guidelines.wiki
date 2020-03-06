@@ -1,4 +1,5 @@
-BDRC accepts images meeting the following requirements:
+
+BDRC only accepts images meeting the following requirements ([real-life examples](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards/_edit#real-life-examples)):
 
 ## Standard Work Folder
 
@@ -188,4 +189,32 @@ The source images should come as they are originally, organized by volume (one p
 * sRGB color space, or Adobe RGB or ProRGB for remarkable artefacts
 
 </details></blockquote>
+
+## Real-life Examples
+
+thumbnail | **file name** - format, quality/compression, color, dimension, size
+
+* [___] **0001.jpg** - progressive JPEG, quality: 60, RGB, 145x4751, 261.57KB
+* [___] 0001.tif, TIFF, compression: none, RGB, 145x4751, 261.57KB
+* [___] 0001.tif, TIFF, compression: G4, BW, 145x4751, 261.57KB
+
+
+
+a. A special manuscript, text name
+
+> W098702397203 (full color)
+
+a. A special book format modern publication, text name
+
+> W098702397203 (all color)
+
+
+a. A modern book format publication with , text name
+
+> W098702397203 (BW for text + color for cover/illustration)
+
+a. A modern pecha format publication, text name
+
+> W098702397203 (full BW)
+
 
