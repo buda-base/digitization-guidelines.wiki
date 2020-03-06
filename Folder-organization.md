@@ -1,9 +1,3 @@
-thumbnail | **file name** - format, quality/compression, color, dimension, size
-
-* [___] **0001.jpg** - progressive JPEG, quality: 60, RGB, 145x4751, 261.57KB
-* [___] 0001.tif, TIFF, compression: none, RGB, 145x4751, 261.57KB
-* [___] 0001.tif, TIFF, compression: G4, BW, 145x4751, 261.57KB
-
 
 <p align="center">
   <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%80%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%9A%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BC%8D">བོད་ཡིག</a> |
@@ -51,12 +45,12 @@ thumbnail | **file name** - format, quality/compression, color, dimension, size
 ## Source folder
 The source images should come as they are originally, organized by volume (one per folder) if relevant. Original files should undergo no processing. 
 
-<details><summary> Example </summary><blockquote>
-<details><summary> 📂 Source folder </summary><blockquote>
+
+<details><summary> 📂 source </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
-
+</br>
 <img src="https://user-images.githubusercontent.com/42564256/76047826-ea623e80-5f9e-11ea-8eb7-124d9ba97226.png" height="23" width="85"> 0001.tif - (JPEG), RGB, no compression, 24.4MB
-
+</br>
 <img src="https://user-images.githubusercontent.com/42564256/76047828-eb936b80-5f9e-11ea-9216-a48c00946c01.png" height="23" width="85"> 0002.tif - (JPEG), RGB, no compression, 24.60MB
 
 <img src="https://user-images.githubusercontent.com/42564256/76047833-ecc49880-5f9e-11ea-804b-b26b48b68534.png" height="23" width="85"> 0003.tif - (JPEG), RGB, no compression, 24.55MB
@@ -69,7 +63,9 @@ The source images should come as they are originally, organized by volume (one p
 ## Archive folder 
 
 Archive folder is in root folder named with work number. Archive folder contains volume folders named as 01, 02 etc. The images in the archive folder are larger in size and is for long term archival. Each volume folders contain images with certain file format and size as mentioned in [Standard Archive image](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards#standard-archive-images).
-<details><summary> Example </summary><blockquote>
+
+1. Special artifact
+
 <details><summary> 📂 W2KG209273 </summary><blockquote>
 <details><summary> 📄 W2KG209273.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
 </blockquote></details>
