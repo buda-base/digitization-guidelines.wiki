@@ -148,13 +148,13 @@ The test were done using a Fujitsu fi-7160 scanner, and [XNView MP](https://www.
   </tr>
 <tr>
     <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/038.png" height="170" width="220" ></td>
-    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/050.png" height="170" width="220" ></td>
+    <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/038.png" height="170" width="220" ></td>
     <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/020.png" height="170" width="220" ></td>
     <td><img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Format%20and%20compression/019.png" height="170" width="220" ></td>
   </tr>
 <tr>
     <td>JPEG; GS; 600; 4.14 MB</td>
-    <td>Tiff; GS; 400; 2.15 MB</td>
+    <td>Tiff; GS; 400; 2.15 MB(no photo)</td>
     <td>Tiff; B&W; 600; 71.95 KB</td>
     <td>Tiff; B&W; 400; 44.90 KB</td>
   </tr>
