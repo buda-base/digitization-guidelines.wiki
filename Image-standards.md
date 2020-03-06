@@ -1,14 +1,15 @@
 ## Digitization Standards
 BDRC accepts images meeting the following requirements:
 
-The images of a work are presented in at least three folders: 
-1) the source folder containing the original files, 
-2) the archival images and 
-3) the web images. If other folders are presents, they're also stored in our archives but are not ignored by our processing pipeline.
+The images of a work are presented in 3 folders: 
+
+1. `archive` - the archival images
+1. `image` - the web images. 
+1. `source` - the original files if available
+
+If other folders are presents, they're also stored in our archives but are not ignored by our processing pipeline.
 
 The web images are the images that will appear on the website and should be derivable from the archival images automatically.
-
-
 
 ## Standard Source Folder
 
