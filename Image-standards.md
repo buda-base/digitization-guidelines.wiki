@@ -12,21 +12,19 @@ The web images are the images that will appear on the website and should be deri
 
 ## Standard Source Folder
 
-Features|Standards|
---------|---------|
-File format | TIFF
-Resolution indication | 400dpi
-bit depth | 24bit
-Color space | RGB
-Compression | non
-Pixel dimensions | Consistent width
+* original images
+* no processing
+* organized by volume
 
-<details><summary>རྒྱས་བཤད།</summary><blockquote>
+<details><summary><i>read more </i></summary><blockquote>
+
 The source images should come as they are originally, organized by volume (one per folder) if relevant. Original files should undergo no processing, except in the case of RAW images that should be converted to TIFF with:
 * compression by order of preference: zip, lzw (only for 8-bit cases, please do not use lzw for 16 bit), no compression
 * 16bit /canal
 * sRGB color space, or Adobe RGB or ProRGB for remarkable artefacts
-</blockquote></details>
+
+</details></blockquote>
+
 
 ## **Standard Archive Images**
 
@@ -39,7 +37,7 @@ Color space | RGB
 Compression | Zip
 Pixel dimensions | Consistent width
 
-<details><summary>རྒྱས་བཤད།</summary><blockquote>
+<details><summary><i>read more</i></summary><blockquote>
 We should document the following options:
 
 * definition of remarkable artefact: manuscript or remarkably beautiful edition (xylo or modern)
@@ -84,7 +82,7 @@ Compression | G4
 File size | Less than 100KB
 Pixel dimensions | Consistent width
 [Resizing](https://github.com/buda-base/digitization-guidelines/wiki/Image-resizing-ratio) | According to scan-time Shad
-<details><summary>རྒྱས་བཤད།</summary><blockquote>
+<details><summary>read more</summary><blockquote>
 images should be encoded as:
 
 * grayscale when the original is grayscale (ex: scan of a microfilm that is in grayscale, or scan of a xerox reproduction)
