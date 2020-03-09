@@ -6,7 +6,7 @@
 
 
 1. [Selection SOP](https://github.com/buda-base/digitization-guidelines/wiki/Selection-SOP)
-1. [Image standards](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards)
+1. [Digitization standards](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Standards)
 1. [Assessment](https://github.com/buda-base/digitization-guidelines/wiki/Assessment)
 1. [Biblio Info sheet Install](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1966535/ALA0000.xlsx)
 1. [བཤེར་ཆས་ fujitsu-fi-7160 Settings, Tibetan](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B-Fi-7160)
