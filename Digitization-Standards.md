@@ -335,23 +335,23 @@ The source images should come as they are originally, organized by volume (one p
 
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0001.png" height="23" width="85"> 0001.tif - TIFF, RGB, Zip compression, 3490x828, 4.18MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0002.png" height="23" width="85"> 0002.tif - TIFF, RGB, Zip compression, 6229x1054, 6.75MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0002.png" height="23" width="85"> 0002.tif - TIFF, RGB, Zip compression, 3490x828, 6.75MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0003.png" height="23" width="85"> 0003.tif - TIFF, RGB, Zip compression, 6229x1052, 3.27MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0003.png" height="23" width="85"> 0003.tif - TIFF, RGB, Zip compression, 3490x830, 3.27MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0004.png" height="23" width="85"> 0004.tif - TIFF, RGB, Zip compression, 6229x1052, 5.14MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0004.png" height="23" width="85"> 0004.tif - TIFF, RGB, Zip compression, 3490x830, 5.14MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0005.png" height="23" width="85"> 0005.tif - TIFF, RGB, Zip compression, 6229x1053, 5.11MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0005.png" height="23" width="85"> 0005.tif - TIFF, RGB, Zip compression, 3490x829, 5.11MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0006.png" height="23" width="85"> 0006.tif - TIFF, RGB, Zip compression, 6229x1054, 5.79MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0006.png" height="23" width="85"> 0006.tif - TIFF, RGB, Zip compression, 3490x828, 5.79MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0007.png" height="23" width="85"> 0007.tif - TIFF, RGB, Zip compression, 6229x1060, 7.47MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0007.png" height="23" width="85"> 0007.tif - TIFF, RGB, Zip compression, 3490x830, 7.47MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0008.png" height="23" width="85"> 0008.tif - TIFF, RGB, Zip compression, 6229x1060, 7.70MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0008.png" height="23" width="85"> 0008.tif - TIFF, RGB, Zip compression, 3490x830, 7.70MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0009.png" height="23" width="85"> 0009.tif - TIFF, RGB, Zip compression, 6229x1058, 6.92MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0009.png" height="23" width="85"> 0009.tif - TIFF, RGB, Zip compression, 3490x829, 6.92MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0010.png" height="23" width="85"> 0010.tif - TIFF, RGB, Zip compression, 6229x1060, 7.33MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/Color/W3CN4044/archive/0010.png" height="23" width="85"> 0010.tif - TIFF, RGB, Zip compression, 3490x827, 7.33MB
 
 </blockquote></details></blockquote></details>
 <details><summary> 📂 image </summary><blockquote>
