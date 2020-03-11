@@ -192,7 +192,7 @@ a distinctive attribute or aspect of something.
 
 ### 文件格式 ཡིག་ཆའི་རྣམ་སྒྲིག file format
 
-རྩིས་འཕྲུལ་ནང་[ནང་འཇུག](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%BE%93%E5%85%A5-%E0%BD%93%E0%BD%84%E0%BD%A0%E0%BD%87%E0%BD%B4%E0%BD%82-input)་བྱས་པའི་[ཡིག་ཆའི་རྣམ་སྒྲིག](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F-%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82-file-format)
+རྩིས་འཕྲུལ་ནང་[ནང་འཇུག](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%BE%93%E5%85%A5-%E0%BD%93%E0%BD%84%E0%BD%A0%E0%BD%87%E0%BD%B4%E0%BD%82-input)་བྱས་པའི་ཡིག་ཆའི་རྣམ་སྒྲིག ཡིག་ཆ་སོགས་གང་ཡིན་རུང་རྩིས་འཕྲུལ་ནང་ཨང་བསྒྱུར་བྱེད་སྐབས་རྩིས་འཕྲུལ་གྱིས་ཉར་ཚགས་སམ་བསྡུས་པའི་ཚད་གཞིའི་རྣམ་པ་འམ་རིགས་ཤིག་གི་མིང་ཡིན། ཨང་བསྒྱུར་བྱ་རྒྱུའི་དངོས་རོགས་སོ་སོའི་རྣམ་པ་དང་མཐུན་པའི་རྣམ་སྒྲིག་སྣ་ཚོགས་ཡོད། དཔེར་ན། .text, mp4,WAV ལྟ་བུའོ།།
 
 A standard way that information is encoded for storage in a computer file. The file format is usually given a 3-letter code that follows the filename: ie, example.txt is formatted as a plain text (.txt) file.
 
