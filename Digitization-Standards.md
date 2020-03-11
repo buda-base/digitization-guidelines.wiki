@@ -73,7 +73,7 @@ We should document the following options:
   * 📂 **01** - volume 1 folder, one folder per volume
      * 🖼 **0001.jpg** - JPEG progressive for [color content]()
      * 🖼 **0002.tif** - TIFF G4 for [black and white content]()
-     * 🖼 **0003.tif** - ??? for [grey content]()
+     * 🖼 **0003.tif** - JPEG Grayscale for [grey content]()
      * 🖼 **...**
   * 📂 **02** - volume 2 folder
   * 📂 **03** - ...
