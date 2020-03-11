@@ -54,8 +54,8 @@
  * དཔེ་ཚོགས་རིགས་ཀྱི་པར་སྣོད་བཟོ་སྐབས་གཤམ་བཀོད་ཀྱི་ཆ་རྐྱེན་རྣམས་ཚང་དགོས།
  * AB0012 ([མཁོ་སྒྲུབ་ཨང](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%95%B0%E5%AD%97%E5%8C%96-%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2-digitization)་།) [པར་སྣོད་བཟོ་སྟངས་ལ་གཟིགས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A2-%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%91%E0%BD%84%E0%BD%98%E0%BD%81%E0%BD%BC%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B4%E0%BD%96%E0%BD%A8%E0%BD%84)
    * 01 (གླེགས་བམ་༡)
-     * 0001.j2k
-     * 0002.j2k
+     * 0001.tif
+     * 0002.tif
      * ……
    * 02 (གླེགས་བམ་༢) 
      * ….
@@ -64,8 +64,8 @@
 
  * AB0012 ([མཁོ་སྒྲུབ་ཨང](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E6%95%B0%E5%AD%97%E5%8C%96-%E0%BD%A8%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2-digitization)་།)
     * 01 (གླེགས་བམ་༡)
-      * 0001.j2k
-      * 0002.j2k
+      * 0001.tif
+      * 0002.tif
  
 * [བཤེར་འབེབས་པ](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpe-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%A0%E0%BD%96%E0%BD%BA%E0%BD%96%E0%BD%A6%E0%BD%94-dpe)ས་བཤེར་བྱའི་དངོས་རིགས་ཀྱི་ཞེང་ཁ་དང་མཐོ་ཚད་ཀྱི་ཚད་འཇལ་རྗེས་དེའི་ཚད། དང་པོ། དཔེ་ཆའི་[དན་གྲངས་གོང་མ](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E5%85%83%E6%95%B0%E6%8D%AE-%E0%BD%91%E0%BD%93%E0%BD%82%E0%BE%B2%E0%BD%84%E0%BD%A6%E0%BD%82%E0%BD%BC%E0%BD%84%E0%BD%98-metadata)འི་ནང་འགོད་དགོས། ༢ བཤེར་ཆས་ཀྱི་[སྒྲིག་འགོད](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E8%AE%BE%E7%BD%AE-%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%A0%E0%BD%82%E0%BD%BC%E0%BD%91-setting)་ནང་འགོད་དགོས།
 
