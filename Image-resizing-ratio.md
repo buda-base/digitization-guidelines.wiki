@@ -12,14 +12,12 @@ _Here the height is 100 pixels, which means that the resizing ratio should be 60
 
 See the follwoing chart for the resizing ratio
 
-Scan time Shad height ( pixel)| Precentage%
+། ( pixel)| Resize%
 -----|------
-100 | 40%
-90 | 44%
-80 | 50%
-70 | 57%
-60 | 67%
-50 | 80%
-40 | X
-30 | X
-20 | X
+90-100| 40%
+80-90 | 44%
+70-80 | 50%
+60-70 | 57%
+50-60 | 67%
+40-50 | 80%
+10-40 | X
