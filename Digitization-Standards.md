@@ -1,5 +1,5 @@
 
-BDRC only accepts images meeting the following requirements ([real-life examples](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards/_edit#real-life-examples)):
+BDRC only accepts images meeting the following requirements ([real-life examples](https://github.com/buda-base/digitization-guidelines/wiki/Digitization-Standards#real-life-examples)):
 
 ## Standard Work Folder
 
