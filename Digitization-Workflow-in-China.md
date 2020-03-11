@@ -97,8 +97,8 @@ The same workflow can also be described according to the industry standard digiz
  * folders containing multi-volume works are structured the following way:
  * AB0012 (work accession number)
  * 01 (vol. 1)
- * 0001.j2k
- * 0002.j2k
+ * 0001.tif
+ * 0002.tif
  * ...
  * 02 (vol. 2)
  * ...
