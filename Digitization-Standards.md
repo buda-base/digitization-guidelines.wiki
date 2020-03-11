@@ -327,7 +327,7 @@ The source images should come as they are originally, organized by volume (one p
 </blockquote></details>
 </blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details>
 
-### Modern Pecha format publication, Scan, གླེགས་བམ་རིན་པོ་ཆེ་དགོས་འདོད་ཀུན་འབྱུང་ཞེས་བ་བཞུགས་སོ། (full color)
+### Modern Pecha format publication, Scan, གླེགས་བམ་རིན་པོ་ཆེ་དགོས་འདོད་ཀུན་འབྱུང་ཞེས་བྱ་བ་བཞུགས་སོ། (full color)
 
 <details><summary> 📂 W3CN4044 </summary><blockquote>
 <details><summary> 📂 archive </summary><blockquote>
@@ -413,28 +413,160 @@ The source images should come as they are originally, organized by volume (one p
 <details><summary> 📂 image </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0001.png" height="23" width="85"> 0001.jpg - progressive JPEG, RGB, quality 80, 3490x828, 2.58KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0001.png" height="23" width="85"> 0001.tif - TIFF, BW, G4, 3490x828, 2.58KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0002.png" height="23" width="85"> 0002.jpg - progressive JPEG, RGB, quality 80, 3490x828, 3.71KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0002.png" height="23" width="85"> 0002.tif - TIFF, BW, G4, 3490x828, 3.71KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0003.png" height="23" width="85"> 0003.jpg - progressive JPEG, RGB, quality 80, 3490x830, 31.14KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0003.png" height="23" width="85"> 0003.tif - TIFF, BW, G4, 3490x830, 31.14KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0004.png" height="23" width="85"> 0004.jpg - progressive JPEG, RGB, quality 80, 3490x830, 36.21KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0004.png" height="23" width="85"> 0004.tif - TIFF, BW, G4, 3490x830, 36.21KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0005.png" height="23" width="85"> 0005.jpg - progressive JPEG, RGB, quality 80, 3490x829, 39.54KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0005.png" height="23" width="85"> 0005.tif - TIFF, BW, G4, 3490x829, 39.54KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0006.png" height="23" width="85"> 0006.jpg - progressive JPEG, RGB, quality 80, 3490x828, 37.23KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0006.png" height="23" width="85"> 0006.tif - TIFF, BW, G4, 3490x828, 37.23KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0007.png" height="23" width="85"> 0007.jpg - progressive JPEG, RGB, quality 80, 3490x830, 38.68KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0007.png" height="23" width="85"> 0007.tif - TIFF, BW, G4, 3490x830, 38.68KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0008.png" height="23" width="85"> 0008.jpg - progressive JPEG, RGB, quality 80, 3490x830, 39.05KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0008.png" height="23" width="85"> 0008.tif - TIFF, BW, G4, 3490x830, 39.05KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0009.png" height="23" width="85"> 0009.jpg - progressive JPEG, RGB, quality 80, 3490x829, 40.57KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0009.png" height="23" width="85"> 0009.tif - TIFF, BW, G4, 3490x829, 40.57KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0010.png" height="23" width="85"> 0010.jpg - progressive JPEG, RGB, quality 80, 3490x827, 39.44KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20pecha%20format%20publication/Scan/BW/W3CN4363/images/0010.png" height="23" width="85"> 0010.tif - TIFF, BW, G4, 3490x827, 39.44KB
 
 </blockquote></details></blockquote></details>
 
 <details><summary> 📄 W3CN4363.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
+</blockquote></details>
+</blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details>
+
+### Special modern book format publication, Scan, རྒྱལ་སྲས་ཀྱི་གཏམ་རྒྱུད། (full color)
+
+<details><summary> 📂 W8LS20667</summary><blockquote>
+<details><summary> 📂 archive </summary><blockquote>
+<details><summary> 📂 01 </summary><blockquote>
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/archive/0001.png" height="75" width="50"> 0001.tif - TIFF, RGB, Zip compression, 1087x1550, 2.98MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/archive/0002.png" height="75" width="50"> 0002.tif - TIFF, RGB, Zip compression, 1418x2048, 1.56MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/archive/0003.png" height="75" width="50"> 0003.tif - TIFF, RGB, Zip compression, 1418x2048, 673.42KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/archive/0004.png" height="75" width="50"> 0004.tif - TIFF, RGB, Zip compression, 1418x2048, 1.40MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/archive/0005.png" height="75" width="50"> 0005.tif - TIFF, RGB, Zip compression, 1418x2048, 1.15MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/archive/0006.png" height="75" width="50"> 0006.tif - TIFF, RGB, Zip compression, 1418x2048, 1.83MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/archive/0007.png" height="75" width="50"> 0007.tif - TIFF, RGB, Zip compression, 1418x2048, 2.13MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/archive/0008.png" height="75" width="50"> 0008.tif - TIFF, RGB, Zip compression, 1418x2048, 2.21MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/archive/0009.png" height="75" width="50"> 0009.tif - TIFF, RGB, Zip compression, 1418x2048, 2.69MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/archive/0010.png" height="75" width="50"> 0010.tif - TIFF, RGB, Zip compression, 1418x2048, 1.84MB
+
+</blockquote></details></blockquote></details>
+<details><summary> 📂 image </summary><blockquote>
+<details><summary> 📂 01 </summary><blockquote>
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/images/0001.png" height="75" width="50"> 0001.jpg - progressive JPEG, RGB, quality 80, 1087x1550, 211.70KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/images/0002.png" height="75" width="50"> 0002.jpg - progressive JPEG, RGB, quality 80, 1418x2048, 103.24KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/images/0003.png" height="75" width="50"> 0003.jpg - progressive JPEG, RGB, quality 80, 1418x2048, 67.72KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/images/0004.png" height="75" width="50"> 0004.jpg - progressive JPEG, RGB, quality 80, 1418x2048, 135.35KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/images/0005.png" height="75" width="50"> 0005.jpg - progressive JPEG, RGB, quality 80, 1418x2048, 103.05KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/images/0006.png" height="75" width="50"> 0006.jpg - progressive JPEG, RGB, quality 80, 1418x2048, 157.24KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/images/0007.png" height="75" width="50"> 0007.jpg - progressive JPEG, RGB, quality 80, 1418x2048, 185.05KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/images/0008.png" height="75" width="50"> 0008.jpg - progressive JPEG, RGB, quality 80, 1418x2048, 177.31KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/images/0009.png" height="75" width="50"> 0009.jpg - progressive JPEG, RGB, quality 80, 1418x2048, 182.36KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20book%20format%20modern%20publication/scan/W8LS20667/images/0010.png" height="75" width="50"> 0010.jpg - progressive JPEG, RGB, quality 80, 1418x2048, 151.80KB
+
+</blockquote></details></blockquote></details>
+
+<details><summary> 📄 W3CN4044.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
+</blockquote></details>
+</blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details>
+
+### Modern book format publication, Scan, བཀའ་འགྱུར། འདུལ་བ། (color and BW)
+
+<details><summary> 📂 W1PD96682</summary><blockquote>
+<details><summary> 📂 archive </summary><blockquote>
+<details><summary> 📂 01 </summary><blockquote>
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0001.png" height="75" width="50"> 0001.tif - TIFF, RGB, Zip compression, 3940x4106, 34.09MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0002.png" height="75" width="50"> 0002.tif - TIFF, RGB, Zip compression, 2818x4130, 19.58MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0003.png" height="75" width="50"> 0003.tif - TIFF, RGB, Zip compression, 2751x4042, 17.27MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0004.png" height="75" width="50"> 0004.tif - TIFF, RGB, Zip compression, 2837x4066, 16.81MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0005.png" height="75" width="50"> 0005.tif - TIFF, RGB, Zip compression, 2670x4041, 22.02MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0006.png" height="75" width="50"> 0006.tif - TIFF, RGB, Zip compression, 2669x4041, 13.79MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0007.png" height="75" width="50"> 0007.tif - TIFF, RGB, Zip compression, 2718x3994, 13.19MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0008.png" height="75" width="50"> 0008.tif - TIFF, RGB, Zip compression, 2670x3994, 15.01MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0009.png" height="75" width="50"> 0009.tif - TIFF, RGB, Zip compression, 2611x3994, 21.05MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0010.png" height="75" width="50"> 0010.tif - TIFF, RGB, Zip compression, 2631x3994, 20.35MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0011.png" height="75" width="50"> 0011.tif - TIFF, RGB, Zip compression, 2651x3994, 12.59MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0012.png" height="75" width="50"> 0012.tif - TIFF, RGB, Zip compression, 2660x3994, 9.27MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0013.png" height="75" width="50"> 0013.tif - TIFF, RGB, Zip compression, 2650x3994, 13.64MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0014.png" height="75" width="50"> 0014.tif - TIFF, RGB, Zip compression, 2705x3958, 13.27MB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/archive/0015.png" height="75" width="50"> 0015.tif - TIFF, RGB, Zip compression, 2650x3958, 15.02MB
+
+</blockquote></details></blockquote></details>
+<details><summary> 📂 image </summary><blockquote>
+<details><summary> 📂 01 </summary><blockquote>
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0001.png" height="75" width="50"> 0001.jpg - progressive JPEG, RGB, quality 80, 1379x1437, 311.13KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0002.png" height="75" width="50"> 0002.jpg - progressive JPEG, RGB, quality 80, 1409x2065, 250.31KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0003.png" height="75" width="50"> 0003.jpg - progressive JPEG, RGB, quality 80, 1376x2021, 240.34KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0004.png" height="75" width="50"> 0004.jpg - progressive JPEG, RGB, quality 80, 1419x2033, 161.49KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0005.png" height="75" width="50"> 0005.jpg - progressive JPEG, RGB, quality 80, 1335x2021, 288.76KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0006.png" height="75" width="50"> 0006.tif - TIFF, BW, G4, 1335x2021, 19.90KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0007.png" height="75" width="50"> 0007.tif - TIFF, BW, G4, 1359x1997 33.99KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0008.png" height="75" width="50"> 0008.jtif - TIFF, BW, G4, 1335x1997, 30.62KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0009.png" height="75" width="50"> 0009.jpg - progressive JPEG, RGB, quality 80, 1306x1997, 245.03KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0010.png" height="75" width="50"> 0010.jpg - progressive JPEG, RGB, quality 80, 1316x1997, 237.18KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0011.png" height="75" width="50"> 0011.tif - TIFF, BW, G4, 2651x3994, 82.94KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0012.png" height="75" width="50"> 0012.tif - TIFF, BW, G4, 2660x3994, 2.55KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0013.png" height="75" width="50"> 0013.tif - TIFF, BW, G4, 2650x3994, 56.33KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0014.png" height="75" width="50"> 0014.tif - TIFF, BW, G4, 2705x3958, 96.93KB
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20mordern%20book%20format%20publication/W1PD96682/images/0015.png" height="75" width="50"> 0015.tif - TIFF, BW, G4, 2650x3958, 99.52KB
+
+</blockquote></details></blockquote></details>
+
+<details><summary> 📄 W3CN4044.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
 </blockquote></details>
 </blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details>
