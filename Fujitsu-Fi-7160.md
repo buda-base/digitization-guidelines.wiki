@@ -96,7 +96,7 @@ The first option points to the output folder; select the folder you created in t
 <img src="https://user-images.githubusercontent.com/42564256/75207096-c50d4d80-57b2-11ea-9a81-5af6fa617aaa.png" height="500" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
-The third option sets the image quality. To meet BDRC standards, this setting **must** be JPEG 2000 (.j2k). 
+The third option sets the image quality. To meet BDRC standards, this setting **must** be TIFF, no compression. 
 
 <img src="https://user-images.githubusercontent.com/42564256/75207096-c50d4d80-57b2-11ea-9a81-5af6fa617aaa.png" height="650" width="550" >
 

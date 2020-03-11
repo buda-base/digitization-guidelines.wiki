@@ -43,10 +43,10 @@ We recommend, at a minimum, 10 images or 10% of each batch of digital images, wh
 * Files open and display properly
 * Files are not combined in a PDF or a multiple pages TIF
 * Proper format
-    * archival images - JPEG 2000 (.j2k) 
+    * archival images - TIFF, Zip compression
     * web images - TIFF for text (.tif), JPEG for color images (.jpg)
 * Compression
-    * Wavelets for JPEG 2000
+    * Zip for TIFF(archive)
     * G4 for TIF
 * Color mode
     * archival images - RGB
