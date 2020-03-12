@@ -197,67 +197,67 @@ The source images should come as they are originally, organized by volume (one p
 <details><summary> 📂 archive </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0001.png" height="23" width="85"> I0001.tif - TIFF, RGB, Zip compression, 2121x484, 1.66MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0001.png" height="23" width="85"> I0001.tif - TIFF, RGB, Zip compression, 5621x1320, 11.27MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0002.png" height="23" width="85"> I0002.tif - TIFF, RGB, Zip compression, 2121x484, 2.08MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0002.png" height="23" width="85"> I0002.tif - TIFF, RGB, Zip compression, 5621x1320, 8.66MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0003.png" height="23" width="85"> I0003.tif - TIFF, RGB, Zip compression, 2166x518, 2.53MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0003.png" height="23" width="85"> I0003.tif - TIFF, RGB, Zip compression, 5621x1260, 8.90MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0004.png" height="23" width="85"> I0004.tif - TIFF, RGB, Zip compression, 2166x518, 2.53MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0004.png" height="23" width="85"> I0004.tif - TIFF, RGB, Zip compression, 5621x1320, 8.30MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0005.png" height="23" width="85"> I0005.tif - TIFF, RGB, Zip compression, 2202x533, 2.59MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0005.png" height="23" width="85"> I0005.tif - TIFF, RGB, Zip compression, 5621x1260, 8.27MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0006.png" height="23" width="85"> I0006.tif - TIFF, RGB, Zip compression, 2202x533, 2.57MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0006.png" height="23" width="85"> I0006.tif - TIFF, RGB, Zip compression, 5621x1320, 8.35MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0007.png" height="23" width="85"> I0007.tif - TIFF, RGB, Zip compression, 2098x495, 2.28MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0007.png" height="23" width="85"> I0007.tif - TIFF, RGB, Zip compression, 5621x1260, 7.87MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0008.png" height="23" width="85"> I0008.tif - TIFF, RGB, Zip compression, 2055x495, 2.29MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0008.png" height="23" width="85"> I0008.tif - TIFF, RGB, Zip compression, 5621x1320, 8.38MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0009.png" height="23" width="85"> I0009.tif - TIFF, RGB, Zip compression, 2155x522, 2.47MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0009.png" height="23" width="85"> I0009.tif - TIFF, RGB, Zip compression, 5621x1260, 8.66MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0010.png" height="23" width="85"> I0010.tif - TIFF, RGB, Zip compression, 2088x497, 2.22MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0010.png" height="23" width="85"> I0010.tif - TIFF, RGB, Zip compression, 5621x1320, 8.47MB
 
 </blockquote></details></blockquote></details>
 <details><summary> 📂 image </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0001.png" height="23" width="85"> I0001.jpg - progressive JPEG, RGB, quality 60, 2121x484, 66.94KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0001.png" height="23" width="85"> I0001.jpg - progressive JPEG, RGB, quality 80, 2473x581, 201.03KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0002.png" height="23" width="85"> I0002.jpg - progressive JPEG, RGB, quality 60, 2121x484, 103.33KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0002.png" height="23" width="85"> I0002.jpg - progressive JPEG, RGB, quality 60, 2473x581, 150.78KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0003.png" height="23" width="85"> I0003.jpg - progressive JPEG, RGB, quality 60, 2166x518, 107.68KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0003.png" height="23" width="85"> I0003.jpg - progressive JPEG, RGB, quality 80, 2473x554, 166.56KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0004.png" height="23" width="85"> I0004.jpg - progressive JPEG, RGB, quality 60, 2166x518, 121.32KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0004.png" height="23" width="85"> I0004.jpg - progressive JPEG, RGB, quality 80, 2473x551, 151.25KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0005.png" height="23" width="85"> I0005.jpg - progressive JPEG, RGB, quality 60, 2202x533, 118.49KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0005.png" height="23" width="85"> I0005.jpg - progressive JPEG, RGB, quality 60, 2473x554, 155.77KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0006.png" height="23" width="85"> I0006.jpg - progressive JPEG, RGB, quality 60, 2202x533, 124.89KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0006.png" height="23" width="85"> I0006.jpg - progressive JPEG, RGB, quality 80, 2202x551, 162.68KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0007.png" height="23" width="85"> I0007.jpg - progressive JPEG, RGB, quality 60, 2098x495, 111.26KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0007.png" height="23" width="85"> I0007.jpg - progressive JPEG, RGB, quality 80, 2473x554, 149.24KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0008.png" height="23" width="85"> I0008.jpg - progressive JPEG, RGB, quality 60, 2055x495, 112.71KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0008.png" height="23" width="85"> I0008.jpg - progressive JPEG, RGB, quality 80, 2473x581, 157.59KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0009.png" height="23" width="85"> I0009.jpg - progressive JPEG, RGB, quality 60, 2155x522, 120.97KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0009.png" height="23" width="85"> I0009.jpg - progressive JPEG, RGB, quality 80, 2473x554, 166.33KB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0010.png" height="23" width="85"> I0010.jpg - progressive JPEG, RGB, quality 60, 2088x497, 115.89KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/images/i0010.png" height="23" width="85"> I0010.jpg - progressive JPEG, RGB, quality 80, 2473x581, 158.86KB
 
 </blockquote></details></blockquote></details>
 <details><summary> 📂 source </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 </br>
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0001.png" height="50" width="85"> I0001.jpg - JPEG, RGB, quality 60, 2121x484, 69.08KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0001.png" height="50" width="85"> I0001.CR3 - JPEG, RGB, 48 bit, 6024x4020, 29.05MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0002.png" height="50" width="85"> I0002.jpg - JPEG, RGB, quality 60, 2121x484, 105.70KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0002.png" height="50" width="85"> I0002.CR3 - JPEG, RGB, 48 bit, 6024x4020, 26.72MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0003.png" height="50" width="85"> I0003.jpg - JPEG, RGB, quality 60, 2166x518, 109.60KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0003.png" height="50" width="85"> I0003.CR3 - JPEG, RGB, 48 bit, 6024x4020, 26.63MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0004.png" height="50" width="85"> I0004.jpg - JPEG, RGB, quality 60, 2166x518, 123.40KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0004.png" height="50" width="85"> I0004.CR3 - JPEG, RGB, 48 bit, 6024x4020, 26.12MD
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0005.png" height="50" width="85"> I0005.jpg - JPEG, RGB, quality 60, 2202x533, 120.54KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0005.png" height="50" width="85"> I0005.CR3 - JPEG, RGB, 48 bit, 6024x4020, 26.70MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0006.png" height="50" width="85"> I0006.jpg - JPEG, RGB, quality 60, 2202x533, 126.24KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0006.png" height="50" width="85"> I0006.CR3 - JPEG, RGB, 48 bit, 6024x4020, 26.78MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0007.png" height="50" width="85"> I0007.jpg - JPEG, RGB, quality 60, 2098x495, 113.21KB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0007.png" height="50" width="85"> I0007.CR3 - JPEG, RGB, 48 bit, 6024x4020, 26.16MB
 
 
 </blockquote></details></blockquote></details>
