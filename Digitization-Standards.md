@@ -197,25 +197,25 @@ The source images should come as they are originally, organized by volume (one p
 <details><summary> 📂 archive </summary><blockquote>
 <details><summary> 📂 01 </summary><blockquote>
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0001.png" height="23" width="85"> I0001.tif - TIFF, RGB, Zip compression, 5621x1320, 11.27MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0001.png" height="23" width="85"> I0001.tif - TIFF, RGB, LZW compression, 5621x1320, 15.25MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0002.png" height="23" width="85"> I0002.tif - TIFF, RGB, Zip compression, 5621x1320, 8.66MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0002.png" height="23" width="85"> I0002.tif - TIFF, RGB, LZW compression, 5621x1320, 12.48MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0003.png" height="23" width="85"> I0003.tif - TIFF, RGB, Zip compression, 5621x1260, 8.90MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0003.png" height="23" width="85"> I0003.tif - TIFF, RGB, LZW compression, 5621x1260, 12.46MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0004.png" height="23" width="85"> I0004.tif - TIFF, RGB, Zip compression, 5621x1320, 8.30MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0004.png" height="23" width="85"> I0004.tif - TIFF, RGB, LZW compression, 5621x1320, 11.90MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0005.png" height="23" width="85"> I0005.tif - TIFF, RGB, Zip compression, 5621x1260, 8.27MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0005.png" height="23" width="85"> I0005.tif - TIFF, RGB, LZW compression, 5621x1260, 11.65MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0006.png" height="23" width="85"> I0006.tif - TIFF, RGB, Zip compression, 5621x1320, 8.35MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0006.png" height="23" width="85"> I0006.tif - TIFF, RGB, LZW compression, 5621x1320, 11.86MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0007.png" height="23" width="85"> I0007.tif - TIFF, RGB, Zip compression, 5621x1260, 7.87MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0007.png" height="23" width="85"> I0007.tif - TIFF, RGB, LZW compression, 5621x1260, 11.22MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0008.png" height="23" width="85"> I0008.tif - TIFF, RGB, Zip compression, 5621x1320, 8.38MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0008.png" height="23" width="85"> I0008.tif - TIFF, RGB, LZW compression, 5621x1320, 11.97MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0009.png" height="23" width="85"> I0009.tif - TIFF, RGB, Zip compression, 5621x1260, 8.66MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0009.png" height="23" width="85"> I0009.tif - TIFF, RGB, LZW compression, 5621x1260, 12.17MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0010.png" height="23" width="85"> I0010.tif - TIFF, RGB, Zip compression, 5621x1320, 8.47MB
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/archive/i0010.png" height="23" width="85"> I0010.tif - TIFF, RGB, LZW compression, 5621x1320, 12.12MB
 
 </blockquote></details></blockquote></details>
 <details><summary> 📂 image </summary><blockquote>
