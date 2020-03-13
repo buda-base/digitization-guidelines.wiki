@@ -486,7 +486,7 @@ The source images should come as they are originally, organized by volume (one p
 
 </blockquote></details></blockquote></details>
 
-<details><summary> 📄 W3CN4044.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
+<details><summary> 📄 W8LS20667.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
 </blockquote></details>
 </blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details>
 
@@ -562,6 +562,7 @@ The source images should come as they are originally, organized by volume (one p
 
 </blockquote></details></blockquote></details>
 
-<details><summary> 📄 W3CN4044.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
+<details><summary> 📄  W1PD96682.xlsx - “Bibliographic Info Sheet” in Excel format </summary><blockquote>
 </blockquote></details>
 </blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details></blockquote></details>
+
