@@ -251,7 +251,7 @@ The source images should come as they are originally, organized by volume (one p
 
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0003.png" height="50" width="85"> I0003.CR3 - JPEG, RGB, 48 bit, 6024x4020, 26.63MB
 
-<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0004.png" height="50" width="85"> I0004.CR3 - JPEG, RGB, 48 bit, 6024x4020, 26.12MD
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0004.png" height="50" width="85"> I0004.CR3 - JPEG, RGB, 48 bit, 6024x4020, 26.12MB
 
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/a%20special%20manuscript%20images/camera/W3CN8197/source/i0005.png" height="50" width="85"> I0005.CR3 - JPEG, RGB, 48 bit, 6024x4020, 26.70MB
 
