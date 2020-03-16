@@ -141,50 +141,6 @@ Then, click on the button Scanner Setting in the lower left-hand corner. This wi
 
 </blockquote></details>
 
-### 4. **TWAIN Driver Settings:** 
-
-1. () Basic Settings
-
-    1. Image Mode = **Color**
-
-    2. Paper Source = **Feeder (Both Sides) **
-
-    3. Resolution = **400 [dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi)** 
-
-    4. Paper Size = **Physical Measurement** 
-
-    5. *Default (off) *
-
-    6. *Default (off) *
-
-2. Image = **Default Settings ** 
-
-3. Page 
-
-    7. *Default (?)*
-
-    8. *Default (?) *
-
-    9. Rotation = **90 for ****_pechas_****, 180 for books** 
-
-    10. Edge Detection??? = **Disabled **(??)
-
-4. Paper Feeding = *default*
-
-5. Batch 
-
-    11.  = **Disabled **(??)
-
-6. Endorser 
-
-    12.  = **Disabled **(??)
-
-7. Output
-
-    13. **JPG Compression = 6**
-
-8. About 
-
 ### 4. TWAIN Driver Settings
 
 #### a) Image Mode
