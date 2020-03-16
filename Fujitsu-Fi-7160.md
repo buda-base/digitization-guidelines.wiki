@@ -18,7 +18,10 @@ Content |
 [TWAIN](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/PSIPTWAIN-1_42_0c.exe)
 [ScandALLPRO](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/SAPV213.exe)
 
-<details><summary>རྒྱས་བཤད།</summary><blockquote>There are many kinds of scanners; You can read more about scanners 
+<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_0000.png" height="300" width="350" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
+There are many kinds of scanners; You can read more about scanners 
 
 [here](http://www.fujitsu.com/cn/services/)
 
@@ -49,8 +52,6 @@ If you’re about to scan, you’ll first want to make folders to hold the new f
 First, navigate to the folder where you’d like to put your new folders. (In this example, we’re putting our new folders directly on the desktop). Right-click and select "New Folder" (F). A new folder will appear, with its new name highlighted, ready to be changed. Name the folder with accession number. 
 
 <img src="https://user-images.githubusercontent.com/42564256/76717072-79c0dc00-676d-11ea-9e30-849e4c6478be.png" height="500" width="450" >
-
-
 
 <img src="https://user-images.githubusercontent.com/42564256/76717074-7b8a9f80-676d-11ea-877d-b9450ffe0641.png" height="500" width="450" >
 
@@ -106,7 +107,7 @@ The first option points to the output folder; select the folder you created in t
 
 #### b) Image quality setting
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 打开ScandAll-Pro 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" > 文件格式 🡲 Tagged Image File Format(.tif) 🡲 颜色格式 🡲 24位彩色 🡲 压缩（0）🡲 No compression 🡲 确定 🡲 设置扫描 🡲 纸张来源 🡲 进纸器（双面） 🡲 <img Yasusrc="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >  🡲 基本设置 🡲 图像模式 🡲 彩色 🡲 确定
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 打开ScandAll-Pro 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" > 文件格式 🡲 Tagged Image File Format(.tif) 🡲 颜色格式 🡲 24位彩色 🡲 压缩（0）🡲 No compression 🡲 确定 🡲 设置扫描 🡲 纸张来源 🡲 进纸器（双面） 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >  🡲 基本设置 🡲 图像模式 🡲 彩色 🡲 确定
 
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 文件格式 🡲 Tagged Image File Format(.tif)འདེམས། 🡲 颜色格式 🡲 24位彩色འདེམས། 🡲 压缩（0）🡲 No compressionའདེམས། 🡲 确定ནོན། 🡲 设置扫描སྟེང་ནོན། 🡲 纸张来源 🡲 进纸器（双面）འདེམས། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 基本设置སྟེང་ནོན། 🡲 图像模式སྟེང་ནོན། 🡲 彩色འདེམས།
@@ -114,8 +115,8 @@ The first option points to the output folder; select the folder you created in t
 <img src="https://user-images.githubusercontent.com/42564256/76718817-df639700-6772-11ea-9e10-55467d39dc86.png" height="500" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
-The third option sets the image quality. To meet BDRC standards, set the file format as Tagged Image File Format(.tif). 
 
+The third option sets the image quality. To meet BDRC standards, set the file format as Tagged Image File Format(.tif). 
 
 <img src="https://user-images.githubusercontent.com/42564256/76718808-dbd01000-6772-11ea-9a68-3a16e411ed4f.png" height="650" width="550" >
 
@@ -135,7 +136,7 @@ Then, click on the button Scanner Setting in the lower left-hand corner. This wi
 
 ![image alt text](https://user-images.githubusercontent.com/42564256/75134656-e53cfe00-5719-11ea-974d-9a94f999f76c.PNG)
 
- From the drop-down menu, select (Switch to Normal dialog) (outlined here in red). In the upper, right-hand corner, you’ll see a double-arrow icon (outlined here in red). Click on it. This will reveal detailed menu options for the TWAIN Driver Settings.
+From the drop-down menu, select (Switch to Normal dialog) (outlined here in red). In the upper, right-hand corner, you’ll see a double-arrow icon (outlined here in red). Click on it. This will reveal detailed menu options for the TWAIN Driver Settings.
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_31.png)
 
