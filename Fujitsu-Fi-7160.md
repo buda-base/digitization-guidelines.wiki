@@ -14,7 +14,9 @@ Content |
 [4. TWAIN Driver Settings](https://github.com/buda-base/digitization-guidelines/wiki/Fujitsu-Fi-7160#4-twain-driver-settings) |
 
 ### 1. **Downloading Scanning Software**
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) fujitsu 7160 ཕབ་ལེན། [TWAIN,ISIS,ScandALL PRO](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/releases/tag/fi-7160)
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) fujitsu 7160 ཕབ་ལེན། [ISIS](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/PSIPISIS-LX5-1_42_0c.exe)
+[TWAIN](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/PSIPTWAIN-1_42_0c.exe)
+[ScandALLPRO](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/SAPV213.exe)
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>There are many kinds of scanners; You can read more about scanners 
 
@@ -26,24 +28,17 @@ In this guide, we’ll talk about two kinds of scanners from Fujitsu (fi-71600 t
 
 Digitizing with either of these scanners requires installing some specialized software on your computer
 
-There are two possibilities for installing this software: you can directly the softwares from the link bellow. Here you have to install three different drivers as the picture bellow.
-
-![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/xn/image_aa.PNG) 
-
 Download the application here
 
-[ISIS](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/PSIPISIS-LX5-1_42_0c.exe)
-
-[TWAIN](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/PSIPTWAIN-1_42_0c.exe)
-
-[candALL PRO](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/SAPV213.exe)
-
-![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_22.png)</blockquote></details>
+* [ISIS](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/PSIPISIS-LX5-1_42_0c.exe)
+* [TWAIN](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/PSIPTWAIN-1_42_0c.exe)
+* [candALL PRO](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/SAPV213.exe)
+</blockquote></details>
 
 ### 2. **Creating New Folders**
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 新建(W) 🡲 文件夹(F) 🡲 文件夹名 
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 新建(W) 🡲 文件夹(F) 🡲 文件夹名(Accesion Number) 🡲 打开文件夹  🡲་新建(W)  🡲་文件夹  🡲་文件夹名 Source  🡲 加 Bibilographic info sheet  🡲 打开source文件夹  🡲 新建(W)  🡲文件夹(F) 🡲 文件夹名 （01）
 
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) གློག་ཀླད་ཀྱི་འཆར་ངོས། ཙི་ཙི་གཡས་ནོན། 新建(W)སྟེང་ནོན། 🡲 文件夹(F)སྟེང་ནོན། 🡲 ཡིག་སྣོད་ཀྱི་མིང་བྲིས། 
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) གློག་ཀླད་ཀྱི་འཆར་ངོས། ཙི་ཙི་གཡས་ནོན། 新建(W)སྟེང་ནོན། 🡲 文件夹(F)སྟེང་ནོན། 🡲 ཡིག་སྣོད་ཀྱི་མིང་བྲིས།(མཁོ་སྒྲུབ་ཨང་།) བཟོས་མ་ཐག་པའི་ཡིག་སྣོད་དེའི་ཁ་ཕྱེ།  🡲 ཡང་བསྐྱར་新建(W)སྟེང་ནོན། 🡲 文件夹(F)སྟེང་ནོན། 🡲 ཡིག་སྣོད་ཀྱི་མིང་ལ་Sourceབྲིས།  🡲 དཔེ་བསྐྲུན་གནས་ཚུལ། ནང་དུ་བླུགས།  🡲 ཡང་བསྐྱར་新建(W)སྟེང་ནོན། 🡲 文件夹(F)སྟེང་ནོན། 🡲 ཡིག་སྣོད་ཀྱི་མིང་ལ་01བྲིས།
 
 <img src="https://user-images.githubusercontent.com/42564256/76717072-79c0dc00-676d-11ea-9e30-849e4c6478be.png" height="500" width="450" >
 
@@ -111,10 +106,10 @@ The first option points to the output folder; select the folder you created in t
 
 #### b) Image quality setting
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 打开ScandAll-Pro 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" > 文件格式 🡲 Tagged Image File Format(.tif) 🡲 确定 🡲 设置扫描 🡲 纸张来源 🡲 进纸器（双面） 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >  🡲 基本设置 🡲 图像模式 🡲 彩色 🡲 确定
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 打开ScandAll-Pro 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" > 文件格式 🡲 Tagged Image File Format(.tif) 🡲 颜色格式 🡲 24位彩色 🡲 压缩（0）🡲 No compression 🡲 确定 🡲 设置扫描 🡲 纸张来源 🡲 进纸器（双面） 🡲 <img Yasusrc="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >  🡲 基本设置 🡲 图像模式 🡲 彩色 🡲 确定
 
 
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 文件格式 🡲 Tagged Image File Format(.tif)འདེམས། 🡲 确定ནོན། 🡲 设置扫描སྟེང་ནོན། 🡲 纸张来源 🡲 进纸器（双面）འདེམས། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 基本设置སྟེང་ནོན། 🡲 图像模式སྟེང་ནོན། 🡲 彩色འདེམས།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 文件格式 🡲 Tagged Image File Format(.tif)འདེམས། 🡲 颜色格式 🡲 24位彩色འདེམས། 🡲 压缩（0）🡲 No compressionའདེམས། 🡲 确定ནོན། 🡲 设置扫描སྟེང་ནོན། 🡲 纸张来源 🡲 进纸器（双面）འདེམས། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 基本设置སྟེང་ནོན། 🡲 图像模式སྟེང་ནོན། 🡲 彩色འདེམས།
 
 <img src="https://user-images.githubusercontent.com/42564256/76718817-df639700-6772-11ea-9e10-55467d39dc86.png" height="500" width="450" >
 
