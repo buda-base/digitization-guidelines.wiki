@@ -30,7 +30,13 @@ There are two possibilities for installing this software: you can directly the s
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/xn/image_aa.PNG) 
 
-[TWAIN,ISIS,ScandALL PRO](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/releases/tag/fi-7160)
+Download the application here
+
+[ISIS](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/PSIPISIS-LX5-1_42_0c.exe)
+
+[TWAIN](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/PSIPTWAIN-1_42_0c.exe)
+
+[candALL PRO](https://github.com/buda-base/digitization-guidelines/releases/download/fi-7160/SAPV213.exe)
 
 ![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_22.png)</blockquote></details>
 
