@@ -80,7 +80,7 @@ Create a new folder for each work that you are planning on scanning. Name them a
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 浏览སྟེང་ནོན། 🡲 ཡིག་སྣོད་འདེམས། 🡲 确定སྟེང་ནོན། 🡲 文件名 🡲 0001བྲིས། 🡲 命名规则སྟེང་ནོན། 🡲 可用设置 🡲 日期和时间སྟེང་ནོན། 🡲 已应用设置 🡲 页面计数器 🡲 确定ནོན། 
 
-<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_26.png" height="500" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/76719842-f9eb3f80-6775-11ea-97c2-1bd38e5ef1e4.png" height="500" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -92,7 +92,7 @@ Make sure your scanner is plugged in and turned on. Now you’re ready to begin 
 
 The first option points to the output folder; select the folder you created in the previous step by clicking the top right button (red box "1"). Navigate to the folder you created for the work you’re scanning (red box “2”). Then, hit “okay” (red box “3”).
 
-![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_26.png)
+<img src="https://user-images.githubusercontent.com/42564256/76719842-f9eb3f80-6775-11ea-97c2-1bd38e5ef1e4.png" height="650" width="545" >
 
  The second option sets the starting page number of the work you’ll be scanning (here, we’ve set it to 0001). By clicking on the button (red box "2"), you’ll be able to set the progression of image numbering (see example screenshots). In the screenshot above, our red arrows point out where you can set the naming convention of scanned images, which can be given page numbers and/or dates. For BDRC use, we’ll only need page numbers. Set (H) to 1 (red “1”), (P) to 1 (red “2”), and select (Y) of the two options (red “3”). Then, hit “Okay.” 
 
