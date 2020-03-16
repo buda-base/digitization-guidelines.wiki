@@ -39,19 +39,36 @@ There are two possibilities for installing this software: you can directly the s
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) གློག་ཀླད་ཀྱི་འཆར་ངོས། ཙི་ཙི་གཡས་ནོན། 新建(W)སྟེང་ནོན། 🡲 文件夹(F)སྟེང་ནོན། 🡲 ཡིག་སྣོད་ཀྱི་མིང་བྲིས། 
 
-<img src="https://user-images.githubusercontent.com/42564256/75000634-e233da80-5499-11ea-9a5b-098c34437f45.PNG" height="400" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/76717072-79c0dc00-676d-11ea-9e30-849e4c6478be.png" height="500" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
 If you’re about to scan, you’ll first want to make folders to hold the new files. The process is as follows (in the example screenshots):  
 
-![image alt text](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/image_23.png)
+First, navigate to the folder where you’d like to put your new folders. (In this example, we’re putting our new folders directly on the desktop). Right-click and select "New Folder" (F). A new folder will appear, with its new name highlighted, ready to be changed. Name the folder with accession number. 
 
-First, navigate to the folder where you’d like to put your new folders. (In this example, we’re putting our new folders directly on the desktop). Right-click and select "New Folder" (F). A new folder will appear, with its new name highlighted, ready to be changed. Name the folder.  
+<img src="https://user-images.githubusercontent.com/42564256/76717072-79c0dc00-676d-11ea-9e30-849e4c6478be.png" height="500" width="450" >
 
-<img src="https://user-images.githubusercontent.com/42564256/75134647-e1a97700-5719-11ea-9477-b6e434e31c0d.PNG" height="400" width="450" >
 
-Here, we’ve followed the process twice, creating two new folders on our desktop. We’ve named them "Pecha color" and “Pecha BW.” Create a new folder for each work that you are planning on scanning. Name them according to BDRC convention.  
+
+<img src="https://user-images.githubusercontent.com/42564256/76717074-7b8a9f80-676d-11ea-877d-b9450ffe0641.png" height="500" width="450" >
+
+
+Inside the foler create new folder and name it as source. 
+
+<img src="https://user-images.githubusercontent.com/42564256/76717077-7d546300-676d-11ea-8ea2-175ab5b29f84.png" height="500" width="450" >
+
+<img src="https://user-images.githubusercontent.com/42564256/76718197-eb4e5980-6770-11ea-9d9e-01fe2ac10254.png" height="500" width="450" >
+
+Put Bibilographic info sheet along with source folder
+
+<img src="https://user-images.githubusercontent.com/42564256/76717086-81808080-676d-11ea-9a34-8d99f97ec4bc.png" height="500" width="450" >
+
+Inside the source folder create another folder and named it 01, 02 etc according to the number of volumes
+
+<img src="https://user-images.githubusercontent.com/42564256/76717090-82b1ad80-676d-11ea-84f9-55d72eca8959.png" height="500" width="450" >
+
+Create a new folder for each work that you are planning on scanning. Name them according to BDRC convention.  
 
 </blockquote></details>
 
@@ -93,12 +110,25 @@ The first option points to the output folder; select the folder you created in t
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 文件格式 🡲 Tagged Image File Format(.tif)འདེམས། 🡲 确定ནོན། 🡲 设置扫描སྟེང་ནོན། 🡲 纸张来源 🡲 进纸器（双面）འདེམས། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003276-393dad80-54a2-11ea-9f39-012771d35e91.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 基本设置སྟེང་ནོན། 🡲 图像模式སྟེང་ནོན། 🡲 彩色འདེམས།
 
-<img src="https://user-images.githubusercontent.com/42564256/75207096-c50d4d80-57b2-11ea-9a81-5af6fa617aaa.png" height="500" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/76718817-df639700-6772-11ea-9e10-55467d39dc86.png" height="500" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
-The third option sets the image quality. To meet BDRC standards, this setting **must** be TIFF, no compression. 
+The third option sets the image quality. To meet BDRC standards, set the file format as Tagged Image File Format(.tif). 
 
-<img src="https://user-images.githubusercontent.com/42564256/75207096-c50d4d80-57b2-11ea-9a81-5af6fa617aaa.png" height="650" width="550" >
+
+<img src="https://user-images.githubusercontent.com/42564256/76718808-dbd01000-6772-11ea-9a68-3a16e411ed4f.png" height="650" width="550" >
+
+Set the color format to "24 bit"
+
+<img src="https://user-images.githubusercontent.com/42564256/76718810-dc68a680-6772-11ea-8912-228e45dfb0a0.png" height="650" width="550" >
+
+Set the compression to "no compression"
+
+<img src="https://user-images.githubusercontent.com/42564256/76718815-de326a00-6772-11ea-9881-73d24bfab41d.png" height="650" width="550" >
+
+Once the file format, color format and compression set as shown in the following picture, Then click "OK".
+
+<img src="https://user-images.githubusercontent.com/42564256/76718817-df639700-6772-11ea-9e10-55467d39dc86.png" height="650" width="550" >
 
 Then, click on the button Scanner Setting in the lower left-hand corner. This will open the TWAIN Driver settings menu. 
 
