@@ -57,7 +57,7 @@
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) XNView མཉེན་ཆས་ཁ་ཕྱེ། 🡲 📂ABC123 ཁ་ཕྱེ། 🡲 📂sourceའདེམས་ནས་ཙི་ཙི་གཡས་རྡེབས་བྱོས། 🡲 批量转换འདེམས།  🡲 输出སྟེང་ནོན། 🡲 文件夹 🡲 C:\Users\......\archiveའདེམས། 🡲 文件名 🡲{filename} 🡲 格式 🡲 Tiff-revision 6འདེམས། 🡲 设置 🡲 彩色图像压缩 🡲 ZIPའདེམས། 🡲 OKནོན། 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据 ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་ 🡲 མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
 
-<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/77405641-732a0880-6dee-11ea-9432-88c6f53f5827.png" height="300" width="450" >
 
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
@@ -82,7 +82,7 @@
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂archiveའདེམས། 🡲 (XNView 设置) 批量转换སྟེང་བསྣུན། 🡲 动作འདེམས། 🡲 添加动作སྟེང་ནོན། 🡲 图像འདེམས། 🡲 深度载切འདེམས། 🡲 颜色འདེམས། 🡲 <img src="https://user-images.githubusercontent.com/42564256/77380916-7655d200-6db7-11ea-9088-0cbe3780ebd2.PNG" height="20" width="20" >རྟགས་འདིའི་སྟེང་ནོན། 🡲 Pick Screen Colorའདེམས། 🡲 OKནོན། 🡲 添加动作སྟེང་ནོན། 🡲 图像འདེམས། 🡲 裁剪སྟེང་ནོན། 🡲 边缘开始འདེམས། 🡲(123)བྲིས། 🡲 输出སྟེང་ནོན། 🡲 原文件夹འདེམས། 🡲 格式 🡲 和原文件一样འདེམས། 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构རྟགས་རྒྱོབ། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据རྟགས་རྒྱོབ། 🡲 Use CPU Coresརྟགས་རྒྱོབས། 🡲 མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
 
-<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/77405650-74f3cc00-6dee-11ea-9ed7-9abbda113295.png" height="300" width="450" >
 
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
@@ -107,7 +107,7 @@
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂archiveཁ་ཕྱེ། 🡲 📂01ཁ་ཕྱེ། 🡲 Ctrl+Aམནན་ནས་པར་ཚང་མ་འདེམས།  🡲 (XNView 设置)批量重命名སྟེང་ནོན། 🡲 名秒模板 🡲 i### ཕྲིས། 🡲 OKནོན།  
 
-<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/77405660-7624f900-6dee-11ea-9957-7c5476503845.png" height="300" width="450" >
 
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
@@ -129,7 +129,7 @@
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂source 🡲 པར་སྣོད་གསར་བ་གཅིག་བཟོས་ནས་མིང་imagesཐོགས། 🡲 📂archive 🡲 པར་དཀྱུས་མ་ཞིག་གི་སྟེང་དུ་གཉིས་རྡེབས་བྱོས། 🡲 1:1སྟེང་ནོན། 🡲 ཚེག་མཐོ་ཚད་འཇལ། 🡲 archiveའདེམས།🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作འདེམས། 🡲 添加动作འདེམས། 🡲 图像འདེམས། 🡲 调整大小 🡲 百分比 🡲 宽度/高度(ཚེག་གི་མཐོ་ཚད་དང་བརྒྱ་ཆ་འཕྲི་ཐབས་ཀྱི་རེའུ་མིག་ལ་གཟིགས།) 🡲 保特比例 🡲 输出 🡲 文件夹 🡲 C:\Users\......\imagesའདེམས། 🡲 文件名 🡲{filename} 🡲 格式 🡲 和原文件一样 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据 ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་ 🡲 མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
 
-<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/77405667-77eebc80-6dee-11ea-8f5c-9af7126f8047.png" height="300" width="450" >
 
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
@@ -159,7 +159,7 @@ archive ཡིག་སྣོད་ 批量转换 ཁ་ཕྱེ་ནས་ས�
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂imagesའདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作(0/0) 🡲 输出སྟེང་ནོན། 🡲 原文件夹འདེམས། 🡲 文件名 🡲{filename} 🡲 格式 🡲 JPG-JPEG/JFIFའདེམས། 🡲 设置སྟེང་ནོན། 🡲 质量 🡲 80བཟོས། 🡲 浙进རྟགས་རྒྱོབ། 🡲 OKནོན། 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
 
-<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/77405675-79b88000-6dee-11ea-90c9-92aeeb7f1896.png" height="300" width="450" >
 
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
@@ -174,7 +174,7 @@ archive ཡིག་སྣོད་ 批量转换 ཁ་ཕྱེ་ནས་ས�
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂imagesའདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 添加动作འདེམས། 🡲 图像འདེམས། 🡲 改变颜色འདེམས། 🡲 二进制རྟགས་རྒྱོབ། 🡲 抖动 🡲 没有འདེམས། 🡲 输出སྟེང་ནོན། 🡲 原文件夹འདེམས། 🡲 文件名 🡲{filename} 🡲 格式 🡲 TIF - TIFF Revision 6འདེམས། 🡲 设置སྟེང་ནོན། 🡲 黑白图像压缩(B&W) 🡲 CCITT G4འདེམས། 🡲 OK 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
 
-<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/77405676-7a511680-6dee-11ea-984c-6b2ef9cde0cb.png" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -195,7 +195,7 @@ archive ཡིག་སྣོད་ 批量转换 ཁ་ཕྱེ་ནས་ས�
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂imagesཁ་ཕྱེ། 🡲 📂01ཁ་ཕྱེ། 🡲 Ctrlནོན་བཞིན་པར་ཚོན་ལྡན་རྣམས་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作(0/0) 🡲 输出སྟེང་ནོན། 🡲 原文件夹འདེམས། 🡲 文件名 🡲{filename} 🡲 格式 🡲 JPG-JPEG/JFIFའདེམས། 🡲 设置སྟེང་ནོན། 🡲 质量 🡲 80བཟོས། 🡲 浙进རྟགས་རྒྱོབ། 🡲 OKནོན། 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
 
-<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/77405681-7c1ada00-6dee-11ea-9d52-816e268145df.png" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -215,7 +215,7 @@ archive ཡིག་སྣོད་ 批量转换 ཁ་ཕྱེ་ནས་ས�
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂imagesཁ་ཕྱེ། 🡲 📂01ཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/77397369-6d2d2b00-6de0-11ea-8129-9ff12de70b4e.PNG" height="20" width="30" >རྟགས་འདིའི་སྟེང་ནོན། 🡲 类型འདེམས། 🡲 ཚོན་ལྡན་མིན་པའི་པར་རྣམས་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 添加动作འདེམས། 🡲 图像འདེམས། 🡲 改变颜色འདེམས། 🡲 二进制རྟགས་རྒྱོབ། 🡲 抖动 🡲 没有འདེམས། 🡲 输出སྟེང་ནོན། 🡲 原文件夹འདེམས། 🡲 文件名 🡲{filename} 🡲 格式 🡲 TIF - TIFF Revision 6འདེམས། 🡲 设置སྟེང་ནོན། 🡲 黑白图像压缩(B&W) 🡲 CCITT G4འདེམས། 🡲 OK 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན། 🡲 批量转换སྒོ་རྒྱོབ། <img src="https://user-images.githubusercontent.com/42564256/77397369-6d2d2b00-6de0-11ea-8129-9ff12de70b4e.PNG" height="20" width="30" >རྟགས་འདིའི་སྟེང་ནོན། 🡲 文件名འདེམས།
 
-<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/77405682-7de49d80-6dee-11ea-8fe4-49e860022dd6.png" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
