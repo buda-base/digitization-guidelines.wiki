@@ -235,3 +235,24 @@ archive ཡིག་སྣོད་ 批量转换 ཁ་ཕྱེ་ནས་ས�
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/mixed/005.gif" height="500" width="650" >
 
 </blockquote></details>
+
+## ང་༽ XNView མཉེན་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+)设置འདེམས། 🡲 综合སྟེང་ནོན། 🡲 路径སྟེངནོན། 🡲 打开配置文件位置 🡲 (删除-xnview.ini)སྟེང་ནོན། 🡲 重新启动ནོན།
+
+<img src="https://user-images.githubusercontent.com/42564256/74893880-5d2cc080-53c8-11ea-96ea-d52fed5a4f6a.PNG" height="300" width="450" >
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
+
+སྐབས་རེར་མཉེན་ཆས་འདིའི་སྒྲིག་སྒམ་སྟེགས་བུ་མེད་པར་ཆགས་འགྲོ་བས་ངེས་པར་བསྐྱར་སྒྲིག་བྱེད་དགོས། སྐབས་དེར་སྟབས་བདེ་ཤོས་ཀྱི་ཐབས་ལམ་འདི་ལྟར་ཡིན། དེའི་འཆར་སྟོན་གྱི་[རྣམ་པ](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#%E7%89%B9%E5%BE%81-%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BD%94-feature)་བཅས་འདི་ལྟར་སྒྲིག་འགོད་བྱེད་དགོས།
+
+![/img/fs/50.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/50.gif)
+
+![/img/fs/51.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/51.gif)
+
+![/img/fs/52.gif](https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/fs/52.gif)
+
+</blockquote></details>
+
+[དབུ་ལ་འགྲོ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
+
