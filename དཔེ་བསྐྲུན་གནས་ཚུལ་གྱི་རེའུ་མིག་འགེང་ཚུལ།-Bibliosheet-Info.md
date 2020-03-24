@@ -109,7 +109,7 @@
 ཚོགས་པའི་དྲ་ཚིགས་ནང་བོད་ཀྱི་དགོན་པ་དང་དཔེ་མཛོད་ཁག དེ་བཞིན་ས་གནས་སོ་སོར་ཨང་གྲངས་རེ་སྤྲད་ཡོད། པར་གནས་དེར་དེའི་ཨང་གྲངས་ཡོད་ན་དེ་འབྲི་དགོས། 
 | དགོན་པའི་ཨང་གྲངས་ཀྱི་དཔེ་མཚོན། | དཔེ་མཛོད་ཀྱི་ཨང་གྲངས་ཀྱི་དཔེ་མཚོན།
 | - | -
-| <img src="https://user-images.githubusercontent.com/28945342/77408945-7a9fe080-6df3-11ea-8b2d-80be869828d7.png" height="170" width="270" > | <img src="https://user-images.githubusercontent.com/28945342/77409157-bdfa4f00-6df3-11ea-883f-75b3654b217c.png" height="170" width="270" > |
+| <img src="https://user-images.githubusercontent.com/28945342/77408945-7a9fe080-6df3-11ea-8b2d-80be869828d7.png" height="170" width="270" > | <img src="https://user-images.githubusercontent.com/28945342/77409275-e8e4a300-6df3-11ea-9a8b-34aa39e2da36.png" height="170" width="270" > |
 
 
 ![image]()
