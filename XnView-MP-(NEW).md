@@ -31,8 +31,6 @@
 </blockquote></details>
 
 #### 2. 预览 ནང་གི་ཚོན་མདོག་བརྗེ་སྟངས།
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (批量转换 🡲 设置 🡲 预览背景色 🡲 pick a screen color 🡲 选颜色 🡲 
-ok)
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་གཅིག་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 设置ནོན། 🡲 预览背景色འདེམས། 🡲 pick a screen colorསྟེང་ནོན། 🡲 ཚོན་མདོག་འདེམ། 🡲 okནོན།
 
@@ -52,14 +50,12 @@ ok)
 |       | 
 |-------|
 |༡. [ཉར་ཚགས་པར་བཟོ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A1-jpeg-%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%A2%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%98%E0%BD%84%E0%BD%94%E0%BD%BC%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%98%E0%BD%B2%E0%BD%A2%E0%BD%B4%E0%BD%84)|
-|༢. [པར་མཐའི་ལྷག་མ་རྣམས་གཏུབ་པ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A2-%E0%BD%A4%E0%BD%BC%E0%BD%82%E0%BD%A0%E0%BD%90%E0%BD%A0%E0%BD%B2%E0%BD%82%E0%BE%B2%E0%BD%B2%E0%BD%96%E0%BD%93%E0%BD%82%E0%BD%82%E0%BD%8F%E0%BD%B4%E0%BD%96%E0%BD%9A%E0%BD%B4%E0%BD%A3)(批量转换-动作-添加动作-图传-裁剪-边缘开始-（123）-转挨）|
-|༣. [པར་མིང་བསྐྱར་འདོགས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A5-%E0%BD%98%E0%BD%B2%E0%BD%84%E0%BD%82%E0%BD%85%E0%BD%B2%E0%BD%82%E0%BD%82%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%91%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%A2%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%82%E0%BD%A6)(选择所有页面-批量重命名-名称模板-（i####）开始1-OK）|
+|༢. [པར་མཐའི་ལྷག་མ་རྣམས་གཏུབ་པ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A2-%E0%BD%A4%E0%BD%BC%E0%BD%82%E0%BD%A0%E0%BD%90%E0%BD%A0%E0%BD%B2%E0%BD%82%E0%BE%B2%E0%BD%B2%E0%BD%96%E0%BD%93%E0%BD%82%E0%BD%82%E0%BD%8F%E0%BD%B4%E0%BD%96%E0%BD%9A%E0%BD%B4%E0%BD%A3)|
+|༣. [པར་མིང་བསྐྱར་འདོགས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A5-%E0%BD%98%E0%BD%B2%E0%BD%84%E0%BD%82%E0%BD%85%E0%BD%B2%E0%BD%82%E0%BD%82%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%91%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%A2%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%82%E0%BD%A6)|
 
 #### ༡. ཉར་ཚགས་པར་བཟོ་སྟངས།
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) XNView 🡲 📂ABC123 🡲 📂source 🡲 批量转换འདེམས། 🡲 输出 🡲 文件夹 🡲 C:\Users\......\archive 🡲 文件名 🡲{filename} 🡲 格式 🡲 Tiff-revision 6 🡲 设置 🡲 彩色图像压缩 🡲 ZIP 🡲 OK 🡲 当输出文件已经存在时 🡲 重命名 🡲 保特文件结构 🡲 保留上级目录 🡲 保留元数据 🡲 Use CPU Cores 🡲 选最高的。
-
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) XNView མཉེན་ཆས་ཁ་ཕྱེ། 🡲 📂ABC123 ཁ་ཕྱེ། 🡲 📂sourceའདེམས་ནས་ཙི་ཙི་གཡས་རྡེབས་བྱོས། 🡲 批量转换འདེམས།  🡲 输出སྟེང་ནོན། 🡲 文件夹 🡲 C:\Users\......\archiveའདེམས། 🡲 文件名 🡲{filename} 🡲 格式 🡲 Tiff-revision 6འདེམས། 🡲 设置 🡲 彩色图像压缩 🡲 ZIPའདེམས། 🡲 OKནོན། 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས། 🡲 保留元数据 ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་ 🡲 མཐོ་ཤོས་དེ་འདེམས།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) XNView མཉེན་ཆས་ཁ་ཕྱེ། 🡲 📂ABC123 ཁ་ཕྱེ། 🡲 📂sourceའདེམས་ནས་ཙི་ཙི་གཡས་རྡེབས་བྱོས། 🡲 批量转换འདེམས།  🡲 输出སྟེང་ནོན། 🡲 文件夹 🡲 C:\Users\......\archiveའདེམས། 🡲 文件名 🡲{filename} 🡲 格式 🡲 Tiff-revision 6འདེམས། 🡲 设置 🡲 彩色图像压缩 🡲 ZIPའདེམས། 🡲 OKནོན། 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据 ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་ 🡲 མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
 
 <img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
 
@@ -84,9 +80,7 @@ ok)
 
 #### ༢. པར་མཐའི་ལྷག་མ་རྣམས་གཏུབ་པ།
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置) 批量转换 🡲 动作 🡲 添加动作 🡲 图传 🡲 裁剪 🡲 边缘开始 🡲（123）🡲 转挨 🡲 Yes
-
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作འདེམས། 🡲 添加动作འདེམས། 🡲 图传འདེམས། 🡲 裁剪འདེམས། 🡲 边缘开始ནང་ནས་ཨང་གྲངས་བྲིས། 🡲 转挨ནོན། 🡲 Yesནོན།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂archiveའདེམས། 🡲 (XNView 设置) 批量转换སྟེང་བསྣུན། 🡲 动作འདེམས། 🡲 添加动作སྟེང་ནོན། 🡲 图像འདེམས། 🡲 深度载切འདེམས། 🡲 颜色འདེམས། 🡲 <img src="https://user-images.githubusercontent.com/42564256/77380916-7655d200-6db7-11ea-9088-0cbe3780ebd2.PNG" height="20" width="20" >རྟགས་འདིའི་སྟེང་ནོན། 🡲 Pick Screen Colorའདེམས། 🡲 OKནོན། 🡲 添加动作སྟེང་ནོན། 🡲 图像འདེམས། 🡲 裁剪སྟེང་ནོན། 🡲 边缘开始འདེམས། 🡲(123)བྲིས། 🡲 输出སྟེང་ནོན། 🡲 原文件夹འདེམས། 🡲 格式 🡲 和原文件一样འདེམས། 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构རྟགས་རྒྱོབ། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据རྟགས་རྒྱོབ། 🡲 Use CPU Coresརྟགས་རྒྱོབས། 🡲 མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
 
 <img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
 
@@ -111,9 +105,7 @@ ok)
 
 #### 3. པར་མིང་བསྐྱར་འདོགས་བྱེད་པ།
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置) 批量转换 🡲 动作 🡲 添加动作 🡲 图传 🡲 裁剪 🡲 边缘开始 🡲（123）🡲 转挨 🡲 Yes
-
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作འདེམས། 🡲 添加动作འདེམས། 🡲 图传འདེམས། 🡲 裁剪འདེམས། 🡲 边缘开始ནང་ནས་ཨང་གྲངས་བྲིས། 🡲 转挨ནོན། 🡲 Yesནོན།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂archiveཁ་ཕྱེ། 🡲 📂01ཁ་ཕྱེ། 🡲 Ctrl+Aམནན་ནས་པར་ཚང་མ་འདེམས།  🡲 (XNView 设置)批量重命名སྟེང་ནོན། 🡲 名秒模板 🡲 i#### ཕྲིས། 🡲 OKནོན།  
 
 <img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
 
@@ -128,16 +120,14 @@ ok)
 ## ག༽ དྲ་སྤེལ་པར་སྣོད་སྒྲིག་ཚུལ།
 |         |
 |---------|
-༡. [དྲ་སྤེལ་པར་སྣོད་གྲ་སྒྲིག་དང་བརྒྱ་ཆ་འཕྲི་ཐབས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A1-%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%9A%E0%BD%B4%E0%BD%A3)(复制-粘贴-重新命名image)
-|༢. [མཚོན་མདོག་ཅན་རྐྱང་བ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A2-j2k-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%86%E0%BD%B4%E0%BD%84%E0%BD%A2%E0%BD%B4%E0%BD%82%E0%BD%8F%E0%BD%BC%E0%BD%84%E0%BD%9A%E0%BD%B4%E0%BD%A3)(批量转换-动作-添加动作-图像-调整大小-像素-百分比-高度-宽度%50-转挨）
-|༣. [དཀར་ནག་ཅན་རྐྱང་པ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A3-dpi-%E0%BD%82%E0%BD%85%E0%BD%B2%E0%BD%82%E0%BD%82%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%9A%E0%BD%B4%E0%BD%A3)(选择所有-批量转换-动作-添加动作-图像-没定[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi)-x-y 300&200-转挨）
-|༤. [ཚོན་པར་དང་དཀར་ནག་ཅན་གཉིས་ཀ་འདྲེས་མའི་རིགས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A3-dpi-%E0%BD%82%E0%BD%85%E0%BD%B2%E0%BD%82%E0%BD%82%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%9A%E0%BD%B4%E0%BD%A3)(选择所有-批量转换-动作-添加动作-图像-没定[dpi](https://github.com/buda-base/digitization-guidelines/wiki/Terminology-%E0%BD%96%E0%BD%A2%E0%BE%A1%E0%BC%8B%E0%BD%86%E0%BD%91%E0%BC%8D-%E6%9C%AF%E8%AF%AD#dpi-%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BD%86%E0%BD%A0%E0%BD%B2%E0%BD%9A%E0%BD%91%E0%BD%82%E0%BD%9E%E0%BD%B2-dpi)-x-y 300&200-转挨）
+༡. [དྲ་སྤེལ་པར་སྣོད་གྲ་སྒྲིག་དང་བརྒྱ་ཆ་འཕྲི་ཐབས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A1-%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%9A%E0%BD%B4%E0%BD%A3)
+|༢. [མཚོན་མདོག་ཅན་རྐྱང་བ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A2-j2k-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%86%E0%BD%B4%E0%BD%84%E0%BD%A2%E0%BD%B4%E0%BD%82%E0%BD%8F%E0%BD%BC%E0%BD%84%E0%BD%9A%E0%BD%B4%E0%BD%A3)
+|༣. [དཀར་ནག་ཅན་རྐྱང་པ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A3-dpi-%E0%BD%82%E0%BD%85%E0%BD%B2%E0%BD%82%E0%BD%82%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%9A%E0%BD%B4%E0%BD%A3)
+|༤. [ཚོན་པར་དང་དཀར་ནག་ཅན་གཉིས་ཀ་འདྲེས་མའི་རིགས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A3-dpi-%E0%BD%82%E0%BD%85%E0%BD%B2%E0%BD%82%E0%BD%82%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%9A%E0%BD%B4%E0%BD%A3)
 
-#### ༢. དྲ་སྤེལ་པར་སྣོད་གྲ་སྒྲིག་དང་བརྒྱ་ཆ་འཕྲི་ཐབས།
+#### ༡. དྲ་སྤེལ་པར་སྣོད་གྲ་སྒྲིག་དང་བརྒྱ་ཆ་འཕྲི་ཐབས།
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) (XNView 设置) 批量转换 🡲 动作 🡲 添加动作 🡲 图传 🡲 裁剪 🡲 边缘开始 🡲（123）🡲 转挨 🡲 Yes
-
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作འདེམས། 🡲 添加动作འདེམས། 🡲 图传འདེམས། 🡲 裁剪འདེམས། 🡲 边缘开始ནང་ནས་ཨང་གྲངས་བྲིས། 🡲 转挨ནོན། 🡲 Yesནོན།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂source 🡲 པར་སྣོད་གསར་བ་གཅིག་བཟོས་ནས་མིང་imagesཐོགས། 🡲 📂archive 🡲 པར་དཀྱུས་མ་ཞིག་གི་སྟེང་དུ་གཉིས་རྡེབས་བྱོས། 🡲 1:1སྟེང་ནོན། 🡲 ཚེག་མཐོ་ཚད་འཇལ། 🡲 archiveའདེམས།🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作འདེམས། 🡲 添加动作འདེམས། 🡲 图像འདེམས། 🡲 调整大小 🡲 百分比 🡲 宽度/高度(ཚེག་གི་མཐོ་ཚད་དང་བརྒྱ་ཆ་འཕྲི་ཐབས་ཀྱི་རེའུ་མིག་ལ་གཟིགས།) 🡲 保特比例 🡲 输出 🡲 文件夹 🡲 C:\Users\......\imagesའདེམས། 🡲 文件名 🡲{filename} 🡲 格式 🡲 和原文件一样 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据 ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་ 🡲 མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
 
 <img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
 
@@ -160,4 +150,32 @@ archive ཡིག་སྣོད་ 批量转换 ཁ་ཕྱེ་ནས་ས�
 
 </blockquote></details>
 
+#### ༢. པར་མཚོན་མདོག་ཅན་རྐྱང་བ།
 
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂imagesའདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作(0/0) 🡲 输出 🡲 原文件夹 🡲 文件名 🡲{filename} 🡲 格式 🡲 JPG-JPEG/JFIF 🡲 设置 🡲 质量 🡲 80 🡲 浙进 🡲 OK 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据 ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་ 🡲 མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
+
+<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
+༡) ཚོན་མདོག་རྐྱང་བ་ཅན་གྱི་ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས། <br>
+དྲ་སྤེལ་པར་སྣོད་ནང་དུ་ཡོད་པའི་པོད་རེ་རེ་བཞིན་མཉེན་ཆས་ཀྱི་批量转换ནང་ཁ་ཕྱེ་ནས་བསྒྱུར་དགོས། འདིར་ངེས་དགོས་བ་ཞིག་ལ་动作(0/0)ནང་དུ་སྒྲིག་འགོད་གཅིག་ཀྱང་ཡོད་མི་ཆོག པར་གྱི་རྣམ་སྒྲིག་JPG-JPEG/JFIFདང་། དེའི་སྒྲིག་འགོད་ནང་རྣམ་སྒྲིག་ཚགས་བསྡུས་བརྒྱད་ཅུ་དང།  浙进ལ་རྟགས་རྒྱགས་དགོས། 
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/color/001.gif" height="500" width="650" >
+
+</blockquote></details>
+
+#### ༢. པར་དཀར་ནག་ཅན་རྐྱང་བ།
+
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) 📂imagesའདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 动作 🡲 添加动作འདེམས། 🡲 图像འདེམས། 🡲 改变颜色 🡲 输出 🡲 原文件夹 🡲 文件名 🡲{filename} 🡲 格式 🡲 JPG-JPEG/JFIF 🡲 设置 🡲 质量 🡲 80 🡲 浙进 🡲 OK 🡲 当输出文件已经存在时 🡲 重命名འདེམས། 🡲 保特文件结构ལ་རྟགས་རྒྱོབས། 🡲 保留上级目录(པོད་གཅིག་ཅན་ཡིན་ན་འདི་ལ་རྟགས་རྒྱོབས། དེ་མིན་རྟགས་རྒྱགས་མི་དགོས།) 🡲 保留元数据 ལ་རྟགས་རྒྱོབས། 🡲 Use CPU Coresལ་རྟགས་རྒྱབ་ནས་ 🡲 མཐོ་ཤོས་དེ་འདེམས། 🡲 转挨ནོན། 🡲 OKནོན།
+
+<img src="https://user-images.githubusercontent.com/42564256/74891744-b42f9700-53c2-11ea-9b85-75e148a5825a.PNG" height="300" width="450" >
+
+
+<details><summary>རྒྱས་བཤད།</summary><blockquote>
+༡) ཚོན་མདོག་རྐྱང་བ་ཅན་གྱི་ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས། <br>
+དྲ་སྤེལ་པར་སྣོད་ནང་དུ་ཡོད་པའི་པོད་རེ་རེ་བཞིན་མཉེན་ཆས་ཀྱི་批量转换ནང་ཁ་ཕྱེ་ནས་བསྒྱུར་དགོས། འདིར་ངེས་དགོས་བ་ཞིག་ལ་动作(0/0)ནང་དུ་སྒྲིག་འགོད་གཅིག་ཀྱང་ཡོད་མི་ཆོག པར་གྱི་རྣམ་སྒྲིག་JPG-JPEG/JFIFདང་། དེའི་སྒྲིག་འགོད་ནང་རྣམ་སྒྲིག་ཚགས་བསྡུས་བརྒྱད་ཅུ་དང།  浙进ལ་རྟགས་རྒྱགས་དགོས། 
+
+<img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/color/001.gif" height="500" width="650" >
+
+</blockquote></details>
