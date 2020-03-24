@@ -138,12 +138,17 @@
 
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/common/008.gif" height="500" width="650" >
 
-༢) བརྒྱ་ཆ་འཕྲི་ཐབས་ཀྱི་སྒྲིག་འགོད། <br>
+༢) ཚེག་གི་མཐོ་ཚད་དང་བརྒྱ་ཆ་འཕྲི་ཐབས་ཀྱི་རེའུ་མིག <br>
+པར་རིས་གང་རུང་ཞིག་ཡིན་རུང་ཚེག་གི་མཐོ་ཚད་པིག་སེལ་40ཡིན་ཚད་ལྡན་དུ་ངོས་འཛིན་བྱེད། གལ་སྲིད་ཚེག་གི་མཐོ་ཚད་པིག་སེལ་བཞི་བཅུ་ལས་ཆེ་བ་ཡོད་ན་ཆུང་རུ་གཏོང་དགོས། གལ་སྲིད་ཚེག་གི་མཐོ་ཚད་པིག་སེལ་བཞི་བཅུ་ལས་ཆུང་བ་ཡོད་ན་བརྒྱ་ཆ་འཕྲི་མི་དགོས།
+
+<img src="https://user-images.githubusercontent.com/42564256/77399068-99967680-6de3-11ea-980a-8cfc7880c46c.PNG" height="100" width="650" >
+
+༣) བརྒྱ་ཆ་འཕྲི་ཐབས་ཀྱི་སྒྲིག་འགོད། <br>
 archive ཡིག་སྣོད་ 批量转换 ཁ་ཕྱེ་ནས་སྒྲིག་འགོད་ནང་དུ་བརྒྱ་ཆ་འཕྲི་ཐབས་རེའུ་མིག་ནང་འཁེལ་ཡོད་པའི་ཨང་འབྲི་དགོས།
 
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/common/009.gif" height="500" width="650" >
 
-༣) བརྒྱ་ཆ་འཕྲི་ཐབས་དངོས། <br>
+༤) བརྒྱ་ཆ་འཕྲི་ཐབས་དངོས། <br>
 འདིར་ཡིག་ཆའི་རྣམ་སྒྲིག་རང་འཇག་དང་། དྲ་སྤེལ་ཡིག་སྣོད་(images)འདེམས་དགོས། དེ་བཞིན་སྒྲིག་འགོད་གཞན་ཁག་སྒྲིག་རྗེས་བསྒྱུར་དགོས།
 
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/common/010.gif" height="500" width="650" >
