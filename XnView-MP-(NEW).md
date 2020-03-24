@@ -1,15 +1,15 @@
 |དཀར་ཆག | 
 |-------|
-|[ཀ༽གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BD%80-%E0%BD%82%E0%BE%B2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%91%E0%BD%82%E0%BD%BC%E0%BD%A6%E0%BD%94%E0%BD%81%E0%BD%82)|
-|[ཁ༽ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BD%81-%E0%BD%89%E0%BD%A2%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6)|
-|[ག༽ དྲ་སྤེལ་པར་སྣོད་སྒྲིག་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BD%82-%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%9A%E0%BD%B4%E0%BD%A3)|
+|[ཀ༽གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#%E0%BD%80-%E0%BD%82%E0%BE%B2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%91%E0%BD%82%E0%BD%BC%E0%BD%A6%E0%BD%94%E0%BD%81%E0%BD%82)|
+|[ཁ༽ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#%E0%BD%81-%E0%BD%89%E0%BD%A2%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6)|
+|[ག༽ དྲ་སྤེལ་པར་སྣོད་སྒྲིག་ཚུལ།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#%E0%BD%82-%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%9A%E0%BD%B4%E0%BD%A3)|
 |[ང༽རྙི་ཆས་བསྐྱར་སྒྲིག་བྱེད་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BD%84-xnview-%E0%BD%A6%E0%BE%99%E0%BD%B2%E0%BD%86%E0%BD%A6%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%A2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6)|
 
 ## ཀ༽ གྲ་སྒྲིག་བྱེད་དགོས་པ་ཁག
 |       | 
 |-------|
-|[1. མཉེན་ཆས་ཕབ་ལེན།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A1-%E0%BD%A6%E0%BE%99%E0%BD%B2%E0%BD%86%E0%BD%A6%E0%BD%95%E0%BD%96%E0%BD%A3%E0%BD%BA%E0%BD%93)|
-|[2. 预览 ནང་གི་ཚོན་མདོག་བརྗེ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A4-%E9%A2%84%E8%A7%88-%E0%BD%93%E0%BD%84%E0%BD%82%E0%BD%B2%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BD%82%E0%BD%96%E0%BD%A2%E0%BE%97%E0%BD%BA%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6) 
+|[1. མཉེན་ཆས་ཕབ་ལེན།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#%E0%BC%A1-%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BD%86%E0%BD%A6%E0%BD%95%E0%BD%96%E0%BD%A3%E0%BD%BA%E0%BD%93)|
+|[2. 预览 ནང་གི་ཚོན་མདོག་བརྗེ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#2-%E9%A2%84%E8%A7%88-%E0%BD%93%E0%BD%84%E0%BD%82%E0%BD%B2%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BD%82%E0%BD%96%E0%BD%A2%E0%BE%97%E0%BD%BA%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6) 
 
 ### ༡. མཉེན་ཆས་ཕབ་ལེན།
 མདོར་བསྟན། XNView མཉེན་ཆས། 
@@ -49,9 +49,9 @@
 ## ཁ༽ ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།
 |       | 
 |-------|
-|༡. [ཉར་ཚགས་པར་བཟོ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A1-jpeg-%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%A2%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%98%E0%BD%84%E0%BD%94%E0%BD%BC%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%98%E0%BD%B2%E0%BD%A2%E0%BD%B4%E0%BD%84)|
-|༢. [པར་མཐའི་ལྷག་མ་རྣམས་གཏུབ་པ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A2-%E0%BD%A4%E0%BD%BC%E0%BD%82%E0%BD%A0%E0%BD%90%E0%BD%A0%E0%BD%B2%E0%BD%82%E0%BE%B2%E0%BD%B2%E0%BD%96%E0%BD%93%E0%BD%82%E0%BD%82%E0%BD%8F%E0%BD%B4%E0%BD%96%E0%BD%9A%E0%BD%B4%E0%BD%A3)|
-|༣. [པར་མིང་བསྐྱར་འདོགས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A5-%E0%BD%98%E0%BD%B2%E0%BD%84%E0%BD%82%E0%BD%85%E0%BD%B2%E0%BD%82%E0%BD%82%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%91%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%A2%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%82%E0%BD%A6)|
+|༡. [ཉར་ཚགས་པར་བཟོ་སྟངས།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#%E0%BC%A1-%E0%BD%89%E0%BD%A2%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BD%94%E0%BD%A2%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6)|
+|༢. [པར་མཐའི་ལྷག་མ་རྣམས་གཏུབ་པ།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#%E0%BC%A2-%E0%BD%94%E0%BD%A2%E0%BD%98%E0%BD%90%E0%BD%A0%E0%BD%B2%E0%BD%A3%E0%BE%B7%E0%BD%82%E0%BD%98%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BD%A6%E0%BD%82%E0%BD%8F%E0%BD%B4%E0%BD%96%E0%BD%94)|
+|༣. [པར་མིང་བསྐྱར་འདོགས།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#3-%E0%BD%94%E0%BD%A2%E0%BD%98%E0%BD%B2%E0%BD%84%E0%BD%96%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%A2%E0%BD%A0%E0%BD%91%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BD%94)|
 
 ### ༡. ཉར་ཚགས་པར་བཟོ་སྟངས།
 
@@ -120,10 +120,10 @@
 ## ག༽ དྲ་སྤེལ་པར་སྣོད་སྒྲིག་ཚུལ།
 |         |
 |---------|
-༡. [དྲ་སྤེལ་པར་སྣོད་གྲ་སྒྲིག་དང་བརྒྱ་ཆ་འཕྲི་ཐབས།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A1-%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%9A%E0%BD%B4%E0%BD%A3)
-|༢. [མཚོན་མདོག་ཅན་རྐྱང་བ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A2-j2k-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BD%94%E0%BD%A2%E0%BD%86%E0%BD%B4%E0%BD%84%E0%BD%A2%E0%BD%B4%E0%BD%82%E0%BD%8F%E0%BD%BC%E0%BD%84%E0%BD%9A%E0%BD%B4%E0%BD%A3)
-|༣. [དཀར་ནག་ཅན་རྐྱང་པ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A3-dpi-%E0%BD%82%E0%BD%85%E0%BD%B2%E0%BD%82%E0%BD%82%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%9A%E0%BD%B4%E0%BD%A3)
-|༤. [ཚོན་ལྡན་དང་དཀར་ནག་འདྲེས་མ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D#%E0%BC%A3-dpi-%E0%BD%82%E0%BD%85%E0%BD%B2%E0%BD%82%E0%BD%82%E0%BE%B1%E0%BD%B4%E0%BD%A2%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BD%9A%E0%BD%B4%E0%BD%A3)
+༡. [དྲ་སྤེལ་པར་སྣོད་གྲ་སྒྲིག་དང་བརྒྱ་ཆ་འཕྲི་ཐབས།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#%E0%BC%A1-%E0%BD%91%E0%BE%B2%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BD%94%E0%BD%A2%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BD%82%E0%BE%B2%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BD%91%E0%BD%84%E0%BD%96%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BD%86%E0%BD%A0%E0%BD%95%E0%BE%B2%E0%BD%B2%E0%BD%90%E0%BD%96%E0%BD%A6)
+|༢. [མཚོན་མདོག་ཅན་རྐྱང་བ།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#%E0%BC%A2-%E0%BD%94%E0%BD%A2%E0%BD%98%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BD%82%E0%BD%85%E0%BD%93%E0%BD%A2%E0%BE%90%E0%BE%B1%E0%BD%84%E0%BD%96)
+|༣. [དཀར་ནག་ཅན་རྐྱང་པ།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#%E0%BC%A3-%E0%BD%94%E0%BD%A2%E0%BD%91%E0%BD%80%E0%BD%A2%E0%BD%93%E0%BD%82%E0%BD%85%E0%BD%93%E0%BD%A2%E0%BE%90%E0%BE%B1%E0%BD%84%E0%BD%96)
+|༤. [ཚོན་ལྡན་དང་དཀར་ནག་འདྲེས་མ།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP-(NEW)#%E0%BC%A4-%E0%BD%9A%E0%BD%BC%E0%BD%93%E0%BD%A3%E0%BE%A1%E0%BD%93%E0%BD%91%E0%BD%84%E0%BD%91%E0%BD%80%E0%BD%A2%E0%BD%93%E0%BD%82%E0%BD%A0%E0%BD%91%E0%BE%B2%E0%BD%BA%E0%BD%A6%E0%BD%98)
 
 ### ༡. དྲ་སྤེལ་པར་སྣོད་གྲ་སྒྲིག་དང་བརྒྱ་ཆ་འཕྲི་ཐབས།
 
