@@ -252,5 +252,5 @@ archive ཡིག་སྣོད་ 批量转换 ཁ་ཕྱེ་ནས་ས�
 
 </blockquote></details>
 
-[དབུ་ལ་འགྲོ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
+[དབུ་ལ་འགྲོ།](https://github.com/buda-base/digitization-guidelines/wiki/XnView-MP)
 
