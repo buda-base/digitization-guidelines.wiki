@@ -133,9 +133,4 @@
 | པོད་ ༢ པའི་ཤོག་གྲངས། 第2卷页数 VOL2）Pages (Vol2) | *243*
 
 གཞན་ལ་འང་དེ་བཞིན་བྱའོ།།
-![image](https://user-images.githubusercontent.com/28945342/77497216-c9975580-6e87-11ea-96f6-fe6c4df7f2a1.png)
-སདྔཌྷཀa་ྶདཌྷངཇྶད་ངྶད་་ྶདཌྷཇངགཌྷཀདངྗག་ཌྷཀཇག་
-དངཌྷགཀཇསདངགཌྷཀཧསདངཇགཀ
-![image](https://user-images.githubusercontent.com/28945342/77497326-04998900-6e88-11ea-8d87-a3be5eb41c45.png)
-སདྐངཧྶདང་་
-དསཌྷལྐངཇྶདང
+
