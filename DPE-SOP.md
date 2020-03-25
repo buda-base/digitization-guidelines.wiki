@@ -1,3 +1,12 @@
+## SOP checklistཕབ་ལེན།
+
+## དང་པོ། ཉེར་མཁོ་གྲ་སྒྲིག
+## གཉིས་པ། དཔེ་ཆ་མཁོ་སྒྲུབ།
+## གསུམ་པ། བཤེར་བྱའི་དཔེ་ཆ་གྲ་སྒྲིག
+## བཞི་བ། པར་སྣོད་དང་དན་གྲངས་གོང་མ་གྲ་སྒྲིག
+
+
+
 <p align="center">
   <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%A0%E0%BD%96%E0%BD%BA%E0%BD%96%E0%BD%A6%E0%BC%8B%E0%BD%94%E0%BD%A6%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B4%E0%BD%96%E0%BC%8B%E0%BD%96%E0%BE%B1%E0%BC%8B%E0%BD%81%E0%BD%82-DPE">བོད་ཡིག</a> |
   <span>English</span> |
