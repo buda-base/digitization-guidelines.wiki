@@ -34,7 +34,7 @@
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+) པར་གཅིག་འདེམས། 🡲 ཙི་ཙི་གཡས་ནོན་བྱོས། 🡲 批量转换འདེམས། 🡲 设置ནོན། 🡲 预览背景色འདེམས། 🡲 pick a screen colorསྟེང་ནོན། 🡲 ཚོན་མདོག་འདེམ། 🡲 okནོན།
 
-<img src="https://user-images.githubusercontent.com/42564256/74891741-b134a680-53c2-11ea-9882-cd2ab7fb5831.PNG" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/77492744-458ba080-6e7c-11ea-86e6-e52507bad6d4.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
@@ -240,7 +240,7 @@ archive ཡིག་སྣོད་ 批量转换 ཁ་ཕྱེ་ནས་ས�
 
 ![#f03c15](https://placehold.it/15/1589F0/000000?text=+)设置འདེམས། 🡲 综合སྟེང་ནོན། 🡲 路径སྟེངནོན། 🡲 打开配置文件位置 🡲 (删除-xnview.ini)སྟེང་ནོན། 🡲 重新启动ནོན།
 
-<img src="https://user-images.githubusercontent.com/42564256/74893880-5d2cc080-53c8-11ea-96ea-d52fed5a4f6a.PNG" height="300" width="450" >
+<img src="https://user-images.githubusercontent.com/42564256/77492749-47edfa80-6e7c-11ea-84ed-3185c705a8cf.PNG" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
