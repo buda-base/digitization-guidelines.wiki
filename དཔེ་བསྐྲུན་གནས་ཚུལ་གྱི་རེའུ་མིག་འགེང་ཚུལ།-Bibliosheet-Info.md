@@ -39,7 +39,7 @@
 | --- | ----- |
 | རྒྱབ་ཤ་ཕྱི་ནང་གཉིས་ཀྱི་མཚན་བྱང་མ་འདྲ་བའི་དཔེ་མཚོན། | མཚན་བྱང་རིང་ཐུང་གཉིས། |
 | རྒྱབ་ཤ་ཕྱི་མའི་སྒང་གི་མཚན་བྱང་། | རྒྱབ་ཤ་ནང་མའི་སྒང་གི་མཚན་བྱང་། |
-| <img src="https://user-images.githubusercontent.com/28945342/77027494-58602a00-69d1-11ea-99be-b093afe5d6bf.jpg" height="150" width="280" > | <img src="https://user-images.githubusercontent.com/28945342/77027634-c4db2900-69d1-11ea-8b0a-60217fec43e1.jpg" height="150" width="270" > |
+| <img src="https://user-images.githubusercontent.com/28945342/77027494-58602a00-69d1-11ea-99be-b093afe5d6bf.jpg" height="150" width="290" > | <img src="https://user-images.githubusercontent.com/28945342/77027634-c4db2900-69d1-11ea-8b0a-60217fec43e1.jpg" height="150" width="290" > |
 | རྒྱབ་ཤ་ཕྱི་མའི་སྒང་གི་མཚན་བྱང་། | རྒྱབ་ཤ་ནང་མའི་ཐོག་གི་མཚན་བྱང་། |
 | <img src="https://user-images.githubusercontent.com/28945342/77024175-d1a74f00-69c8-11ea-81eb-1ba1e0d777c6.jpg" height="170" width="280" > | <img src="https://user-images.githubusercontent.com/28945342/77023975-45952780-69c8-11ea-9549-a0f14ab1e627.jpg" height="170" width="270" > |
 
