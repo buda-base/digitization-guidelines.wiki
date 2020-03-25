@@ -42,8 +42,6 @@
 
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/preparation/001.gif" height="500" width="650" >
 
-[དབུ་ལ་འགྲོ།](https://github.com/buda-base/digitization-guidelines/wiki/MPXNView-MP-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BC%8B%E0%BD%A6%E0%BE%9F%E0%BD%84%E0%BD%A6%E0%BC%8D)
-
 </blockquote></details>
 
 ## ཁ༽ ཉར་ཚགས་པར་སྣོད་བཟོ་སྟངས།
@@ -67,7 +65,7 @@
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/common/001.gif" height="500" width="650" >
 
 ༢) ཡིག་སྣོད་འདེམས་སྟངས། <br>
-པར་བཟོ་སྒྲིག་བྱས་རྗེས་ཉར་ཚགས་བྱེད་སའི་པར་སྣོད་archiveའདེམས།
+པར་བཟོ་སྒྲིག་བྱས་རྗེས་ཉར་ཚགས་བྱེད་ས་archiveཞེས་པའི་པར་སྣོད་འདེམས་དགོས།
 
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/common/002.gif" height="500" width="650" >
 
@@ -139,7 +137,7 @@
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/common/008.gif" height="500" width="650" >
 
 ༢) ཚེག་གི་མཐོ་ཚད་དང་བརྒྱ་ཆ་འཕྲི་ཐབས་ཀྱི་རེའུ་མིག <br>
-པར་རིས་གང་རུང་ཞིག་ཡིན་རུང་ཚེག་གི་མཐོ་ཚད་པིག་སེལ་40ཡིན་ཚད་ལྡན་དུ་ངོས་འཛིན་བྱེད། གལ་སྲིད་ཚེག་གི་མཐོ་ཚད་པིག་སེལ་བཞི་བཅུ་ལས་ཆེ་བ་ཡོད་ན་ཆུང་རུ་གཏོང་དགོས། གལ་སྲིད་ཚེག་གི་མཐོ་ཚད་པིག་སེལ་བཞི་བཅུ་ལས་ཆུང་བ་ཡོད་ན་བརྒྱ་ཆ་འཕྲི་མི་དགོས།
+པར་རིས་གང་རུང་ཞིག་ཡིན་རུང་ཚེག་གི་མཐོ་ཚད་པིག་སེལ་40ཚད་ལྡན་དུ་ངོས་འཛིན་བྱེད། གལ་སྲིད་ཚེག་གི་མཐོ་ཚད་པིག་སེལ་བཞི་བཅུ་ལས་ཆེ་བ་ཡོད་ན་ཆུང་རུ་གཏོང་དགོས། དེ་མིན་ཚེག་གི་མཐོ་ཚད་པིག་སེལ་བཞི་བཅུ་ལས་ཆུང་བ་ཡོད་ན་བརྒྱ་ཆ་འཕྲི་མི་དགོས།
 
 <img src="https://user-images.githubusercontent.com/42564256/77399068-99967680-6de3-11ea-980a-8cfc7880c46c.PNG" height="100" width="650" >
 
