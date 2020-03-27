@@ -22,7 +22,7 @@
 | - | - |
 | RFP ཨང་། 付款编码 Request for payment ＃RFP＃ | **
 
-![image](https://user-images.githubusercontent.com/28945342/77714379-de085900-7013-11ea-9008-d3bb514d0dc8.png)
+![image](https://user-images.githubusercontent.com/28945342/77714611-62f37280-7014-11ea-9eb9-e8bed944f95c.png)
 
 | མཁོ་སྒྲུབ་ཨང་། 登记编号 Accession Number | *ALA0010* 
 
