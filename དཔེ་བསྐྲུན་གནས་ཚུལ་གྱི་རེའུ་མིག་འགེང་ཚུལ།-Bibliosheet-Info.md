@@ -18,13 +18,9 @@
 
 ## གཉིས་པ། དཔེ་བསྐྲུན་གནས་ཚུལ། 书目信息 Bibliographic Info
 
-| དན་གྲངས་གོང་མའི་དཀར་ཆག | དཔེ་མཚོན།
-| - | - |
-| RFP ཨང་། 付款编码 Request for payment ＃RFP＃ | **
-
 ![image](https://user-images.githubusercontent.com/28945342/77714611-62f37280-7014-11ea-9eb9-e8bed944f95c.png)
 
-| མཁོ་སྒྲུབ་ཨང་། 登记编号 Accession Number | *ALA0010* 
+![image](https://user-images.githubusercontent.com/28945342/77724616-63006c00-702e-11ea-87e3-b12ddab3d84d.png)
 
 མཁོ་སྒྲུབ་ཨང་གི་མཚོན་དོན་ངོ་སྤྲོད།
 
