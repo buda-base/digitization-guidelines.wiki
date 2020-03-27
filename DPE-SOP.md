@@ -7,7 +7,7 @@
 ### ལྔ་བ། དན་གྲངས་གོང་མ་འགེང་བ།
 ### དྲུག་པ། བཤེར་ཆས་ཀྱི་སྒྲིག་འགོད་གྲ་སྒྲིག
 ### བདུན་པ། བཤེར་འབེབས་དངོས།
-### བརྒྱད་པ། Archive ཉར་ཚགས་པར་སྣོད་བཟོ་བ།
+### [བརྒྱད་པ། Archive ཉར་ཚགས་པར་སྣོད་བཟོ་བ།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BD%91%E0%BC%8B%E0%BD%94%E0%BC%8D-Archive-%E0%BD%89%E0%BD%A2%E0%BC%8B%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BC%8B%E0%BD%96%E0%BC%8D)
 ### དགུ་བ། web images དྲ་སྤེལ་པར་སྣོད་བཟོ་བ།
 ### བཅུ་བ། བརྩམས་ཆོས་པར་སྣོད་ཉར་ཚགས།
 
