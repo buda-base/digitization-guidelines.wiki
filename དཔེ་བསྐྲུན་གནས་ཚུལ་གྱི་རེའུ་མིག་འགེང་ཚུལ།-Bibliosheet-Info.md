@@ -4,8 +4,8 @@
 
 ## དང་བོ། ལས་གཞི་གནས་ཚུལ།  项目信息 Program Info
 
-| དན་གྲངས་གོང་མ། | དཔེ་མཚོན་ཁག
-| ----- | -----|
+| དན་གྲངས་གོང་མའི་དཀར་ཆག | དཔེ་མཚོན་ཁག |
+| ---------------- | -------------------|
 | དཔེ་ཆ་དེ་མཁོ་སྒྲུབ་བྱེད་མཁན་མིའི་གྲངས། 收购书籍人员数量# # of Persons Involved in Acquisition | *མི་གཉིས།*
 | ཕོ་མོ། 性别 Gender  (F/M) | *ཕོ་གཉིས།*
 | ལོ་ ༡༨ ལོན་ཡོད་མེད། 是否未成年 Younger than 18 (Y/N) | *ལོ་ ༡༨ ལ་སོན་འདུག*
@@ -18,9 +18,11 @@
 
 ## གཉིས་པ། དཔེ་བསྐྲུན་གནས་ཚུལ། 书目信息 Bibliographic Info
 
-དན་གྲངས་གོང་མ།  དཔེ་མཚོན།
+| དན་གྲངས་གོང་མའི་དཀར་ཆག | དཔེ་མཚོན།
+| - | - |
+| RFP ཨང་། 付款编码 Request for payment ＃RFP＃ | **
 
-![image](https://user-images.githubusercontent.com/28945342/77711392-cfb63f00-700b-11ea-9795-6ee5c6d99ecc.png)
+![image](https://user-images.githubusercontent.com/28945342/77714379-de085900-7013-11ea-9008-d3bb514d0dc8.png)
 
 | མཁོ་སྒྲུབ་ཨང་། 登记编号 Accession Number | *ALA0010* 
 
@@ -134,5 +136,3 @@
 | པོད་ ༢ པའི་ཤོག་གྲངས། 第2卷页数 VOL2）Pages (Vol2) | *243*
 
 གཞན་ལ་འང་དེ་བཞིན་བྱའོ།།
-
-![image](https://user-images.githubusercontent.com/28945342/77709980-bc08d980-7007-11ea-8ee3-f742a314a1b9.png)
