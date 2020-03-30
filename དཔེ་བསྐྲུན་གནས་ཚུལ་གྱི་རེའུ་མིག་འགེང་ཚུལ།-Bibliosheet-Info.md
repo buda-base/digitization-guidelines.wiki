@@ -167,7 +167,7 @@
 
 ![image](https://user-images.githubusercontent.com/28945342/77892652-86811c00-72a5-11ea-99f0-838964da5cbc.png)
 
-འདིར་དཔེ་དེའི་ཐོག་མའི་པར་མ་གང་ཡིན་འབྲི་དགོས། ཤིང་པར། ལྕགས་པར། བྲིས་མ། ལྟ་བུ།
+འདིར་དཔེ་ཆ་དེའི་ཐོག་མའི་པར་མ་གང་ཡིན་འབྲི་དགོས། ཤིང་པར། ལྕགས་པར། བྲིས་མ། ལྟ་བུ།
 
 ![image](https://user-images.githubusercontent.com/28945342/77893220-38204d00-72a6-11ea-81fb-b7b7dc9af6a0.png)
 
@@ -182,6 +182,18 @@
 ![image](https://user-images.githubusercontent.com/28945342/77894146-78cc9600-72a7-11ea-9ceb-7ac30e44d8ca.png)
 
 དཔེ་ཆ་དེའི་དཀྱུས་ཚད་དང་ཞེང་ཚད་འཇལ་རྗེས་འདིར་འབྲི་དགོས།
+
+![image](https://user-images.githubusercontent.com/28945342/77899310-1bd4de00-72af-11ea-8daf-29ccad8c3d88.png)
+
+百度 ཀྱི་ས་བཀྲའི་ནང་བལྟས་ཏེ་དེའི་ནང་ས་གནས་དེའི་མིང་གང་བྲིས་པ་དེ་འབྲི་དགོས།
+
+![image](https://user-images.githubusercontent.com/28945342/77899724-91d94500-72af-11ea-9718-ab69902b523f.png)
+
+ཡིན་དང་མིན་གཉིས་ཀྱི་གང་རུང་བྲིས་པས་ཆོག
+
+![image](https://user-images.githubusercontent.com/28945342/77900178-3e1b2b80-72b0-11ea-8d3d-cf2aaa7a7aa2.png)
+
+དེང་རབས་དེབ་གཟུགས་ཡིན་ན་དེའི་དཔེ་རྟགས་ཨང་འབྲི་དགོས།
 
 
 
