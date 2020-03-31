@@ -5,7 +5,7 @@
 ### གསུམ་པ། བཤེར་བྱའི་དཔེ་ཆ་གྲ་སྒྲིག
 ### བཞི་བ། པར་སྣོད་དང་དན་གྲངས་གོང་མ་གྲ་སྒྲིག
 ### ལྔ་བ། དན་གྲངས་གོང་མ་འགེང་བ།
-### དྲུག་པ། བཤེར་ཆས་ཀྱི་སྒྲིག་འགོད་གྲ་སྒྲིག
+### [དྲུག་པ། བཤེར་ཆས་ཀྱི་སྒྲིག་འགོད་གྲ་སྒྲིག](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%91%E0%BE%B2%E0%BD%B4%E0%BD%82%E0%BC%8B%E0%BD%94%E0%BC%8D-%E0%BD%96%E0%BD%A4%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8B%E0%BD%80%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%82%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%82%E0%BE%B2%E0%BC%8B%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82)
 ### བདུན་པ། བཤེར་འབེབས་དངོས།
 ### [བརྒྱད་པ། Archive ཉར་ཚགས་པར་སྣོད་བཟོ་བ།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BD%91%E0%BC%8B%E0%BD%94%E0%BC%8D-Archive-%E0%BD%89%E0%BD%A2%E0%BC%8B%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BC%8B%E0%BD%96%E0%BC%8D)
 ### [དགུ་བ། web images དྲ་སྤེལ་པར་སྣོད་བཟོ་བ།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%91%E0%BD%82%E0%BD%B4%E0%BC%8B%E0%BD%96%E0%BC%8D-web-images-%E0%BD%91%E0%BE%B2%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BC%8B%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BC%8B%E0%BD%96%E0%BC%8D)
