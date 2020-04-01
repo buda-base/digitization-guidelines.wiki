@@ -1,7 +1,7 @@
 ## བཤེར་འབེབས་པའི་ལག་ལེན་གྱི་གོ་རིམ། (fi-7160)
 
 ### [དང་པོ། ཉེར་མཁོ་གྲ་སྒྲིག](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%91%E0%BD%84%E0%BC%8B%E0%BD%94%E0%BD%BC%E0%BC%8D-%E0%BD%89%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%98%E0%BD%81%E0%BD%BC%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BE%B2%E0%BC%8B%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82)
-### གཉིས་པ། དཔེ་ཆ་མཁོ་སྒྲུབ།
+### [གཉིས་པ། དཔེ་ཆ་མཁོ་སྒྲུབ།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%82%E0%BD%89%E0%BD%B2%E0%BD%A6%E0%BC%8B%E0%BD%94%E0%BC%8D-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%86%E0%BC%8B%E0%BD%98%E0%BD%81%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B4%E0%BD%96%E0%BC%8D)
 ### གསུམ་པ། བཤེར་བྱའི་དཔེ་ཆ་གྲ་སྒྲིག
 ### བཞི་བ། པར་སྣོད་དང་དན་གྲངས་གོང་མ་གྲ་སྒྲིག
 ### ལྔ་བ། དན་གྲངས་གོང་མ་འགེང་བ།
