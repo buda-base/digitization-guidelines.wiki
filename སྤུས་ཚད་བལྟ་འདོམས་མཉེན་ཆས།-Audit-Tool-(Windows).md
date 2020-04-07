@@ -46,9 +46,9 @@
 
 </blockquote></details>
 
-### ༤. སྤུས་ཚད་བལྟ་འདོམས་མཉེན་ཆས་ནང་འཇུག Audit tool installation
+### ༤. སྤུས་ཚད་བལྟ་འདོམས་མཉེན་ཆས་ནང་འཇུག 
 
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 安装སྟེང་ནོན། 🡲 关闭ནོན།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) PS c:\users\XXXX\Desktop\audit-test-shell-0.9-SNAPSHOT-1🡲 audit-tool-config.ps1འདེམས། 🡲 Enterནོན། 🡲 Run Onceནོན། 🡲Enterནོན། 🡲 Enterནོན།
 
 <img src="https://user-images.githubusercontent.com/42564256/78622451-c18fda80-78b7-11ea-86a0-28383b540a00.png" height="440" width="500" > <br/>
 
@@ -78,7 +78,7 @@
 
 ### ༥. བཀོལ་སྤྱོད་དངོས་གཞི། 
 
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 浏览སྟེང་ནོན། 🡲 📂AB12འདེམས། 🡲 📂sourceསྟེང་ནོན། 🡲 📂01སྟེང་ནོན། 🡲确定སྟེང་ནོན།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) PS c:\users\XXXX\Desktop\audit-test-shell-0.9-SNAPSHOT-1🡲 .\audittool.ps1 c:\users\XXXX\Desktop\254NT5687🡲 Enterནོན། 🡲 Run Onceནོན། 
 
 <img src="https://user-images.githubusercontent.com/42564256/78622457-c3f23480-78b7-11ea-96d0-b6598e39ad27.png" height="440" width="500" > <br/>
 
