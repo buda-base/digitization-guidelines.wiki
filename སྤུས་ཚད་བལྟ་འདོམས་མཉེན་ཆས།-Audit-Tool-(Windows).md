@@ -96,7 +96,7 @@
 
 ### ༦. སྤུས་ཚད་ལ་བལྟ་བ། 
 
-![#f03c15](https://placehold.it/15/1589F0/000000?text=+) ScandAll-Proཁ་ཕྱེ། 🡲 <img src="https://user-images.githubusercontent.com/42564256/75003831-275d0a00-54a4-11ea-8662-56c5b6192279.PNG" height="20" width="20" >སྟེང་ནོན། 🡲 浏览སྟེང་ནོན། 🡲 📂AB12འདེམས། 🡲 📂sourceསྟེང་ནོན། 🡲 📂01སྟེང་ནོན། 🡲确定སྟེང་ནོན།
+![#f03c15](https://placehold.it/15/1589F0/000000?text=+) གློག་ཀླད། 🡲 C driveསྟེང་ནོན། 🡲 用户སྟེང་ནོན། 🡲 XXXXའདེམས། 🡲 📂audit-test-log 🡲 .csv སྟེང་ནོན།
 
 <img src="https://user-images.githubusercontent.com/42564256/78622464-c6ed2500-78b7-11ea-838c-298770ae331f.png" height="440" width="500" > <br/>
 
@@ -125,8 +125,5 @@
 4. ཚོག་མདོག་ཟིང་སྐྱ་ཅན་གྱི་སྒམ་ནང་དུ་ཡོད་པ་ནི་ནོར་འཁྲུལ་ཅན་གྱི་བཤེར་པར་ཡོད་སའི་པར་སྣོད་དང་། བཤེར་པར་ཨང་གྲངས། ནོར་འཁྲུལ་གང་ཡིན་ཁ་གསལ་བཅས་བཀོད་ཡོད།
 
 <img src="https://user-images.githubusercontent.com/42564256/78624523-690f0c00-78bc-11ea-886a-0cf91a0c1a70.png" height="420" width="600" > <br/>
-
-
-
 
 </blockquote></details>
