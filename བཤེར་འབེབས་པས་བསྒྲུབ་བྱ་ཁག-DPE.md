@@ -16,6 +16,8 @@
 ### [དགུ་བ། web images དྲ་སྤེལ་པར་སྣོད་བཟོ་བ།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%91%E0%BD%82%E0%BD%B4%E0%BC%8B%E0%BD%96%E0%BC%8D-web-images-%E0%BD%91%E0%BE%B2%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BD%BA%E0%BD%A3%E0%BC%8B%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%96%E0%BD%9F%E0%BD%BC%E0%BC%8B%E0%BD%96%E0%BC%8D)
 ### [བཅུ་བ། བརྩམས་ཆོས་པར་སྣོད་རྩིས་འབུལ་དང་ཉར་ཚགས།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%96%E0%BD%85%E0%BD%B4%E0%BC%8B%E0%BD%96%E0%BC%8D-%E0%BD%96%E0%BD%A2%E0%BE%A9%E0%BD%98%E0%BD%A6%E0%BC%8B%E0%BD%86%E0%BD%BC%E0%BD%A6%E0%BC%8B%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%A2%E0%BE%A9%E0%BD%B2%E0%BD%A6%E0%BC%8B%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8B%E0%BD%89%E0%BD%A2%E0%BC%8B%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BC%8D)
 
+## བཤེར་འབེབས་པས་ངེས་པར་ཤེས་དགོས་པ་ཁག་གི་རྒྱས་བཤད།
+
 1. [ཚོགས་པའི་དམིགས་ཡུལ་དང་ལས་གཞིའི་ངོ་སྤྲོད།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%9A%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%94%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%91%E0%BD%98%E0%BD%B2%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%A1%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8B%E0%BD%A3%E0%BD%A6%E0%BC%8B%E0%BD%82%E0%BD%9E%E0%BD%B2%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%84%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91%E0%BC%8D)
 1. [ཨང་བསྒྱུར་གྱི་ཚད་གཞི།](https://github.com/buda-base/digitization-guidelines/wiki/Image-standards)
 1. [གདམ་གསེས་ཀྱི་སྐོར། སྒྲིག་འཕྲོ་ཡིན།](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%82%E0%BD%91%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%BA%E0%BD%A6%E0%BC%8D#%E0%BD%82%E0%BD%91%E0%BD%98%E0%BD%82%E0%BD%A6%E0%BD%BA%E0%BD%A6)
