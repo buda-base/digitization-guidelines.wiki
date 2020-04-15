@@ -15,4 +15,5 @@ To create the desktop app for oTranscribe run the following command
 ### 3. Upload audio or video
 ### 4. Transcribe
 ### 5. Insert timeline
-### 6. Export
+### 6. Align with root text
+### 7. Export
