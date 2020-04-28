@@ -4,7 +4,7 @@
   <a href="https://github.com/buda-base/digitization-guidelines/wiki/%E6%A0%87%E5%87%86%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B(DPE)">简体中文</a>
 
 ## Standard Operation Procedure for DPE
-<img src="https://user-images.githubusercontent.com/42564256/80352959-3b0f5d00-88a7-11ea-882d-21f4adaa7a53.PNG" height="200" width="650" >
+<img src="https://user-images.githubusercontent.com/42564256/80437681-c97df000-8934-11ea-8e4a-3039d58490e8.png" height="200" width="650" >
 
 For the scanning, very clear and simple SOP is ready for the download. DPE download and print the [SOP](https://github.com/buda-base/digitization-guidelines/files/4536944/DPE.SOP.pdf) on A3 size paper. Follow the SOP by tick the checkboxes. Detail explanation with gif is available in the following section for references.
 
