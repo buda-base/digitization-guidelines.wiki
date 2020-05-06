@@ -56,9 +56,9 @@ SOP Files |
     <td><img src="https://user-images.githubusercontent.com/42564256/81134032-fa3dd500-8f85-11ea-8651-2d5c467642d2.PNG" height="170" width="220" ></td>
     <td><img src="https://user-images.githubusercontent.com/42564256/81134844-98cb3580-8f88-11ea-9f9d-6ac1da44e627.PNG" height="170" width="220" > </td>
      <tr>
-    <td>7.Tibetan Pecha</td>
-    <td>8.Modern book(Full color pages)</td>
-    <td>9.Modern book ( Mixed color)</td>
+    <td>10.Tibetan Pecha</td>
+    <td>11.Modern book(Full color pages)</td>
+    <td>12.Modern book ( Mixed color)</td>
     </tr>
 <table>
 
