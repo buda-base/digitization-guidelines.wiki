@@ -6,7 +6,13 @@
 ## Standard Operation Procedure for DPE
 <img src="https://user-images.githubusercontent.com/42564256/80438231-4198e580-8936-11ea-8d36-31707d375b3e.png" height="200" width="650" >
 
-For the scanning, very clear and simple SOP is ready for the download. DPE download and print the [SOP](https://github.com/buda-base/digitization-guidelines/files/4572683/DPE.SOP.pdf) on A3 size paper. Follow the SOP by tick the checkboxes. Detail explanation with gif is available in the following section for references.
+For the scanning, very clear and simple SOP is ready for the download. DPE download and print the SOP on A4 size paper. Follow the SOP by tick the checkboxes. Detail explanation with gif is available in the following section for references.
+
+SOP download links
+SOP Files |  
+-------|
+[DPE SOP Using Fijitsu scanner(fi-7160)](https://github.com/buda-base/digitization-guidelines/files/4584528/DPE.SOP.Using.fi-7160.Scanner.pdf)|
+[DPE SOP Receive files from other people](https://github.com/buda-base/digitization-guidelines/files/4584529/DPE.SOP.Files.received.from.others.pdf)|
 
 ### [1. Requirements](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%91%E0%BD%84%E0%BC%8B%E0%BD%94%E0%BD%BC%E0%BC%8D-%E0%BD%89%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%98%E0%BD%81%E0%BD%BC%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BE%B2%E0%BC%8B%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82)
 ### [2.Selection](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%82%E0%BD%89%E0%BD%B2%E0%BD%A6%E0%BC%8B%E0%BD%94%E0%BC%8D-%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%86%E0%BC%8B%E0%BD%98%E0%BD%81%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B4%E0%BD%96%E0%BC%8D)
