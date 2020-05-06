@@ -16,6 +16,56 @@ The following four softwares required to run the DPE training.
 
 #### Hardwares
 1. 2 hardcopies of DPE SOP
+Download, print and laminate the SOP. 
+
+SOP Files |  
+-------|
+[DPE SOP Using Fijitsu scanner(fi-7160)](https://github.com/buda-base/digitization-guidelines/files/4584528/DPE.SOP.Using.fi-7160.Scanner.pdf)|
+[DPE SOP Receive files from other people](https://github.com/buda-base/digitization-guidelines/files/4584529/DPE.SOP.Files.received.from.others.pdf)|
+
+<table>
+<tr>
+    <td><img src="https://user-images.githubusercontent.com/42564256/77605880-fa8f8d00-6f50-11ea-96d0-cb42d38a5d2f.jpg" height="170" width="220" ></td>
+    <td><img src="https://user-images.githubusercontent.com/42564256/77602360-3e31c900-6f48-11ea-9b9c-b700892d45dc.jpg" height="170" width="220" ></td>
+    <td><img src="https://user-images.githubusercontent.com/42564256/77604538-b64ebd80-6f4d-11ea-8d3d-4e59851ba726.jpg" height="170" width="220" > </td>
+     <tr>
+    <td>1.Computer</td>
+    <td>2.Scanner</td>
+    <td>3.Paper cutter</td>
+    </tr>
+<tr>
+    <td><img src="https://user-images.githubusercontent.com/42564256/77604539-b77fea80-6f4d-11ea-984a-7e1cf3076d38.png" height="170" width="220" ></td>
+    <td><img src="https://user-images.githubusercontent.com/42564256/77603473-290a6980-6f4b-11ea-8c8c-12ff084cc2f3.png" height="170" width="220" ></td>
+    <td><img src="https://user-images.githubusercontent.com/42564256/77602776-476f6580-6f49-11ea-9f63-7640c974b99a.jpg" height="170" width="220" > </td>
+     <tr>
+    <td>4.Cutting board</td>
+    <td>5.Scale</td>
+    <td>6.hard disk</td>
+    </tr>
+<tr>
+    <td><img src="https://user-images.githubusercontent.com/42564256/77605929-2579e100-6f51-11ea-9a2c-4f3e49a37bc3.jpg" height="170" width="220" ></td>
+    <td><img src="https://user-images.githubusercontent.com/42564256/81134752-49850500-8f88-11ea-8046-9821447696b7.jpg" height="170" width="220" ></td>
+    <td><img src="https://user-images.githubusercontent.com/42564256/81134486-7dabf600-8f87-11ea-923b-54d84cbac09c.jpg" height="170" width="220" > </td>
+     <tr>
+    <td>7.Cotton clothe</td>
+    <td>8.Pen</td>
+    <td>9.SOP hard copy</td>
+    </tr>
+<tr>
+    <td><img src="https://user-images.githubusercontent.com/42564256/80945919-7b2e8c80-8e1f-11ea-9393-cbe1bda366c2.jpg" height="170" width="220" ></td>
+    <td><img src="https://user-images.githubusercontent.com/42564256/81134032-fa3dd500-8f85-11ea-8651-2d5c467642d2.PNG" height="170" width="220" ></td>
+    <td><img src="https://user-images.githubusercontent.com/42564256/81134844-98cb3580-8f88-11ea-9f9d-6ac1da44e627.PNG" height="170" width="220" > </td>
+     <tr>
+    <td>7.Tibetan Pecha (black& white pages, color pages)</td>
+    <td>8.Modern book(Full color pages)</td>
+    <td>9.Modern book (black& white pages, color pages)</td>
+    </tr>
+
+
+
+<table>
+
+
 1. Computer
 <img src="https://user-images.githubusercontent.com/42564256/77605880-fa8f8d00-6f50-11ea-96d0-cb42d38a5d2f.jpg" height="220" width="270" >
 
