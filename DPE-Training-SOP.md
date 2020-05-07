@@ -20,8 +20,8 @@ Download, print and laminate the SOP.
 
 SOP Files |  
 -------|
-[DPE SOP Using Fijitsu scanner(fi-7160)](https://github.com/buda-base/digitization-guidelines/files/4584528/DPE.SOP.Using.fi-7160.Scanner.pdf)|
-[DPE SOP Receive files from other people](https://github.com/buda-base/digitization-guidelines/files/4584529/DPE.SOP.Files.received.from.others.pdf)|
+[DPE SOP Using Fijitsu scanner(fi-7160)](https://github.com/buda-base/digitization-guidelines/files/4590350/DPE.SOP.using.fi-7160.scanner.pdf)|
+[DPE SOP Receive files from other people](https://github.com/buda-base/digitization-guidelines/files/4590351/DPE.SOP.files.receive.from.other.people.pdf)|
 
 <table>
 <tr>
