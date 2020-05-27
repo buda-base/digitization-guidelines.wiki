@@ -6,7 +6,7 @@
 ## Standard Operation Procedure for DPE
 <img src="https://user-images.githubusercontent.com/42564256/80438231-4198e580-8936-11ea-8d36-31707d375b3e.png" height="200" width="650" >
 
-For the scanning, very clear and simple SOP is ready for the download. DPE download and print the SOP on A4 size paper. Follow the SOP by tick the checkboxes. Detail explanation with gif is available in the following section for references.
+For the scanning, very clear and simple SOP is ready to download. Download and print the DPE SOP on A4 size paper. Follow the SOP by tick the checkboxes. Detail explanation with gif is available in the following section for references.
 
 SOP download links
 SOP Files |  
