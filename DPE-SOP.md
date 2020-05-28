@@ -11,7 +11,7 @@ For the scanning, very clear and simple SOP is ready to download. Download and p
 SOP download links
 SOP Files |  
 -------|
-[DPE SOP Using Fijitsu scanner(fi-7160)](https://github.com/buda-base/digitization-guidelines/files/4692808/DPE.SOP.Using.Fijitsu.Scanner.fi-7160.English.pdf)|
+[DPE SOP Using Fijitsu scanner(fi-7160)](https://github.com/buda-base/digitization-guidelines/files/4692819/DPE.SOP.Using.Fijitsu.Scanner.fi-7160.English.pdf)|
 [DPE SOP Receive files from other people](https://github.com/buda-base/digitization-guidelines/files/4692809/DPE.SOP.Receive.files.from.other.people.English.pdf)|
 
 ### [1. Requirements](https://github.com/buda-base/digitization-guidelines/wiki/%E0%BD%91%E0%BD%84%E0%BC%8B%E0%BD%94%E0%BD%BC%E0%BC%8D-%E0%BD%89%E0%BD%BA%E0%BD%A2%E0%BC%8B%E0%BD%98%E0%BD%81%E0%BD%BC%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%82%E0%BE%B2%E0%BC%8B%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%B2%E0%BD%82)
