@@ -24,15 +24,15 @@ Must fill the bibliographical info sheet for each work. Check for import tips ho
 | RFPཨང་། 付款编码 Request for payment＃RFP＃ | *?*
 | མཆན། 备注 Note | 
 
-**In Note section** `Example, The librarian not allow us to write the name of the library. Write any inforamation related to above mentioned topics.
+In note section: Example, The librarian not allow us to write the name of the library. Write any inforamation related to above mentioned topics.
 
 ![image](https://user-images.githubusercontent.com/28945342/77724758-b672ba00-702e-11ea-9284-bdc6f9e098ff.png)
 
-Accession Number
-`A temporary unique identifier that give to each work during the scanning process.` 
+Accession Number:
+A temporary unique identifier that give to each work during the scanning process.
 For example, in the accession number DE0012, 
-- D represents the FR 
-- E represents a DPE from their team, 
+- D represents the FR. 
+- E represents a DPE from their team. 
 - 12 is the 12th work that was digitized by that DPE. Note that 4 digits have to be use, so 12 is written 0012.
 
 </blockquote></details>
@@ -45,7 +45,7 @@ For example, in the accession number DE0012,
 
 <details><summary>Read more......</summary><blockquote>
 
-`དཔེ་ཆ་སོ་སོའི་མཚན་བྱང་ངོས་འཛིན་ཐད་ནོར་འཛོལ་འབྱུང་སྲིད་པའི་གནད་དོན་འགའ། སྤྱིར་དཔེ་ཆ་གཅིག་གི་སྒང་ལ་མཚན་བྱང་མ་འདྲ་བ་རྒྱས་བསྡུས་དུ་མ་ཡོད་སྲིད་དེ། དཔེར་ན། དེབ་གཟུགས་ཅན་གྱི་དཔེ་ཆ་ཁག་ལ་རྒྱབ་ཤ་ཕྱི་མ་དང་ནང་མའི་སྒང་གི་མཚན་བྱང་བཅས་གཉིས་རེ་ཡོད་པ་ཡོངས་གྲགས་ལྟ་བུ་རེད། རྒྱབ་ཤ་ཕྱི་ནང་གི་མཚན་བྱང་གཉིས་ཀྱི་གཅིག་རྒྱས་པ་དང་གཞན་དེའི་བསྡུས་མིང་རེ་འབྲི་སྲོལ་ཡོད། དཔེ་ཆ་རང་གི་སྟེང་མ་བྲིས་རུང་ཡོངས་གྲགས་ཀྱིས་འབོད་པའི་དཔེ་ཆའི་མིང་ཡང་ཡོད། སྲོལ་རྒྱུན་དཔེ་ཆ་འགའ་རེའི་མཚན་བྱང་དེ་ཤོག་ངོས་ཐ་མའི་མཛད་བྱང་བཀོད་པ་མ་གཏོགས་ཤོག་ངོས་དང་བོའི་སྒང་བྲིས་མེད་པ་འང་ཡོད།` `དཔེར་ན།` **བྱང་ཆུབ་ལམ་གྱི་རིམ་པ་བཞུགས་སོ།།** **ལམ་རིམ།** `རྒྱུན་ལྡན་གྱིས་འབོད་མིང་།` **ལམ་རིམ་ཆེན་མོ།** **རྗེ་ལམ་རིམ་ཆེན་མོ།** `སོགས་ལྟ་བུ།`  IT is possible that work or text can have long and short title. For example, modern books do have a title on the front cover page and one more on the first page of the book. Among these two title, one is long and other one short. There is another possiblility is that public title as public called it title which is not on any part of the book. In many Tibetan traditional Pecha 
+It is possible that work or text can have long and short title. For example, modern books do have a title on the front cover page and one more on the first page of the book. Among these two title, one is long and other one short. There is another possiblility is that public title as public called a title which is not on the book. In some Tibetan traditional Pecha the title is mentioned in last page rather than first page of Pecha. For example. **བྱང་ཆུབ་ལམ་གྱི་རིམ་པ་བཞུགས་སོ།།** **ལམ་རིམ།** **ལམ་རིམ་ཆེན་མོ།** **རྗེ་ལམ་རིམ་ཆེན་མོ།**
 | མཚན་བྱང་། 标题 Title | *མགོན་པོའི་ཆོ་གའི་འདོན་སྒྲིགས་རི་ཁྲོད་པའི་ཚོགས་འདོན་བཞིན་ནག་འགྲོས་སུ་བཀོད་པ་བཞུག་སོ།།*
 | --- | ----- |
 | རྒྱབ་ཤ་ཕྱི་ནང་གཉིས་ཀྱི་མཚན་བྱང་མ་འདྲ་བའི་དཔེ་མཚོན། | མཚན་བྱང་རིང་ཐུང་གཉིས། |
@@ -56,9 +56,9 @@ For example, in the accession number DE0012,
 
 </blockquote></details>
 
-## གཉིས་པ། བརྩམས་ཆོས་དང་འབྲེལ་བའི་གནས་ཚུལ། Work info
+## 2. Work information
 
-![#f01c12](https://placehold.it/15/1589F0/000000?text=+) མདོར་བསྟན། སྤྱིའི་བརྩམས་ཆོས་དང་དངོས་སུ་འབྲེལ་བའི་དན་གྲངས་གོང་མའི་རེའུ་མིག་འགེང་སྐབས་ཆད་མི་རུང་བ་དང་གདམ་གསེས་བྱ་ཆོག་པའི་རིགས་གཉིས་མ་ནོར་བར་འགེང་དགོས།
+![#f01c12](https://placehold.it/15/1589F0/000000?text=+) སྤྱིའི་བརྩམས་ཆོས་དང་དངོས་སུ་འབྲེལ་བའི་དན་གྲངས་གོང་མའི་རེའུ་མིག་འགེང་སྐབས་ཆད་མི་རུང་བ་དང་གདམ་གསེས་བྱ་ཆོག་པའི་རིགས་གཉིས་མ་ནོར་བར་འགེང་དགོས།
 
 <img src="https://user-images.githubusercontent.com/28945342/77980168-35bb0300-7339-11ea-9939-279a50c4b330.png" height="300" width="450" >
 
