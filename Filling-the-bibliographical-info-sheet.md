@@ -1,14 +1,14 @@
- Download [Bibliographical info sheet](https://github.com/buda-base/digitization-guidelines/files/4654363/Biblipgraphic.Info.Sheet.xlsx) on your desktop and make a copy of it whenever you need it.
+ Download [Bibliographic info sheet](https://github.com/buda-base/digitization-guidelines/files/4654363/Biblipgraphic.Info.Sheet.xlsx) on your desktop and make a copy of it whenever you need it.
 ## 1. DPE related information 
 
 ![#f01c12](https://placehold.it/15/1589F0/000000?text=+) 
-Must fill the bibliographical info sheet for each work. Check for import tips how to fill the form.
+Must fill the bibliographic info sheet for each work. Check for import tips how to fill the form.
 
 <img src="https://user-images.githubusercontent.com/28945342/77977564-998dfd80-7332-11ea-993b-1383b06b3e3d.png" height="300" width="450" >
 
 <details><summary>Read more.......</summary><blockquote>
 
-## དང་བོ། བཤེར་འབེབས་ལས་གཞིའི་གནས་ཚུལ།  项目信息 Program Info
+### A) Program Information
 
 | Items | Examples |
 | ---------------- | -------------------|
@@ -35,9 +35,7 @@ For example, in the accession number DE0012,
 - E represents a DPE from their team. 
 - 12 is the 12th work that was digitized by that DPE. Note that 4 digits have to be use, so 12 is written 0012.
 
-</blockquote></details>
-
-### Book title
+### B) Book title
 
 ![#f01c12](https://placehold.it/15/1589F0/000000?text=+) Sometime it is difficult to find the title of the book for some Tibetan tranditional Pecha and also confused with the long and short titles. Check for the detail information below.
 
@@ -53,47 +51,49 @@ It is possible that work or text can have long and short title. For example, mod
 | <img src="https://user-images.githubusercontent.com/28945342/77978887-bd067780-7335-11ea-984a-2874960b746e.png" height="140" width="280" > | <img src="https://user-images.githubusercontent.com/28945342/77979062-37cf9280-7336-11ea-93d7-10794787156a.png" height="140" width="280" > |
 | རྒྱབ་ཤ་ཕྱི་མའི་སྒང་གི་མཚན་བྱང་། | རྒྱབ་ཤ་ནང་མའི་ཐོག་གི་མཚན་བྱང་། |
 | <img src="https://user-images.githubusercontent.com/28945342/77024175-d1a74f00-69c8-11ea-81eb-1ba1e0d777c6.jpg" height="140" width="270" > | <img src="https://user-images.githubusercontent.com/28945342/77023975-45952780-69c8-11ea-9549-a0f14ab1e627.jpg" height="140" width="260" > |
-
+</blockquote></details>
 </blockquote></details>
 
 ## 2. Work information
 
-![#f01c12](https://placehold.it/15/1589F0/000000?text=+) སྤྱིའི་བརྩམས་ཆོས་དང་དངོས་སུ་འབྲེལ་བའི་དན་གྲངས་གོང་མའི་རེའུ་མིག་འགེང་སྐབས་ཆད་མི་རུང་བ་དང་གདམ་གསེས་བྱ་ཆོག་པའི་རིགས་གཉིས་མ་ནོར་བར་འགེང་དགོས།
+![#f01c12](https://placehold.it/15/1589F0/000000?text=+)  There are informations have to fill and others which need to fill if the infomation is available while filling the bibliographic info sheet.
 
 <img src="https://user-images.githubusercontent.com/28945342/77980168-35bb0300-7339-11ea-9939-279a50c4b330.png" height="300" width="450" >
 
 <details><summary>རྒྱས་བཤད།</summary><blockquote>
 
-### ཀ མཚན་བྱང་འབྲི་ཚུལ་དཔེ་མཚོན་དང་བཅས་ཏེ་ངོ་སྤྲོད་པ།
+### A) How to fill the book title information.
+
+If there are several title available to a work or text, then write the commonly used one. For example, སྤྱོད་འཇུག(Bodhicharyavatara)has several title and among those commonly used one is སྤྱོད་འཇུག(Bodhichryavatara) and fill the bibliographic info sheet with this title. 
 
 ![image](https://user-images.githubusercontent.com/28945342/77869895-992e2d80-7272-11ea-831d-f22d45bfd317.png)
 
-འདིར་ཡོངས་སུ་གྲགས་པའི་དཔེ་ཆ་དེའི་མཚན་བྱང་འབྲི་དགོས། དཔེར་ན། སྤྱོད་འཇུག་ལ་མཚན་བྱང་རྒྱས་བསྡུས་སྣ་ཚོགས་ཤིག་ཡོད་མོད། ཡོངས་གྲགས་ཀྱི་མཚན་བྱང་སྤྱོད་འཇུག་ཡིན་སྟབས་སྤྱོད་འཇུག་བྲིས་པ་ལྟར།
+Meanwhile we have to clearly mention the commonly used title is the title on the front book cover page or first page of the book.
 
 ![image](https://user-images.githubusercontent.com/28945342/77870405-e8c12900-7273-11ea-8955-aa4b02268fc5.png)
 
-འདིའི་ནང་གོང་གི་ཡོངས་གྲགས་ཀྱི་མཚན་བྱང་ཟེར་བ་དེ་རྒྱབ་ཤ་ཕྱི་མ་དང་ནང་མ་སོགས་གང་ལ་བྲིས་པའི་མཚན་བྱང་ཡིན་མིན་འབྲི་དགོས། དེའི་ཕྱིར་འདིར་ *ཡོངས་གྲགས་* ཞེས་བྲིས་ཡོད།
+སྤྱོད་འཇུག་གིདཔེ་ཆ་དེའི་རྒྱབ་ཤ་ནང་མར་བྲིས་པའི་མཚན་བྱང་། དེ་བཞིན་རང་གིས་སྒྲིག་བཞིན་པའི་དཔེ་ཆ་དེ་ལ་འང་དེ་བཞིན་སྒྲིག Here is one example of Bodhicharyavatara fisrt
 
 ![image](https://user-images.githubusercontent.com/28945342/77870932-50c43f00-7275-11ea-80b6-6937d31e04a4.png)
 
-སྤྱོད་འཇུག་གིདཔེ་ཆ་དེའི་རྒྱབ་ཤ་ནང་མར་བྲིས་པའི་མཚན་བྱང་། དེ་བཞིན་རང་གིས་སྒྲིག་བཞིན་པའི་དཔེ་ཆ་དེ་ལ་འང་དེ་བཞིན་སྒྲིག
-
-![image](https://user-images.githubusercontent.com/28945342/77871349-6dad4200-7276-11ea-835f-2c0f984b3113.png)
-
 དཔེ་ཆ་དེ་རྒྱ་དཔེ་བོད་དཔེ་གང་ཡིན་རུང་དེའི་དབུ་རུ་རྒྱ་གར་སྐད་དུ་འམ་ལེགས་སྦྱར་སྐད་ཡོད་ན་དེ་འདིའི་མཚམས་སུ་འབྲི་དགོས།
 
-![image](https://user-images.githubusercontent.com/28945342/77873720-62a9e000-727d-11ea-96bb-a306acb61354.png)
+![image](https://user-images.githubusercontent.com/28945342/77871349-6dad4200-7276-11ea-835f-2c0f984b3113.png)
 
 སྤྱིར་ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་ཀྱིས་རྩོམ་པ་བོ་གང་མང་ཞིག་ལ་Pཡོད་པའི་ཨང་གྲངས་རེ་སྤྲད་དེ་ཚོགས་པའི་དྲ་ཚིགས་ནང་བཞག་ཡོད། ཚོགས་པའི་དྲ་ཚིགས་ནང་མཛད་པ་བོའི་ཨང་ཡོད་ན་དེ་འབྲི་དགོས། 
 མི་སྣའི་ཨང་དེ་བཙལ་གནས་ [དྲ་ཐག་འདིར་སྣུན།](https://www.tbrc.org/?locale=bo#!rid=P6161)
 
-![image](https://user-images.githubusercontent.com/28945342/77872573-e19d1980-7279-11ea-8f3f-d4b8dbae5a44.png)
+![image](https://user-images.githubusercontent.com/28945342/77873720-62a9e000-727d-11ea-96bb-a306acb61354.png)
 
 གོང་དུ་རྩོམ་པ་བོའི་ཨང་བཀོད་ཡོད་ཚེ་འདིར་གང་ཡང་མ་བྲིས་རུང་ཆོག ཨང་གྲངས་དེ་མེད་ཚེ་མཛད་པ་བོའི་མཚན་འབྲི་དགོས།
 
-![image](https://user-images.githubusercontent.com/28945342/77874331-32fbd780-727f-11ea-97f3-71523dc2a242.png)
+![image](https://user-images.githubusercontent.com/28945342/77872573-e19d1980-7279-11ea-8f3f-d4b8dbae5a44.png)
 
 དཔེ་ཆ་དེ་བརྩམས་ལོ་འབྲི་དགོས།
+
+![image](https://user-images.githubusercontent.com/28945342/77874331-32fbd780-727f-11ea-97f3-71523dc2a242.png)
+
+
 
 ![image](https://user-images.githubusercontent.com/28945342/77874936-22e4f780-7281-11ea-9e54-dcd11266f418.png)
 
