@@ -18,7 +18,7 @@ Create a list in excel as show in the image to confirm whether the book need to 
 
 **Examples**
 
-Create a checklist Table show in image below and tick each checkbox while gong through creteria.
+Create a checklist Table show in image below and tick checkbox while going through each creteria.
 Image | Creteria
 | ----- | ------ |
 | Does not exist in BDRC website | Note down in scanning list |
