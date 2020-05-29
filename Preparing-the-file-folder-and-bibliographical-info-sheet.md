@@ -6,11 +6,11 @@
 
 ![02](https://user-images.githubusercontent.com/28945342/78513122-08100700-77dc-11ea-9300-f17dd31a30b6.gif)
 
-3. Download bibliographic info sheet and put it in work folder. [Click here](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1966535/ALA0000.xlsx) to download the bibliographic info sheet.
+3. Download bibliographical info sheet and put it in work folder. [Click here](https://github.com/BuddhistDigitalResourceCenter/digitization-guidelines/files/1966535/ALA0000.xlsx) to download the bibliographic info sheet.
 
 ![03](https://user-images.githubusercontent.com/28945342/78512943-e3fff600-77da-11ea-8d4f-15e049d5e0c6.gif)
 
-4. Name the bibliographic info sheet with accession number for the given work.
+4. Name the bibliographical info sheet with accession number for the given work.
 
 ![04](https://user-images.githubusercontent.com/28945342/78512954-fb3ee380-77da-11ea-814e-ace6ad4dc6c4.gif)
 
