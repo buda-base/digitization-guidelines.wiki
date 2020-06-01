@@ -72,52 +72,47 @@ Meanwhile we have to clearly mention the commonly used title is the title on the
 
 ![image](https://user-images.githubusercontent.com/28945342/77870405-e8c12900-7273-11ea-8955-aa4b02268fc5.png)
 
-སྤྱོད་འཇུག་གིདཔེ་ཆ་དེའི་རྒྱབ་ཤ་ནང་མར་བྲིས་པའི་མཚན་བྱང་། དེ་བཞིན་རང་གིས་སྒྲིག་བཞིན་པའི་དཔེ་ཆ་དེ་ལ་འང་དེ་བཞིན་སྒྲིག Here is one example of Bodhicharyavatara fisrt
+Here is one example of book title called Bodhicharyavatara which is on the first page of the book.
 
 ![image](https://user-images.githubusercontent.com/28945342/77870932-50c43f00-7275-11ea-80b6-6937d31e04a4.png)
 
-དཔེ་ཆ་དེ་རྒྱ་དཔེ་བོད་དཔེ་གང་ཡིན་རུང་དེའི་དབུ་རུ་རྒྱ་གར་སྐད་དུ་འམ་ལེགས་སྦྱར་སྐད་ཡོད་ན་དེ་འདིའི་མཚམས་སུ་འབྲི་དགོས།
+Must fill the Sanskrit if it is available at the begining of text or book.
 
 ![image](https://user-images.githubusercontent.com/28945342/77871349-6dad4200-7276-11ea-835f-2c0f984b3113.png)
 
-སྤྱིར་ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས་ཀྱིས་རྩོམ་པ་བོ་གང་མང་ཞིག་ལ་Pཡོད་པའི་ཨང་གྲངས་རེ་སྤྲད་དེ་ཚོགས་པའི་དྲ་ཚིགས་ནང་བཞག་ཡོད། ཚོགས་པའི་དྲ་ཚིགས་ནང་མཛད་པ་བོའི་ཨང་ཡོད་ན་དེ་འབྲི་དགོས། 
-མི་སྣའི་ཨང་དེ་བཙལ་གནས་ [དྲ་ཐག་འདིར་སྣུན།](https://www.tbrc.org/?locale=bo#!rid=P6161)
+BDRC has People's Number which is specific number given to each writer or author. Fill in the BiBliographic info sheet if it is availble. Leave the space blank if the People's Number is not available. You can search for People's Number in BDRC website. [Click here](https://www.tbrc.org/?locale=bo#!rid=P6161)
 
 ![image](https://user-images.githubusercontent.com/28945342/77873720-62a9e000-727d-11ea-96bb-a306acb61354.png)
 
-གོང་དུ་རྩོམ་པ་བོའི་ཨང་བཀོད་ཡོད་ཚེ་འདིར་གང་ཡང་མ་བྲིས་རུང་ཆོག ཨང་གྲངས་དེ་མེད་ཚེ་མཛད་པ་བོའི་མཚན་འབྲི་དགོས།
+If the People's Number is not available the write author's name as shown in the image.
 
 ![image](https://user-images.githubusercontent.com/28945342/77872573-e19d1980-7279-11ea-8f3f-d4b8dbae5a44.png)
 
-དཔེ་ཆ་དེ་བརྩམས་ལོ་འབྲི་དགོས།
+Fill the available date such as year, month and day on which the author wrote the book.
 
 ![image](https://user-images.githubusercontent.com/28945342/77874331-32fbd780-727f-11ea-97f3-71523dc2a242.png)
 
+Fill the Author's Colophon which is at the end of the book or text for most of Tibetan Tranditional Pecha. Normally there are three different types of colophon availble for most of books and they are 
 
+- Author's Colophon
+- Translator's Colophon
+- Publisher's Colophon
+
+
+These three colonphon contains information about the people, date and place.  
+For example. `བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ་སློབ་དཔོན་ཤཱན་ཏ་དེ་བས་མཛད་པ་རྫོགས་སོ།། །།རྒྱ་གར་གྱི་མཁན་པོ་སརྦཛྙཱ་དེ་བ་དང་། ཞུ་ཆེན་གྱི་ལོ་ཙཱ་བ་བནྡེ་དཔལ་བརྩེགས་ཀྱིས་ཁ་ཆེའི་དཔེ་ལས་བསྒྱུར་ཅིང་ཞུས་ཏེ་གཏན་ལ་ཕབ་པ་ལས། སླད་ཀྱི་རྒྱ་གར་གྱི་མཁན་པོ་དྷརྨ་ཤྲཱི་བྷ་དྲ་དང་། ཞུ་ཆེན་གྱི་ལོ་ཙཱ་བ་བནྡེ་རིན་ཆེན་བཟང་པོ་དང་། ཤཱཀྱ་བློ་གྲོས་ཀྱིས་ཡུལ་དབུས་ཀྱི་དཔེ་དང་འགྲེལ་པ་དང་མཐུན་པར་བཅོས་ཤིང་བསྒྱུར་ཏེ་གཏན་ལ་ཕབ་པའོ།། །།ཡང་དུས་ཕྱིས་རྒྱ་གར་གྱི་མཁན་པོ་སུ་མ་ཏི་ཀཱིརྟི་དང་། ཞུ་ཆེན་གྱི་ལོ་ཙཱ་བ་དགེ་སློང་བློ་ལྡན་ཤེས་རབ་ཀྱིས་དག་པར་བཅོས་ཤིང་བསྒྱུར་ཏེ་ལེགས་པར་གཏན་ལ་ཕབ་པའོ།། །།སརྦ་དྱཱ་མངྒ་ལཾ་བྷ་ཝནྟུ།། །།`
 
 ![image](https://user-images.githubusercontent.com/28945342/77874936-22e4f780-7281-11ea-9e54-dcd11266f418.png)
 
-དཔེ་ཆ་རེ་རེའི་མཇུག་ལ་བཀོད་པའི་མཛད་བྱང་ཆ་ཚང་འདིར་འགོད་དགོས། སྤྱིར་མཛད་བྱང་ལ་རིགས་གསུམ་ཙམ་ཡོད་དེ། 
-
-- ༡ མཛད་བྱང་། 
-- ༢ བསྒྱུར་བྱང་། 
-- ༣ པར་བྱང་བཅས་གསུམ་ཙམ་ཡོད། 
-
-འདི་གསུམ་ཀྱིས་བསྟན་བྱ་གཙོ་བོ་གསུམ་སྟོན་གྱི་ཡོད། དུས་ཚོད་དང་མི་སྣ། ས་ཆ་བཅས་སྟོན་གྱི་ཡོད་པས་འདི་འབྲི་དགོས། འོན་ཀྱང་། པར་བྱང་སྨོན་ཚིག་གི་སྐབས་སྨོན་ལམ་ཙམ་ལས་གོང་གི་གནད་དོན་གསུམ་པོའི་གང་རུང་མི་སྟོན་ན་འབྲི་མི་དགོས།
-
-དཔེར་ན། `བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ་སློབ་དཔོན་ཤཱན་ཏ་དེ་བས་མཛད་པ་རྫོགས་སོ།། །།རྒྱ་གར་གྱི་མཁན་པོ་སརྦཛྙཱ་དེ་བ་དང་། ཞུ་ཆེན་གྱི་ལོ་ ཙཱ་བ་བནྡེ་དཔལ་བརྩེགས་ཀྱིས་ཁ་ཆེའི་དཔེ་ལས་བསྒྱུར་ཅིང་ཞུས་ཏེ་གཏན་ལ་ཕབ་པ་ལས། སླད་ཀྱི་རྒྱ་གར་གྱི་མཁན་པོ་དྷརྨ་ཤྲཱི་བྷ་དྲ་དང་། ཞུ་ཆེན་ གྱི་ལོ་ཙཱ་བ་བནྡེ་རིན་ཆེན་བཟང་པོ་དང་། ཤཱཀྱ་བློ་གྲོས་ཀྱིས་ཡུལ་དབུས་ཀྱི་དཔེ་དང་འགྲེལ་པ་དང་མཐུན་པར་བཅོས་ཤིང་བསྒྱུར་ཏེ་གཏན་ལ་ཕབ་ པའོ།། །།ཡང་དུས་ཕྱིས་རྒྱ་གར་གྱི་མཁན་པོ་སུ་མ་ཏི་ཀཱིརྟི་དང་། ཞུ་ཆེན་གྱི་ལོ་ཙཱ་བ་དགེ་སློང་བློ་ལྡན་ཤེས་རབ་ཀྱིས་དག་པར་བཅོས་ཤིང་བསྒྱུར་ཏེ་ ལེགས་པར་གཏན་ལ་ཕབ་པའོ།། །།སརྦ་དྱཱ་མངྒ་ལཾ་བྷ་ཝནྟུ།། །།`
+འདིའི་ནང་བརྩམས་ཆོས་ཀྱི་གནས་ཚུལ་ལམ་ནང་དོན་་སྙིང་བསྡུས་་ཤིག་འབྲི་དགོས།
 
 ![image](https://user-images.githubusercontent.com/28945342/77875413-9804fc80-7282-11ea-8f6a-67ea18994bf1.png)
 
-འདིའི་ནང་བརྩམས་ཆོས་ཀྱི་གནས་ཚུལ་ལམ་ནང་དོན་་སྙིང་བསྡུས་་ཤིག་འབྲི་དགོས།
-
 ![image](https://user-images.githubusercontent.com/28945342/77875604-211c3380-7283-11ea-8c67-78a6f5e51014.png)
-
-![image](https://user-images.githubusercontent.com/28945342/77876479-aacd0080-7285-11ea-86a3-a35200e806a7.png)
 
 དཔེ་ཆ་དེ་གཏེར་མ་ཡིན་མིན་འབྲི་དགོས། ཡིན་དང་མིན་གཉིས་ཀྱི་གང་རུང་བྲིས་པས་ཆོག
 
-![image](https://user-images.githubusercontent.com/28945342/77877506-89b9df00-7288-11ea-8cfa-aa19e80f1af8.png)
+![image](https://user-images.githubusercontent.com/28945342/77876479-aacd0080-7285-11ea-86a3-a35200e806a7.png)
 
 གོང་དུ་མི་སྣའི་ཨང་བཀོད་ཡོད་ན་འདིར་མཛད་པ་བོའི་འཁུངས་འདས་ཀྱི་ལོ་ཚིགས་མ་བྲིས་རུང་ཆོག འོན་ཀྱང་། གོང་དུ་བྲིས་མེད་ཚེ་འཁུངས་འདས་ཀྱི་ལོ་འབྲི་དགོས། དེ་ཡང་མ་ཤེས་ཚེ་དུས་རབས་གང་གི་ནང་བྱུང་ཡོད་མེད་ཤེས་དགོས། 
 
@@ -131,9 +126,13 @@ Meanwhile we have to clearly mention the commonly used title is the title on the
 
 རབ་བྱུང་བརྩི་ཚུལ་གྱི་དཔེ་རིས་ [དྲ་ཐག་](https://docs.google.com/spreadsheets/d/1ytRsLsM_tKqHdBkI9fLCuL_Dwwud-Qrd0KJb6C3VjJ8/edit#gid=0) འདི་ནས་གཟིགས།
 
-![image](https://user-images.githubusercontent.com/28945342/77877662-fb922880-7288-11ea-8d3a-4764edd126d3.png)
+![image](https://user-images.githubusercontent.com/28945342/77877506-89b9df00-7288-11ea-8cfa-aa19e80f1af8.png)
 
 བརྗོད་གཞི་ངོས་འཛིན་སྐབས་ཚོགས་པའི་དྲ་ཚིགས་ཀྱི་`བརྗོད་གཞིའི་དཀར་ཆག་`ཟེར་བའི་སྡེ་ཚན་གྱི་བརྗོད་གཞི་སྒྲིག་སྟངས་ལྟར་འདེམ་སྒྲིག་བྱ་དགོས། སྡེ་ཚན་དེ་ཡོད་སའི་ [དྲ་ཐག་](https://www.tbrc.org/?locale=bo#!subjects) འདིར་གཟིགས།
+
+![image](https://user-images.githubusercontent.com/28945342/77877662-fb922880-7288-11ea-8d3a-4764edd126d3.png)
+
+
 
 </blockquote></details>
 
