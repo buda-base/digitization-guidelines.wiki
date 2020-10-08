@@ -17,6 +17,8 @@
 ༡) ཚེག་གི་ཆེ་ཆུང་དང་བརྒྱ་ཆ་འཕྲི་ཐབས་ཀྱི་འབྲེལ་བ། <br>
 གཤམ་གྱི་འགུལ་རིས་ནང་དུ་གསལ་བ་བཞིན་ཐོག་དང་པོར་མཁོ་སྒྲུབ་ཨང་ཅན་གྱི་པར་སྣོད་ནང་དུ་ཡིག་སྣོད་གསར་བ་ཞིག་བཟོས་ནས་imagesའདོགས་དགོས། དེ་རྗེས་ཉར་ཚགས་པར་སྣོད་(archive)ནང་གི་པར་དཀྱུས་མ་ཞིག་ཁ་ཕྱེ་ནས་ཚེག་གི་མཐོ་དམའ་ཚད་མཇལ། དེ་ནས་ཚེག་གི་མཐོ་དམའ་དང་བརྒྱ་ཆའི་རེའུ་མིག་ལ་བལྟས་ནས་བརྒྱ་ཆ་ག་ཚོད་འཕྲི་དགོས་མིན་ལ་བལྟ་དགོས།
 
+<img src="https://raw.githubusercontent.com/buda-base/digitization-guidelines/master/docs/img/%E0%BD%96%E0%BD%85%E0%BD%B4%E0%BC%8B%E0%BD%96%E0%BC%8D%20%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%A6%E0%BE%A3%E0%BD%BC%E0%BD%91%E0%BC%8B%E0%BD%A2%E0%BE%A9%E0%BD%B2%E0%BD%A6%E0%BC%8B%E0%BD%A0%E0%BD%96%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8B%E0%BD%89%E0%BD%A2%E0%BC%8B%E0%BD%9A%E0%BD%82%E0%BD%A6%E0%BC%8D/003.gif" height="500" width="650" >
+
 <img src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/XnView%20GIF/common/008.gif" height="500" width="650" >
 
 ༢) ཚེག་གི་མཐོ་ཚད་དང་བརྒྱ་ཆ་འཕྲི་ཐབས་ཀྱི་རེའུ་མིག <br>
